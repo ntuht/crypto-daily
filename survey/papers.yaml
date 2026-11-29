@@ -53884,3 +53884,80 @@ papers:
   - LED
   fetched_date: '2026-11-28'
   source: eprint
+- id: identitybased_ring_signature_2026
+  title: Identity-Based Ring Signature from Quantum Token
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/788
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'An identity-based ring signature (IRS) is an attractive cryptographic primitive having numerous applications,
+    including e-cash and e-voting, that enables a user to authenticate sensitive documents on '
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-11-29'
+  source: eprint
+- id: robust_timestamp_mechanisms_2026
+  title: Robust Timestamp Mechanisms for Consensus Protocols
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/1975
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: 'The scalability of consensus protocols is a major bottleneck in the widespread adoption of cryptocurrencies in
+    everyday life.
+
+    Layer-2 solutions offer a promising approach by shifting the processing of'
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - PRESENT
+  fetched_date: '2026-11-29'
+  source: eprint
+- id: a_taxonomy_of_2026
+  title: A Taxonomy of Invalid Cryptanalytic Attacks with Application to Chen et al.'s Synchronized CLAS
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3080
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: Aggregate signatures are a fundamental primitive for compressing multiple signatures into a single short one. However,
+    the literature on aggregate signatures has long been plagued by a two-fold confus
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - LED
+  fetched_date: '2026-11-29'
+  source: eprint
+- id: thermodynamic_objective_for_2026
+  title: Thermodynamic Objective for Differential Trail Clustering
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3079
+  directions:
+  - lightweight
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Differential search seeks input and output differences whose trails have a large combined probability. We develop
+    a thermodynamic approach based on statistical mechanics under the model with independe
+  status: pending_review
+  matched_keywords:
+  - differential
+  - block cipher
+  - SKINNY
+  - Midori
+  - LED
+  fetched_date: '2026-11-29'
+  source: eprint
