@@ -1,6 +1,6 @@
 # 对称密码研究论文概览
 
-📊 **总计**: 2948 篇论文 | 26 个方向 | 79 个密码算法 | 108 篇高影响力论文
+📊 **总计**: 2976 篇论文 | 26 个方向 | 79 个密码算法 | 108 篇高影响力论文
 
 ## 年份分布
 
@@ -40,11 +40,11 @@
 - **2023**: █████████████████████████ (25)
 - **2024**: ████████████████████████████████ (32)
 - **2025**: █████████████████████ (21)
-- **2026**: ███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████ (2739)
+- **2026**: ███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████ (2767)
 
 ## 算法设计
 
-### 轻量级密码综合 (271 篇)
+### 轻量级密码综合 (274 篇)
 
 - 🟡 **2026** — HCTR$^{++}$ : A Beyond Birthday Bound Secure HCTR2 Variant
 - 🟡 **2026** — Oracle-Based Multistep Strategy for Solving Polynomial Systems Over Finite Fields and Algebraic Cryptanalysis of the Aradi Cipher
@@ -288,6 +288,9 @@
 - 🟡 **2026** — One-Bit-per-Gate Distributed Garbling and Constant-Round Malicious MPC
 - 🟡 **2026** — CRAFTing an Attack on the Full-Round CRAFT
 - 🟡 **2026** — Thermodynamic Objective for Differential Trail Clustering
+- 🟡 **2026** — Bounds on the Homogeneity Degree of Bent Functions
+- 🟡 **2026** — Differential Fault Analysis and Reduced-Round Cube Cryptanalysis of Draco V1
+- 🟡 **2026** — Low-Data-Complexity Linked Fault Analysis of BAKSHEESH with RARS-Based RISC-V Instruction-Set Validation
 - 🔴 **2025** — Post-Quantum Security of Ascon AEAD Mode [Ascon]
 - 🟡 **2023** — Eevee Family of AEAD Modes for IoT-to-Cloud Secure Computation [Eevee]
 - 🔴 **2023** — Exact Security Analysis of ASCON [Ascon]
@@ -318,7 +321,7 @@
 - 🟡 **2009** — KATAN and KTANTAN — A Family of Small and Efficient Hardware-Oriented Block Ciphers [KATAN, KTANTAN]
 - 🔴 **2007** — PRESENT: An Ultra-Lightweight Block Cipher [PRESENT]
 
-### 置换层 (201 篇)
+### 置换层 (204 篇)
 
 - 🟡 **2026** — HCTR$^{++}$ : A Beyond Birthday Bound Secure HCTR2 Variant
 - 🟡 **2026** — Cryptanalysis of Poseidon-Based Fiat-Shamir Protocols
@@ -517,12 +520,15 @@
 - 🟡 **2026** — Exact Post-Quantum Security Analysis of Ascon Authenticated Encryption under Nonce Misuse
 - 🟡 **2026** — Near-n-Bit Preimage and Second-Preimage Security of the JH Mode
 - 🟡 **2026** — A One-Residual Procedure for Deriving Inverse Expressions of Shift-Invariant Transformations
+- 🟡 **2026** — How many quadratic APN functions are there in dimension eight?
+- 🟡 **2026** — Low-Data-Complexity Linked Fault Analysis of BAKSHEESH with RARS-Based RISC-V Instruction-Set Validation
+- 🟡 **2026** — Bit-Exact Symmetric Cryptography on Commercial Edge AI Accelerators: Exactness, Wall-Plug Energy, and Five Silent Failures
 - 🟡 **2017** — Bit Permutation Based Ciphers and their Design Rationale [GIFT, PRESENT]
 - 🔴 **2017** — GIFT: A Small Present [GIFT]
 - 🟡 **2015** — RECTANGLE: A Bit-slice Lightweight Block Cipher Suitable for Multiple Platforms [RECTANGLE]
 - 🔴 **2007** — PRESENT: An Ultra-Lightweight Block Cipher [PRESENT]
 
-### S-box 设计与评估 (103 篇)
+### S-box 设计与评估 (104 篇)
 
 - 🟡 **2026** — How Small Can S-boxes Be?
 - 🟡 **2026** — Efficient and Composable Masked AES S-Box Designs Using Optimized Inverters
@@ -610,6 +616,7 @@
 - 🟡 **2026** — Practical Fixed-Plaintext Key Collisions on Reduced-Round AES
 - 🟡 **2026** — MechCrypto: Agent-Assisted Cryptanalysis of the First-Round NGCC Candidates
 - 🟡 **2026** — Minimizing Toffoli Gate Counts in In-Place S-Box Implementations
+- 🟡 **2026** — Low-Data-Complexity Linked Fault Analysis of BAKSHEESH with RARS-Based RISC-V Instruction-Set Validation
 - 🟡 **2024** — Minimum Area for Optimal 4-bit S-boxes
 - 🟡 **2024** — A Family of Biprojective APN Functions
 - 🟡 **2023** — Masking Thresholds for Lightweight Ciphers
@@ -716,7 +723,7 @@
 - 🔴 **2004** — Efficient Instantiations of Tweakable Blockciphers and Refinements to Modes OCB and PMAC [OCB]
 - 🔴 **2004** — The Galois/Counter Mode of Operation (GCM) [AES-GCM]
 
-### 线性扩散层 (60 篇)
+### 线性扩散层 (61 篇)
 
 - 🟡 **2026** — New General MDS Matrix Construction Method Towards Low Area
 - 🟡 **2026** — MDS Diffusion Layers for Arithmetization-Oriented Symmetric Ciphers: The Rotational-Add Construction
@@ -769,6 +776,7 @@
 - 🟡 **2026** — A Core-Spectral Theory of Differential Hull 1 Clustering in Nibble SPNs: Improved Differential 2 Distinguishers for CRAFT
 - 🟡 **2026** — Beyond Stepwise Transformation: MILP Model for Low-Area Implementations of Linear Layers
 - 🟡 **2026** — TB-IOPP: Repair-Group-Local IOPs of Proximity for Tamo–Barg Codes
+- 🟡 **2026** — Low-Data-Complexity Linked Fault Analysis of BAKSHEESH with RARS-Based RISC-V Instruction-Set Validation
 - 🔴 **2025** — THF: Ultra-Low Latency Tweakable Block Cipher Family [THF]
 - 🔴 **2025** — Multiple Rows Mixers and Hsilu: A Family of Linear Layers and a Permutation with Fewer XORs [Hsilu]
 - 🟡 **2024** — Ultra-Light MDS Matrices: Implementation Trees and Enumeration
@@ -779,7 +787,7 @@
 - 🔴 **2002** — The Wide Trail Design Strategy [AES, Rijndael]
 - 🔴 **2002** — The Design of Rijndael: AES — The Advanced Encryption Standard [AES, Rijndael]
 
-### 轮函数结构 (54 篇)
+### 轮函数结构 (55 篇)
 
 - 🟡 **2026** — Improved Search of Boomerang Distinguishers for Generalized Feistel and Application to WARP
 - 🟡 **2026** — Improving Neural-Inspired Integral Distinguishers via a Linear-Algebraic Approach
@@ -820,6 +828,7 @@
 - 🟡 **2026** — Evaluating CNF/SMT Encodings for SAT-Based Differential Cryptanalysis of Lightweight Block Ciphers
 - 🟡 **2026** — A Core-Spectral Theory of Differential Hull 1 Clustering in Nibble SPNs: Improved Differential 2 Distinguishers for CRAFT
 - 🟡 **2026** — HCENC: How to Design an Efficient Committing Beyond-Birthday-Bound Accordion from a Block Cipher with n-Bit Blocks and Keys
+- 🟡 **2026** — Integral cryptanalysis in characteristic $p$
 - 🟡 **2025** — The Large Block Cipher Family Vistrutah [Vistrutah]
 - 🟡 **2025** — Sponge with Feed-Forward: Improved Preimage Security
 - 🔴 **2025** — Multiple Rows Mixers and Hsilu: A Family of Linear Layers and a Permutation with Fewer XORs [Hsilu]
@@ -1039,7 +1048,7 @@
 
 ## 算法分析
 
-### 差分分析 (1616 篇)
+### 差分分析 (1631 篇)
 
 - 🔴 **2026** — Round-Based Approximation of (Higher-Order) Differential-Linear Correlation - A Geometric Approach
 - 🟡 **2026** — A Built-in Crypto Expert for Artificial Intelligence: How Far is the Horizon?
@@ -2595,6 +2604,21 @@
 - 🟡 **2026** — Efficient and Verifiable One-Shot Secure Aggregation with Dynamic Client Participation
 - 🟡 **2026** — Identity-Based Ring Signature from Quantum Token
 - 🟡 **2026** — Thermodynamic Objective for Differential Trail Clustering
+- 🟡 **2026** — Cryptanalytic Extraction of a Single Full Transformer Block under Finite Precision
+- 🟡 **2026** — A Key Recovery Attack on TRIKE Based on Decoding Failures
+- 🟡 **2026** — Quantum Authentication:  Security against Authentication and Verification Queries
+- 🟡 **2026** — Multi-Instance Unrecoverability of iMHF-Based Password Hashing
+- 🟡 **2026** — Differential Fault Analysis and Reduced-Round Cube Cryptanalysis of Draco V1
+- 🟡 **2026** — Breaking the Fukuoka MQ Challenge Type III (n=39, m=78) Record on Commodity GPUs
+- 🟡 **2026** — An Index-Based Number Field Sieve for Integer Factorization
+- 🟡 **2026** — SPEAR: End-to-End Exact Extraction of Deep Convolutional Neural Networks Assisted by Distillation
+- 🟡 **2026** — Low-Data-Complexity Linked Fault Analysis of BAKSHEESH with RARS-Based RISC-V Instruction-Set Validation
+- 🟡 **2026** — MegaBight: GPV Signatures from Binary Codes
+- 🟡 **2026** — Falcon Punch: A Practical Electromagnetic Fault Attack on Falcon Signature Verification
+- 🟡 **2026** — Cryptanalysis of Checksum-Based Verifiable Homomorphic Encryption
+- 🟡 **2026** — Low-Randomness Constructions for Physical Probing Resilient Shamir Secret Sharing
+- 🟡 **2026** — Triptych: Scalable Threshold ML-DSA with Low Online Communication
+- 🟡 **2026** — Cryptanalytic Extraction of Multilayer Transformers
 - 🔴 **2025** — ML-Guided Beam Search for Differential Trail Discovery [GIFT]
 - 🔴 **2025** — New Techniques for Analyzing Differentials with Applications to AES [AES]
 - 🟡 **2025** — Improved Differential Cryptanalysis of SPEEDY [SPEEDY]
@@ -2658,7 +2682,7 @@
 - 🔴 **1991** — Differential Cryptanalysis of DES-like Cryptosystems [DES]
 - 🔴 **1991** — Markov Ciphers and Differential Cryptanalysis
 
-### MILP/SAT/CP 建模技术 (505 篇)
+### MILP/SAT/CP 建模技术 (512 篇)
 
 - 🟡 **2026** — Signal Lost (Integrity): The Signal App is More than the Sum of its Protocols
 - 🟡 **2026** — DAC-PRE: Practical Anonymous Data Access Scheme Control with Proxy Re-encryption for Implantable Medical Devices
@@ -3131,6 +3155,13 @@
 - 🟡 **2026** — Remote Fault Attacks on PIOP-based Post-Quantum Digital Signatures using Statistical Ineffective Fault Analysis
 - 🟡 **2026** — Robust Timestamp Mechanisms for Consensus Protocols
 - 🟡 **2026** — A Taxonomy of Invalid Cryptanalytic Attacks with Application to Chen et al.'s Synchronized CLAS
+- 🟡 **2026** — Generic Post-Quantum Anamorphic Signatures: Private, Broadcast, and Threshold Channels from Multi-Round Proofs
+- 🟡 **2026** — Differential Fault Analysis and Reduced-Round Cube Cryptanalysis of Draco V1
+- 🟡 **2026** — Causal First-Valid Work-Ticket Lotteries: Quantum Work Proportionality by Separating Work Validity from Reward Allocation
+- 🟡 **2026** — Locality Bounds for Stabilizer Authentication with Key Recycling
+- 🟡 **2026** — Separating the Discrete Logarithm and Computational Diffie–Hellman Assumptions
+- 🟡 **2026** — Cryptanalysis of Higher-Dimensional Module Actions via Twisting and Genus Theory
+- 🟡 **2026** — Chord Reduction: Efficient Enumeration in Practical Lattice Attacks
 - 🔴 **2025** — Holistic Framework for Impossible Boomerang Attacks [SKINNY, AES]
 - 🔴 **2025** — The Window Heuristic: Automating Differential Trail Search in ARX Ciphers [ChaCha, SPECK, LEA, HIGHT]
 - 🟡 **2025** — Trail-Estimator: An Automated Verifier for Differential Trails in Block Ciphers
@@ -3166,7 +3197,7 @@
 - 🔴 **2014** — Automatic Search for Related-Key Differential Characteristics in Byte-Oriented Block Ciphers [AES]
 - 🔴 **2011** — Differential and Linear Cryptanalysis using Mixed-Integer Linear Programming [AES, Enocoro-128v2]
 
-### 中间相遇 (339 篇)
+### 中间相遇 (341 篇)
 
 - 🟡 **2026** — Neural-Inspired Advances in Integral Cryptanalysis
 - 🟡 **2026** — Committing Security of BBB Secure MACs
@@ -3496,6 +3527,8 @@
 - 🟡 **2026** — Dovetail: Group-Action Adaptor Signatures via a Heterogeneous Two-Block Construction
 - 🟡 **2026** — (Almost) Tight Bounds for Pairing-Based SNARGs
 - 🟡 **2026** — Improving Lindell's Two-Party ECDSA: Faster Key Generation and UC Security Without Global Abort
+- 🟡 **2026** — Folding Schemes with Selective Verification
+- 🟡 **2026** — Correct Sampling Is a Proof Hypothesis: Passive Key Recovery from HAETAE
 - 🔴 **2025** — An Automated Model to Search For Differential Meet-In-The-Middle Attack [SIMON, Simeck]
 - 🔴 **2024** — Generalized Impossible Differential Meet-in-the-Middle Attacks on SKINNY and ForkSKINNY [SKINNY, ForkSKINNY]
 - 🔴 **2024** — Partial Sums Meet FFT: Improved Attack on 6-Round AES [AES]
@@ -3615,7 +3648,7 @@
 - 🔴 **2021** — A Deeper Look at Machine Learning-Based Cryptanalysis [SPECK]
 - 🔴 **2019** — Improving Attacks on Round-Reduced Speck32/64 Using Deep Learning [SPECK]
 
-### 不变量与子空间 (76 篇)
+### 不变量与子空间 (78 篇)
 
 - 🟡 **2026** — Investigating the Wedge Map on SNOVA
 - 🟡 **2026** — Debt-Aware Bonding Curves: Non-Decreasing Floor Prices and Non-Liquidatable Borrowing
@@ -3690,6 +3723,8 @@
 - 🟡 **2026** — Nonlinear invariants of CRAFT
 - 🟡 **2026** — Full Structure Recovery of Linearized Reed–Solomon Codes
 - 🟡 **2026** — A One-Residual Procedure for Deriving Inverse Expressions of Shift-Invariant Transformations
+- 🟡 **2026** — How many quadratic APN functions are there in dimension eight?
+- 🟡 **2026** — Cryptanalysis of Higher-Dimensional Module Actions via Twisting and Genus Theory
 - 🟡 **2017** — Subspace Trail Cryptanalysis and its Applications to AES [AES]
 - 🔴 **2016** — Nonlinear Invariant Attack: Practical Attack on Full SCREAM, iSCREAM, and Midori64 [SCREAM, iSCREAM, Midori]
 - 🔴 **2015** — Invariant Subspace Attack Against Full Midori64 [Midori]
@@ -3747,7 +3782,7 @@
 - 🔴 **1994** — Linear Approximation of Block Ciphers
 - 🔴 **1993** — Linear Cryptanalysis Method for DES Cipher [DES]
 
-### 代数攻击 (46 篇)
+### 代数攻击 (47 篇)
 
 - 🟡 **2026** — Cryptanalysis of Poseidon-Based Fiat-Shamir Protocols
 - 🟡 **2026** — Oracle-Based Multistep Strategy for Solving Polynomial Systems Over Finite Fields and Algebraic Cryptanalysis of the Aradi Cipher
@@ -3778,6 +3813,7 @@
 - 🟡 **2026** — A Survey of Constraint-Based Side-Channel Analysis: From Algebraic Attacks to Exact Probabilistic Inference
 - 🟡 **2026** — LEANY: A Hardware-Friendly Wide-Block Block Cipher
 - 🟡 **2026** — Regular Syndrome Decoding Is Easier Than Previously Estimated
+- 🟡 **2026** — The CheapLunch attack: Extending Efficient Gröbner Basis Computation on AO Primitives to CICO-k
 - 🟡 **2025** — Cryptanalysis of ChiLow with Cube-Like Attacks [ChiLow]
 - 🔴 **2025** — Improved Key Recovery Attacks on Ascon [Ascon]
 - 🟡 **2025** — Core Monomial Prediction for Weak-Key Superpoly Recovery in Stream Ciphers [Trivium]

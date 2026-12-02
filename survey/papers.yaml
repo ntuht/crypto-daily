@@ -2932,7 +2932,7 @@ papers:
   - Roberto Avanzi
   - Orr Dunkelman
   - Kazuhiko Minematsu
-  venue: ePrint 2024/1186
+  venue: ePrint
   year: 2024
   url: https://eprint.iacr.org/2024/1186
   directions:
@@ -2944,6 +2944,7 @@ papers:
   significance: medium
   summary: 宽分组 TBC 密码 MATTER，面向内存加密的低时延低面积。
   status: pending_review
+  source: eprint
 - id: twinkle2024
   title: 'Twinkle: Low-latency Schemes for Authenticated Encryption and Pointer Authentication'
   authors:
@@ -53960,4 +53961,525 @@ papers:
   - Midori
   - LED
   fetched_date: '2026-11-29'
+  source: eprint
+- id: bounds_on_the_2026
+  title: Bounds on the Homogeneity Degree of Bent Functions
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3119
+  directions:
+  - lightweight
+  ciphers: []
+  significance: medium
+  summary: Bent Boolean functions have been studied extensively due to their applications in the construction of cryptographic
+    hash functions and block ciphers. In this paper, we study homogeneous bent functions
+  status: pending_review
+  matched_keywords:
+  - block cipher
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: integral_cryptanalysis_in_2026
+  title: Integral cryptanalysis in characteristic $p$
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/932
+  directions:
+  - round_function
+  ciphers: []
+  significance: medium
+  summary: Integral and ultrametric integral cryptanalysis are generalized to finite rings of prime characteristic $p$ that
+    are isomorphic to a product of fields. This extends, for instance, the complete state o
+  status: pending_review
+  matched_keywords:
+  - Feistel
+  - AES
+  - PRESENT
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: cryptanalytic_extraction_of_2026_2
+  title: Cryptanalytic Extraction of a Single Full Transformer Block under Finite Precision
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3107
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Cryptanalytic model extraction seeks to recover a neural network''s
+
+    hidden parameters from black-box input--output queries.
+
+    Prior Transformer attacks either target isolated layers without
+
+    normalization'
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: a_key_recovery_2026
+  title: A Key Recovery Attack on TRIKE Based on Decoding Failures
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/2935
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: TRIKE is a code-based Key Encapsulation Mechanism submitted to the Next-Generation Commercial Cryptographic algorithms
+    (NGCC) standardization program currently run in People's Republic of China. TRIKE
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: generic_postquantum_anamorphic_2026
+  title: 'Generic Post-Quantum Anamorphic Signatures: Private, Broadcast, and Threshold Channels from Multi-Round Proofs'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3103
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: An anamorphic signature scheme lets a signer embed a secret payload inside a signature on an ordinary message,
+    so that a receiver holding a double key recovers the hidden data while a central authorit
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - LED
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: quantum_authentication_security_2026
+  title: 'Quantum Authentication:  Security against Authentication and Verification Queries'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/2233
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Quantum authentication is a procedure that sends  a quantum message to a receiver without being imperceptibly changed
+    in the channel. How to formalize a proper authentication model  is a highly  non-t
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: multiinstance_unrecoverability_of_2026
+  title: Multi-Instance Unrecoverability of iMHF-Based Password Hashing
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/018
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: The study of memory-hard functions (MHFs) has so far focused mainly on provable guarantees on the expected minimum
+    cumulative memory complexity (CMC) required per evaluation when amortized over multip
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: folding_schemes_with_2026
+  title: Folding Schemes with Selective Verification
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2022/1576
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: In settings such as delegation of computation where a prover is doing computation as a service for many verifiers,
+    it is important to amortize the prover’s costs without increasing those of the verifi
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - LED
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: the_cheaplunch_attack_2026
+  title: 'The CheapLunch attack: Extending Efficient Gröbner Basis Computation on AO Primitives to CICO-k'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/2040
+  directions:
+  - algebraic
+  ciphers: []
+  significance: medium
+  summary: The security of many arithmetization-oriented (AO) hash functions depends of the hardness of Constrained-Input
+    Constrained-Output (CICO) problems. These problems have received significant attention fr
+  status: pending_review
+  matched_keywords:
+  - algebraic attack
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: differential_fault_analysis_2026
+  title: Differential Fault Analysis and Reduced-Round Cube Cryptanalysis of Draco V1
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3118
+  directions:
+  - lightweight
+  - milp_sat_cp
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Lightweight stream ciphers such as Draco V1 reduce volatile
+
+    storage by keeping the internal state small and reusing key bits dur-
+
+    ing keystream generation. This design motivates 2 questions: what alge'
+  status: pending_review
+  matched_keywords:
+  - differential
+  - SAT
+  - lightweight
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: causal_firstvalid_workticket_2026
+  title: 'Causal First-Valid Work-Ticket Lotteries: Quantum Work Proportionality by Separating Work Validity from Reward Allocation'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3116
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: 'Quantum search complicates attempts to reward participants in proportion to work. Motivated
+
+    by Park and Spooner (2023)’s superlinearity barrier, we study a bounded allocation experiment.
+
+    Specifically,'
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: breaking_the_fukuoka_2026
+  title: Breaking the Fukuoka MQ Challenge Type III (n=39, m=78) Record on Commodity GPUs
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3111
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: The Fukuoka MQ Challenge tests how fast real machines can solve random quadratic equations over finite fields—the
+    hardness assumption behind multivariate post-quantum signatures. Its Type III track ($
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: an_indexbased_number_2026
+  title: An Index-Based Number Field Sieve for Integer Factorization
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3085
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'We present a one-sided Number Field Sieve (NFS) for factoring composite integers $n$ by exploiting the equation-order
+    index $[\mathcal{O}_K : \mathbb{Z}[\alpha]]$ inside a single algebraic number fiel'
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: spear_endtoend_exact_2026
+  title: 'SPEAR: End-to-End Exact Extraction of Deep Convolutional Neural Networks Assisted by Distillation'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3110
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Cryptanalytic parameter extraction exploits derivative discontinuities at critical points to recover network parameters
+    from black-box observations. However, on deep convolutional neural networks (CNN
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: locality_bounds_for_2026
+  title: Locality Bounds for Stabilizer Authentication with Key Recycling
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3109
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: We study stabilizer-based quantum authentication with key recycling under locality constraints, where the original
+    secret code-selection key is returned upon acceptance. We show that if each stabilize
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: how_many_quadratic_2026
+  title: How many quadratic APN functions are there in dimension eight?
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3106
+  directions:
+  - invariant
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: Millions of extended-affine (EA) classes of quadratic almost perfect nonlinear (APN) functions on $\mathbb{F}_2^8$
+    are known, but not how many exist. The simplest estimates assume that a random search
+  status: pending_review
+  matched_keywords:
+  - invariant
+  - permutation
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: lowdatacomplexity_linked_fault_2026
+  title: Low-Data-Complexity Linked Fault Analysis of BAKSHEESH with RARS-Based RISC-V Instruction-Set Validation
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3102
+  directions:
+  - linear_diffusion
+  - permutation_layer
+  - differential
+  - sbox
+  - lightweight
+  ciphers: []
+  significance: medium
+  summary: BAKSHEESH is a 2024 lightweight block cipher that replaces GIFT-128's degree-3 S-box with a degree-2, 3-AND-gate
+    S-box comprising a non-trivial linear structure, cutting the cost of side-channel maski
+  status: pending_review
+  matched_keywords:
+  - differential
+  - block cipher
+  - S-box
+  - permutation
+  - diffusion
+  - lightweight
+  - GIFT
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: megabight_gpv_signatures_2026
+  title: 'MegaBight: GPV Signatures from Binary Codes'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3101
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'We present MegaBight, a new family of Full-Domain-Hash (FDH) signatures based on binary codes, following the framework
+    of Gentry, Peikert and Vaikuntanathan (GPV).
+
+    The first code-based FDH scheme foll'
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: correct_sampling_is_2026
+  title: 'Correct Sampling Is a Proof Hypothesis: Passive Key Recovery from HAETAE'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3100
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: We present a passive attack on HAETAE, a lattice signature selected by the Korean post-quantum cryptography competition,
+    and to our knowledge the first key recovery against it needing neither active i
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: separating_the_discrete_2026
+  title: Separating the Discrete Logarithm and Computational Diffie–Hellman Assumptions
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3098
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: Work by den Boer, Maurer, and Wolf in the late 1980s and 1990s established the equivalence of the discrete logarithm
+    and computational Diffie–Hellman problems in broad classes of groups, under suitabl
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: cryptanalysis_of_higherdimensional_2026
+  title: Cryptanalysis of Higher-Dimensional Module Actions via Twisting and Genus Theory
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3096
+  directions:
+  - invariant
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: The action of the class group of an order $R$ in an imaginary quadratic field on the set of $R$-oriented elliptic
+    curves was recently generalised to higher dimensions in two ways. The first constructi
+  status: pending_review
+  matched_keywords:
+  - invariant
+  - SAT
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: falcon_punch_a_2026
+  title: 'Falcon Punch: A Practical Electromagnetic Fault Attack on Falcon Signature Verification'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3095
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Falcon is one of the most compact post-quantum digital signature schemes, selected by NIST for standardization
+    as FN-DSA. Its verification routine is simple and relies on integer-only arithmetic, allo
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: cryptanalysis_of_checksumbased_2026
+  title: Cryptanalysis of Checksum-Based Verifiable Homomorphic Encryption
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3092
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Verifiable homomorphic encryption (VHE) enables clients to verify computations performed on encrypted data by
+    untrusted servers.
+
+    DataSeal (IEEE S&P 2025) proposes a low-overhead approach that embeds s'
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: lowrandomness_constructions_for_2026
+  title: Low-Randomness Constructions for Physical Probing Resilient Shamir Secret Sharing
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3091
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: When Shamir's $(k,n)$ secret sharing runs in hardware over an extension field $F_{p^d}$ (such as $F_{2^{128}}$),
+    physical probing can leak coordinates (or bits when $p = 2$) from every share simultane
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: bitexact_symmetric_cryptography_2026
+  title: 'Bit-Exact Symmetric Cryptography on Commercial Edge AI Accelerators: Exactness, Wall-Plug Energy, and Five Silent
+    Failures'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3089
+  directions:
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: We compile seven standard symmetric primitives (the Keccak-f[1600] permutation of SHA-3, AES-128, SM4, ARIA-128,
+    Camellia-128, ChaCha20 and Salsa20) into networks of binary threshold units with weight
+  status: pending_review
+  matched_keywords:
+  - permutation
+  - AES
+  - ChaCha
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: chord_reduction_efficient_2026
+  title: 'Chord Reduction: Efficient Enumeration in Practical Lattice Attacks'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3087
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: Most of the lattice attacks consider their targets in the infinity norm. The short solutions of the short integer
+    solution problem behind lattice signatures, the errors of learning with errors with bo
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: triptych_scalable_threshold_2026
+  title: 'Triptych: Scalable Threshold ML-DSA with Low Online Communication'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3084
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: ML-DSA is a NIST-standardized post-quantum digital signature scheme from lattice assumptions. A threshold protocol
+    for ML-DSA allows a set of parties, holding secret shares of the signing key, to join
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-02'
+  source: eprint
+- id: cryptanalytic_extraction_of_2026_3
+  title: Cryptanalytic Extraction of Multilayer Transformers
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3082
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: We consider parameter recovery when continuous inputs after embedding lookup can be freely chosen and the final
+    residual states can be observed at high precision. We give a recovery algorithm for bias
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-02'
   source: eprint
