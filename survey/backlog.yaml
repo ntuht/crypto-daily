@@ -1,190 +1,4 @@
 papers:
-- id: minimizing_toffoli_gate_2026
-  title: Minimizing Toffoli Gate Counts in In-Place S-Box Implementations
-  url: https://eprint.iacr.org/2026/3026
-  source: eprint
-  venue: ePrint
-  matched_keywords:
-  - S-box
-  - PRESENT
-  - Ascon
-  - LED
-  directions:
-  - sbox
-  summary: In this paper, we study ancilla-free in-place quantum implementations of the Ascon S-box and the 5-bit Keccak $\chi_5$
-    mapping. We develop a complete synthesis method that treats NOT and CNOT gates as
-  heuristic_score: 27
-  added_date: '2026-12-02'
-  authors: []
-- id: baksheesh_similar_yet_2026
-  title: 'BAKSHEESH: Similar Yet Different From GIFT'
-  url: https://eprint.iacr.org/2023/750
-  source: eprint
-  venue: ePrint
-  matched_keywords:
-  - differential
-  - block cipher
-  - lightweight cipher
-  - lightweight
-  - GIFT
-  directions:
-  - differential
-  - lightweight
-  summary: We propose a lightweight block cipher named BAKSHEESH, which follows up on the popular cipher GIFT-128 (CHES'17).
-    BAKSHEESH runs for 35 rounds, which is 12.50 percent smaller compared to GIFT-128 (run
-  heuristic_score: 26
-  added_date: '2026-12-02'
-  authors: []
-- id: differentiallinear_distinguisher_search_2026
-  title: Differential–Linear Distinguisher Search via Walsh Spectra over Low-Dimensional Mask Subspaces
-  url: https://eprint.iacr.org/2026/2942
-  source: eprint
-  venue: ePrint
-  matched_keywords:
-  - differential
-  - ARX
-  - SIMON
-  - SPECK
-  directions:
-  - differential
-  - software_friendly
-  summary: 'Searching for differential--linear (DL) distinguishers in ARX and AND--RX ciphers often requires empirical evaluation
-    of multi-round middle correlations. Hourglass(-like) structures provide effective '
-  heuristic_score: 26
-  added_date: '2026-12-02'
-  authors: []
-- id: bbb_secure_largetweak_2026
-  title: BBB Secure Large-Tweak TBC from Ideal Block Ciphers
-  url: https://eprint.iacr.org/2024/2049
-  source: eprint
-  venue: ePrint
-  matched_keywords:
-  - block cipher
-  - tweakable
-  - AES
-  directions:
-  - lightweight
-  - tweakable
-  summary: 'At FSE''15, Mennink introduced the concept of designing beyond-birthday bound secure tweakable block cipher from
-    an ideal block cipher. They proposed two tweakable block ciphers $\widetilde{F}[1]$ and '
-  heuristic_score: 25
-  added_date: '2026-12-02'
-  authors: []
-- id: construction_and_classification_2026
-  title: Construction and Classification of Minimum-Latency 5-Bit APN S-Boxes
-  url: https://eprint.iacr.org/2026/2719
-  source: eprint
-  venue: ePrint
-  matched_keywords:
-  - S-box
-  - permutation
-  - lightweight
-  directions:
-  - sbox
-  - permutation_layer
-  - lightweight
-  summary: S-boxes serve as essential nonlinear building blocks in symmetric-key cryptography, where their cryptographic properties
-    and hardware implementation costs jointly dictate the security and efficiency o
-  heuristic_score: 25
-  added_date: '2026-12-02'
-  authors: []
-- id: nonlinear_invariants_of_2026
-  title: Nonlinear invariants of CRAFT
-  url: https://eprint.iacr.org/2026/2931
-  source: eprint
-  venue: ePrint
-  matched_keywords:
-  - invariant
-  - S-box
-  - CRAFT
-  directions:
-  - sbox
-  - invariant
-  summary: This note shows that the round function of CRAFT admits nonlinear invariants that activate only four S-boxes. These
-    invariants extend to invariants of the full cipher that hold for $2^{120}$ out of $2
-  heuristic_score: 25
-  added_date: '2026-12-02'
-  authors: []
-- id: four_ciphers_in_2026
-  title: 'Four Ciphers in One: Full-Round Attacks on the Reference Implementation of LLBC'
-  url: https://eprint.iacr.org/2026/2896
-  source: eprint
-  venue: ePrint
-  matched_keywords:
-  - differential
-  - impossible differential
-  - zero-correlation
-  - block cipher
-  - S-box
-  - diffusion
-  directions:
-  - differential
-  - zero_correlation
-  - linear_diffusion
-  - sbox
-  - lightweight
-  - impossible_differential
-  summary: LLBC is a 128-bit low-latency block cipher for IoT applications, proposed in the IEEE Internet of Things Journal
-    in 2025. The designers release a reference implementation in C and Verilog for reproduc
-  heuristic_score: 24
-  added_date: '2026-12-02'
-  authors: []
-- id: bitexact_symmetric_cryptography_2026
-  title: 'Bit-Exact Symmetric Cryptography on Commercial Edge AI Accelerators: Exactness, Wall-Plug Energy, and Five Silent
-    Failures'
-  url: https://eprint.iacr.org/2026/3089
-  source: eprint
-  venue: ePrint
-  matched_keywords:
-  - permutation
-  - AES
-  - ChaCha
-  directions:
-  - permutation_layer
-  summary: We compile seven standard symmetric primitives (the Keccak-f[1600] permutation of SHA-3, AES-128, SM4, ARIA-128,
-    Camellia-128, ChaCha20 and Salsa20) into networks of binary threshold units with weight
-  heuristic_score: 22
-  added_date: '2026-12-02'
-  authors: []
-- id: practical_fixedplaintext_key_2026
-  title: Practical Fixed-Plaintext Key Collisions on Reduced-Round AES
-  url: https://eprint.iacr.org/2026/3009
-  source: eprint
-  venue: ePrint
-  matched_keywords:
-  - differential
-  - meet-in-the-middle
-  - S-box
-  - authenticated encryption
-  - AES
-  - LED
-  directions:
-  - differential
-  - meet_in_the_middle
-  - sbox
-  - aead
-  summary: We study chosen-key collisions on reduced-round AES under the fixed zero plaintext $P = 0^{128}$, i.e., key pairs
-    $K \neq K'$ with $AES_K^{(R)}(0^{128}) = AES_{K'}^{(R)}(0^{128})$. This setting direct
-  heuristic_score: 22
-  added_date: '2026-12-02'
-  authors: []
-- id: circulant_diffusion_layers_2026
-  title: 'Circulant Diffusion Layers: Cost Bounds and Rectangle Reuse'
-  url: https://eprint.iacr.org/2026/2893
-  source: eprint
-  venue: ePrint
-  matched_keywords:
-  - diffusion
-  - branch number
-  - RECTANGLE
-  - LED
-  directions:
-  - linear_diffusion
-  summary: 'We study the addition complexity of sparse invertible circulant matrices over $\mathbb{F}_2$ and odd prime fields.
-    Diffusion is measured by branch numbers, and prime field coefficients are restricted '
-  heuristic_score: 21
-  added_date: '2026-12-02'
-  authors: []
 - id: beyond_stepwise_transformation_2026
   title: 'Beyond Stepwise Transformation: MILP Model for Low-Area Implementations of Linear Layers'
   url: https://eprint.iacr.org/2026/3077
@@ -204,7 +18,7 @@ papers:
   summary: Low-area linear layers play an important role in lightweight symmetric-key cryptography. Across gate libraries,
     multi-input XOR gates are effective in reducing the area of linear layers, but finding l
   heuristic_score: 21
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: internal_differential_collision_2026
   title: Internal Differential Collision Attacks against Round-Reduced SHA-3
@@ -219,7 +33,7 @@ papers:
   summary: The \sc{Keccak} hash function was selected by NIST as the winner of the \texttt{SHA-3} competition in 2012 and
     was adopted as the \texttt{SHA-3} hash standard of NIST in 2015. This paper focuses on in
   heuristic_score: 21
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: differential_fault_analysis_2026
   title: Differential Fault Analysis and Reduced-Round Cube Cryptanalysis of Draco V1
@@ -240,7 +54,7 @@ papers:
 
     ing keystream generation. This design motivates 2 questions: what alge'
   heuristic_score: 20
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: differentially_private_distancesensitive_2026
   title: Differentially Private Distance-Sensitive Representations for General Metrics
@@ -255,7 +69,7 @@ papers:
   summary: A distance-sensitive set representation stores a set $S$ from a metric space $(U,d)$ and answers queries of the
     form "is some element of $S$ within distance $r$ of $q$?''. Existing differentially priv
   heuristic_score: 17
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: the_price_of_2026
   title: 'The Price of Geometry for Private Distance-Sensitive Filters: $\ell_\infty$ versus $\ell_2$'
@@ -270,7 +84,7 @@ papers:
   summary: A distance-sensitive set representation stores a set $S$ in a metric space and must accept points within distance
     $r$ of $S$ and reject points farther than $cr$, each with error probability at most $\
   heuristic_score: 17
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: one_more_pair_2026
   title: 'One More Pair, More Information Gained: Improved Attacks on LowMC with Full S-box Layers Using Two Plaintext/Ciphertext
@@ -286,7 +100,7 @@ papers:
   summary: Motivated by LowMC cryptanalysis challenge, research in recent years focuses more on attacking LowMC in \PICNIC
     application setting,  \ie an attacker can see only a single plaintext/ciphertext pair. I
   heuristic_score: 17
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: nonlinear_invariant_attacks_2026
   title: 'Nonlinear Invariant Attacks on Full CRAFT: Chosen-Tweak Key Recovery'
@@ -309,7 +123,7 @@ papers:
   summary: 'A nonlinear invariant is a Boolean function of the state that every round preserves, up to a constant, for a class
     of keys. It then relates plaintext and ciphertext with correlation one, whatever the '
   heuristic_score: 17
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: classical_freestart_collision_2026
   title: Classical Free-Start Collision Attacks on Full-Round AES-256-DM and AES-256-MMO
@@ -324,7 +138,7 @@ papers:
   summary: Despite extensive cryptanalysis of hash modes based on the Advanced Encryption Standard (AES), no classical free-start
     collision attack has previously been reported for full-round AES-256-DM or AES-25
   heuristic_score: 17
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: maleak_blind_sidechannel_2026
   title: 'MALeak: Blind Side-Channel Key Recovery Exploiting Modular Addition Leakage in ARX-based Block Ciphers'
@@ -345,7 +159,7 @@ papers:
   summary: 'Side-channel analysis can recover secret keys by exploiting physical leakages emitted during cryptographic computations.
     Most SCA techniques, however, require knowledge of the plaintext or ciphertext '
   heuristic_score: 17
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: short_collisions_separate_2026
   title: Short Collisions Separate Sponge from Merkle-Damgård
@@ -361,7 +175,7 @@ papers:
   summary: We study short collisions in salted Merkle-Damg{\aa}rd (MD) and Sponge under the query-bounded preprocessing model
     introduced by Ghoshal and Tessaro (CRYPTO '23). The adversary makes at most $T_1$ ora
   heuristic_score: 16
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: airbb_lightweight_threshold_2026
   title: 'AirBB: Lightweight Threshold Anonymous Credentials without Random Oracles from BB Signatures'
@@ -378,7 +192,7 @@ papers:
   summary: Anonymous credentials are a well-studied cryptographic primitive enabling users to prove statements about their
     identity and selectively present personal information in an unlinkable manner. The issue
   heuristic_score: 16
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: kairos_efficient_highthreshold_2026
   title: 'Kairos: Efficient High-Threshold Asynchronous Distributed Key Generation from Lightweight Cryptography'
@@ -395,7 +209,7 @@ papers:
   summary: Asynchronous distributed key generation (ADKG) bootstraps threshold cryptosystems by robustly generating threshold
     public and private key pairs. This primitive is a fundamental building block for dist
   heuristic_score: 16
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: exact_postquantum_security_2026
   title: Exact Post-Quantum Security Analysis of Ascon Authenticated Encryption under Nonce Misuse
@@ -419,7 +233,7 @@ papers:
   summary: Ascon AEAD is a lightweight authenticated encryption algorithm recently standardized by NIST as SP 800-232, and
     is expected to be deployed in a wide range of resource-constrained applications. In this
   heuristic_score: 16
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: tbiopp_repairgrouplocal_iops_2026
   title: 'TB-IOPP: Repair-Group-Local IOPs of Proximity for Tamo–Barg Codes'
@@ -436,7 +250,7 @@ papers:
   summary: 'Reed-Solomon IOPPs underpin transparent succinct arguments but inherently lack small-locality symbol repair: by
     the MDS barrier, reconstructing missing queries requires global recovery, creating a fun'
   heuristic_score: 16
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: thermodynamic_objective_for_2026
   title: Thermodynamic Objective for Differential Trail Clustering
@@ -455,7 +269,7 @@ papers:
   summary: Differential search seeks input and output differences whose trails have a large combined probability. We develop
     a thermodynamic approach based on statistical mechanics under the model with independe
   heuristic_score: 16
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: the_cheaplunch_attack_2026
   title: 'The CheapLunch attack: Extending Efficient Gröbner Basis Computation on AO Primitives to CICO-k'
@@ -469,7 +283,7 @@ papers:
   summary: The security of many arithmetization-oriented (AO) hash functions depends of the hardness of Constrained-Input
     Constrained-Output (CICO) problems. These problems have received significant attention fr
   heuristic_score: 15
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: collision_attacks_on_2026
   title: 'Collision Attacks on SHA-2: 39-Step SHA-256 below the Birthday Bound'
@@ -486,7 +300,7 @@ papers:
   summary: SHA-2 is the most widely deployed family of hash functions, and its security margin is measured by the number of
     steps collision attacks reach. Li et al. gave the first classical collision attack on 3
   heuristic_score: 15
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: how_to_hash_2026
   title: How to Hash and Commit Real Values with Dynamic Precision
@@ -502,7 +316,7 @@ papers:
   summary: When hashing or committing real values (represented by floating-point numbers), traditional cryptographic hash
     functions and commitment schemes have to first convert the real values to integers or fin
   heuristic_score: 15
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: almost_tight_bounds_2026
   title: (Almost) Tight Bounds for Pairing-Based SNARGs
@@ -516,7 +330,7 @@ papers:
   summary: We construct a publicly verifiable succinct non-interactive argument (SNARG) for NP in the asymmetric bilinear
     generic group and random oracle models. At $\lambda$ bits of security, a proof consists o
   heuristic_score: 15
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: bounds_on_the_2026
   title: Bounds on the Homogeneity Degree of Bent Functions
@@ -530,7 +344,7 @@ papers:
   summary: Bent Boolean functions have been studied extensively due to their applications in the construction of cryptographic
     hash functions and block ciphers. In this paper, we study homogeneous bent functions
   heuristic_score: 13
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: registrationbased_encryption_with_2026
   title: Registration-based Encryption with Logarithmic Registration
@@ -545,7 +359,7 @@ papers:
   summary: 'Registration-based encryption (RBE) preserves IBE''s identity-only encryption interface while eliminating key
     escrow: users generate their own keys, and a Key Curator manages only registered public key'
   heuristic_score: 12
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: when_one_bit_2026
   title: 'When One Bit Is (Almost) Enough: A Low Leakage Chosen Plaintext Side Channel Attack on AES'
@@ -560,7 +374,7 @@ papers:
   summary: 'In order to thwart Side Channel Attacks (SCA) and keep secret safe, countermeasures such as masking can be implemented
     to hide information. However, when a defect occurs in software or in hardware, a '
   heuristic_score: 12
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: ties_splits_and_2026
   title: 'Ties, Splits and Neighborhoods: New Area Records for Low-Latency Linear Layers'
@@ -575,7 +389,7 @@ papers:
   summary: For the 23 linear layers of the benchmark of Shi, Feng and Xu (SFX23, ToSC 2023), we search for minimum-depth circuits
     with the fewest 2-input XOR (XOR2) gates, and for minimum-area circuits at the sa
   heuristic_score: 12
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: clearwater_a_zeroknowledge_2026
   title: 'ClearWater: A Zero-Knowledge Local-Context Hardware IP Watermarking Framework'
@@ -591,7 +405,7 @@ papers:
   summary: 'ClearWater embeds hardware IP watermarks during standard-cell placement in LLM-assisted flows and verifies detection
     without revealing the owner''s key. Bounded fan-in contexts identify carrier pairs, '
   heuristic_score: 12
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: folding_schemes_with_2026
   title: Folding Schemes with Selective Verification
@@ -606,7 +420,7 @@ papers:
   summary: In settings such as delegation of computation where a prover is doing computation as a service for many verifiers,
     it is important to amortize the prover’s costs without increasing those of the verifi
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: locally_recoverable_data_2026
   title: Locally Recoverable Data Availability Sampling with Derived Group Commitments
@@ -621,7 +435,7 @@ papers:
   summary: 'Data availability sampling (DAS) enables a verifier to assess whether an encoded object is available for reconstruction
     without downloading it in full. Nodes that accumulate partial data additionally '
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: weir_boundedmemory_indexing_2026
   title: 'Weir: Bounded-Memory Indexing and Proving with Sequential Storage'
@@ -637,7 +451,7 @@ papers:
   summary: A low-memory prover must control sumcheck tables, sparse accesses, commitments and proof assembly. We present Weir,
     a Shockwave-derived protocol with a complete read-write (RW) index-and-prove schedul
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: a_note_on_2026_8
   title: A note on zero-knowledge ring switching
@@ -652,7 +466,7 @@ papers:
   summary: We make the ring-switching technique of Diamond and Posen zero knowledge, resolving a problem left open in the
     literature. Over $\mathbb{F}_{2^n}$, our technique uses $n-1$ auxiliary masks and $n-1$ q
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: differentially_2tuniform_quadrinomials_2026
   title: Differentially $2^t$-uniform quadrinomials with high nonlinearity
@@ -668,7 +482,7 @@ papers:
   summary: In this paper, we discuss some cryptographic properties of a family of quadrinomials constructed as a generalization
     of a known family of APN quadrinomials. In particular, we show that this family pro
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: quotienting_redundant_tables_2026
   title: 'Quotienting Redundant Tables: Practical Master-Key Recovery from WBSLT White-Box AES'
@@ -684,7 +498,7 @@ papers:
   summary: 'Enlarging lookup-table addresses does not hide smaller selectors when the complete public table factors through
     a core with distinct rows and distinct columns. We demonstrate this condition in WBSLT, '
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: verifiable_data_on_2026
   title: 'Verifiable Data on Bitcoin: FlatMerkle Commitments, Refutable Proofs, and FlatChecks'
@@ -699,7 +513,7 @@ papers:
   summary: We give a method to publish data on Bitcoin and to verify properties of that data on Bitcoin itself, against a
     publisher who may lie. The data is a FlatMerkle file – a structured byte string whose ord
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: differentially_oblivious_graph_2026
   title: Differentially Oblivious Graph Ball Queries
@@ -713,7 +527,7 @@ papers:
   summary: A graph ball query returns all vertices within distance $r$ of a source vertex. On $N$-vertex graphs with maximum
     degree at most $\Delta$, ordinary breadth-first search answers such queries with $O_{\
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: the_effectiveness_of_2026
   title: 'The Effectiveness of Differential Privacy in Real-world Settings:  A Metrics-based Framework to help Practitioners
@@ -731,7 +545,7 @@ papers:
   summary: Differential privacy (DP) has emerged as a preferred solution for private data analysis, having been adopted by
     several leading Internet companies. DP is a privacy-preserving mechanism that protects a
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: exploring_the_set_2026
   title: Exploring the Set of APN Functions
@@ -749,7 +563,7 @@ papers:
   summary: 'An Almost Perfect Nonlinear (APN) function $F : \mathbb{F}_2^n \to  \mathbb{F}_2^n$ provides optimal protection
     against differential attacks, meaning that the equation $F(x+a)=F(x)+b$ has at most 2 so'
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: more_keys_less_2026
   title: 'More Keys, Less Commitment: Key-Committing Attacks on BBB Accordions via Encode-then-Encipher and a Key-Committing
@@ -768,7 +582,7 @@ papers:
 
     We show that BBB security of an accordion does n'
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: enabling_memory_encryption_2026
   title: Enabling Memory Encryption Using Ascon Derivatives
@@ -788,7 +602,7 @@ papers:
   summary: Keeping data stored in memory confidential is a tough challenge when assuming an adversary with physical access
     to it. First, we have fine-grained access to typically 256 to 512 bits at once, so nonce
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: bulletproofs_are_optimal_2026
   title: 'Bulletproofs are Optimal: Lower Bounds for Vector Commitments from Fiat-Shamir in Pairing-Free Groups'
@@ -802,7 +616,7 @@ papers:
   summary: Vector Commitments allow parties to commit to an (ordered) vector and to later succinctly open it at any desired
     position. In plain (i.e., known order and pairing-free) prime-order groups, all state-o
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: ascent_algebraic_structured_2026
   title: 'ASCENT: Algebraic Structured Compilation of Exact Norms for Succinct Lattice Proofs'
@@ -821,7 +635,7 @@ papers:
 
     Existing norm reductions '
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: neural_cipher_bench_2026
   title: 'Neural Cipher Bench: Cost and Portability of Corner-ReLU Cipher Implementation'
@@ -843,7 +657,7 @@ papers:
   summary: Edge and Internet of Things (IoT) devices run neural networks on GPUs, neural processing units (NPUs), and microcontrollers
     (MCUs) through machine learning (ML) runtimes. Deep Neural Cryptography (DNC
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: quadratic_apn_functions_2026
   title: Quadratic APN Functions of $\mathbb{F}_2^{10}$ with a Self-Equivalence of Prime Order
@@ -862,7 +676,7 @@ papers:
   summary: Almost perfect nonlinear (APN) functions of $\mathbb{F}_2^n$ have the lowest possible differential uniformity.
     The only known APN permutation in even dimension, in dimension six, is equivalent to a qu
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: six_passes_are_2026
   title: 'Six Passes Are Enough: Security Proofs for NIST AES Key Wrap'
@@ -881,7 +695,7 @@ papers:
   summary: AES Key Wrap protects keys entering and leaving hardware security modules and keys exchanged through S/MIME, JOSE
     and PKCS#11. NIST standardized it as KW and KWP in SP 800-38F and is now revising that
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: a_collision_for_2026
   title: A Collision for 38-Step SHA-256
@@ -896,7 +710,7 @@ papers:
   summary: We give a collision for 38-step SHA-256 from the standard initial value, to our knowledge the first. The attack
     is a two-block differential attack whose message differences are in the same words as in
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: automatic_preimage_attacks_2026
   title: Automatic Preimage Attacks on Xoodyak Based on Linear Structures
@@ -911,7 +725,7 @@ papers:
   summary: Xoodyak was one of the ten finalists in the NIST Lightweight Cryptography standardization process (2018-2023).
     In this paper, we investigate preimage attacks on Xoodyak-XOF using linear structures wit
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: real_brakedown_performance_2026
   title: 'Real Brakedown Performance: A Portable Scalar Baseline for Spielman-Code Polynomial Commitments'
@@ -927,7 +741,7 @@ papers:
   summary: Brakedown-style polynomial commitment schemes encode the rows of a coefficient matrix with a linear-time Spielman
     code and Merkle-commit the columns. New schemes are typically compared against the uno
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: a_practical_collision_2026
   title: A Practical Collision for 36-Step SHA-512
@@ -946,7 +760,7 @@ papers:
   summary: We give a colliding message pair for SHA-512 reduced to 36 steps, starting from the standard initial value. To
     our knowledge it is the first practical collision for 36-step SHA-512; the previous pract
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: beyond_heavy_cryptography_2026
   title: 'Beyond Heavy Cryptography: Practical Private Vector Search'
@@ -963,7 +777,7 @@ papers:
 
     Graph-based private search systems (Zhu et al., '
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: generic_construction_of_2026
   title: Generic Construction of Public-key Encryption with Bidirectional Keyword Search
@@ -978,7 +792,7 @@ papers:
   summary: Public-key Encryption with Bidirectional Keyword Search (PEBKS), proposed by Zhang, Qin, Dong, and Tian (Computer
     Standards & Interfaces, 2021), extends the functionality of Public-key Encryption with
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: merkle_trees_minimize_2026
   title: Merkle Trees Minimize Verifier Complexity in the ROM
@@ -992,7 +806,7 @@ papers:
   summary: Nearly five decades after their introduction, Merkle trees remain the most efficient hash-based vector commitments.
     They compress a vector $x \in \{0,1\}^n$ into a commitment whose size is independent
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: easesvm_an_efficient_2026
   title: 'EASE-SVM: An Efficient, Accurate, and Secure RBF Kernel SVM Framework for Medical IoT'
@@ -1008,7 +822,7 @@ papers:
   summary: The increasing use of machine learning in Internet of Things (IoT) environments facilitates more intensive data
     exchange, raising growing concerns about data privacy. Secure computation techniques add
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: lightningfast_twoparty_secure_2026
   title: Lightning-fast Two-Party Secure Sampling Protocol for Arbitrary Public Discrete Distributions
@@ -1023,7 +837,7 @@ papers:
   summary: Secure sampling enables randomized mechanisms to be executed within secure computation without revealing the generated
     randomness. Existing approaches, however, are often specialized to particular dis
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: when_verification_leaks_2026
   title: 'When Verification Leaks: Breaking and Repairing Verifiable PIR with Small Client Storage'
@@ -1037,7 +851,7 @@ papers:
   summary: Verifiable private information retrieval (vPIR) lets a client retrieve a database entry privately and check the
     server's answer. Efficient designs such as VeriSimplePIR require clients to retain a lar
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: dovetail_groupaction_adaptor_2026
   title: 'Dovetail: Group-Action Adaptor Signatures via a Heterogeneous Two-Block Construction'
@@ -1053,7 +867,7 @@ papers:
   summary: Adaptor signatures bind the adaptation of a pre-signature into a valid signature to the disclosure of a witness,
     enabling atomic swaps, payment channels, and scriptless scripts. However, existing grou
   heuristic_score: 11
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: bounding_the_security_2026
   title: Bounding the security of the Bromberg-Shpilrain-Vdovina hash function
@@ -1067,7 +881,7 @@ papers:
   summary: The Bromberg-Shpilrain-Vdovina hash functions are a family of Cayley hash functions indexed by an integer parameter
     $k\ge 2$. Hashes are matrices in $SL_2(p)$ where $p$ is a large prime. We present an
   heuristic_score: 10
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: highly_scalable_searchable_2026
   title: Highly Scalable Searchable Symmetric Encryption for Boolean Queries from NTRU Lattice Trapdoors
@@ -1084,7 +898,7 @@ papers:
 
     document collections, one needs SS'
   heuristic_score: 10
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: revisiting_hashecbhash_enciphering_2026
   title: 'Revisiting Hash-ECB-Hash Enciphering: Plaintext Recovery Attacks on PEP and TET'
@@ -1103,7 +917,7 @@ papers:
   summary: Storage encryption motivates tweakable enciphering schemes, which encrypt entire multi-block data units without
     length expansion and use a public tweak to identify their context. We revisit PEP (FSE 2
   heuristic_score: 9
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: roundkey_equivalence_and_2026
   title: Round-Key Equivalence and Collisions of the Revised MoFang
@@ -1117,7 +931,25 @@ papers:
   summary: The revised reference implementation of MoFang moves the S-box of the second message half to row 1, which does
     not eliminate the original per-round key cancellation. Collisions of this type on the ori
   heuristic_score: 9
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
+  authors: []
+- id: spectral_puncturing_statistical_2026
+  title: 'Spectral Puncturing: Statistical Theory and Key Recovery for Full-Round PRESENT'
+  url: https://eprint.iacr.org/2026/3128
+  source: eprint
+  venue: ePrint
+  matched_keywords:
+  - permutation
+  - PRESENT
+  directions:
+  - permutation_layer
+  summary: 'We develop a statistical framework for multidimensional linear key recovery
+
+    with spectral puncturing and instantiate it for PRESENT. Bijective
+
+    pushforwards place core correlations and observable chara'
+  heuristic_score: 6
+  added_date: '2026-12-04'
   authors: []
 - id: how_many_quadratic_2026
   title: How many quadratic APN functions are there in dimension eight?
@@ -1133,7 +965,7 @@ papers:
   summary: Millions of extended-affine (EA) classes of quadratic almost perfect nonlinear (APN) functions on $\mathbb{F}_2^8$
     are known, but not how many exist. The simplest estimates assume that a random search
   heuristic_score: 6
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: cryptanalysis_of_higherdimensional_2026
   title: Cryptanalysis of Higher-Dimensional Module Actions via Twisting and Genus Theory
@@ -1149,7 +981,7 @@ papers:
   summary: The action of the class group of an order $R$ in an imaginary quadratic field on the set of $R$-oriented elliptic
     curves was recently generalised to higher dimensions in two ways. The first constructi
   heuristic_score: 6
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: exact_svp_and_2026
   title: 'Exact SVP and CVP in Structured Lattices: Polynomial-Space Algorithms and Reductions'
@@ -1166,7 +998,7 @@ papers:
 
     closest vector problems (SVP and CVP) remain relatively unexplored.'
   heuristic_score: 6
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: hidden_curves_and_2026
   title: 'Hidden Curves and Short Duals: Cubic Jets, Dual Leaks, and the Limits of Masked-Code Encryption'
@@ -1183,7 +1015,7 @@ papers:
 
     to Goppa codes---Wang''s RLCE and the $(U\,|\'
   heuristic_score: 6
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: parallelizable_modes_for_2026
   title: Parallelizable modes for duplex-based authenticated encryption
@@ -1200,7 +1032,7 @@ papers:
   summary: 'This note enriches the SHAKE and TurboSHAKE-based authenticated encryption schemes defined by Daemen et al. at
     EuroS&P 2025 with parallelizable ones, while keeping their security properties. The main '
   heuristic_score: 6
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: testing_cczequivalence_to_2026
   title: Testing CCZ-equivalence to permutations via projections of Walsh zero spaces, with applications to APN functions
@@ -1216,7 +1048,7 @@ papers:
   summary: Whether almost perfect nonlinear (APN) permutations exist in even dimension $n\ge 8$ is a long-standing open question,
     the big APN problem. The only example known in even dimension, on six bits, was f
   heuristic_score: 6
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: dkg_a_duallayer_2026
   title: 'DKG: A Dual-Layer Knowledge Graph and LLM Co-Driven Framework for Fully Automated Side-Channel Analysis of Cryptosystems'
@@ -1231,7 +1063,7 @@ papers:
   summary: Cryptographic algorithms underpin billions of devices, from payment smartcards to smartphone secure enclaves and
     industrial controllers. Yet their physical implementations risk leaking secret keys. No
   heuristic_score: 6
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: blind_deeplearning_sidechannel_2026
   title: Blind Deep-Learning Side-Channel Analysis of XTS-AES on a Commercial RISC-V Microcontroller
@@ -1248,7 +1080,7 @@ papers:
   summary: The XTS-AES mode is widely deployed to provide storage encryption in embedded systems, where hardware accelerators
     are commonly used to protect sensitive firmware stored in external flash. Existing si
   heuristic_score: 6
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: impossibility_results_for_2026
   title: Impossibility Results for Single-Cut Full-Open Card-Based Protocols with Any Number of Cards
@@ -1262,7 +1094,7 @@ papers:
   summary: 'Card-based protocols are cryptographic protocols using a deck of physical cards instead of electronic computers,
     where information is encoded into a sequence of face-down cards and decoded by opening '
   heuristic_score: 6
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: do_alice_and_2026
   title: Do Alice and Bob Dream of the Oracle? Wishful Cryptanalysis
@@ -1276,7 +1108,7 @@ papers:
   summary: For two millennia, offense and defense have forged cryptographic security boundaries. Tools automated calculation
     and search, while humans drove discovery. Foundation models now mark a shift from auto
   heuristic_score: 6
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: sincom_shallowandnarrow_sinusoidal_2026
   title: 'SinCom: Shallow-and-Narrow Sinusoidal Composites for Low\\ Constant-Round Secure Evaluation of Activation Functions'
@@ -1294,7 +1126,7 @@ papers:
 
     approximation needs many multiplication rounds, and the nested-sine cons'
   heuristic_score: 6
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: full_structure_recovery_2026
   title: Full Structure Recovery of Linearized Reed–Solomon Codes
@@ -1309,7 +1141,7 @@ papers:
   summary: Linearized Reed-Solomon codes (LRS) are optimal sum-rank-metric codes that generalize both Reed-Solomon and Gabidulin
     codes, and benefit from excellent decoding capabilities, making them potentially i
   heuristic_score: 6
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: a_oneresidual_procedure_2026
   title: A One-Residual Procedure for Deriving Inverse Expressions of Shift-Invariant Transformations
@@ -1328,7 +1160,7 @@ papers:
   summary: We present a one-residual procedure for deriving factorized inverse expressions of a class of shift-invariant (SI)
     transformations.  The procedure uses iterative substitution to isolate a single resid
   heuristic_score: 6
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: integral_cryptanalysis_in_2026
   title: Integral cryptanalysis in characteristic $p$
@@ -1344,7 +1176,7 @@ papers:
   summary: Integral and ultrametric integral cryptanalysis are generalized to finite rings of prime characteristic $p$ that
     are isomorphic to a product of fields. This extends, for instance, the complete state o
   heuristic_score: 5
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: optimizations_and_firstorder_2026
   title: Optimizations and First-Order Masking of AIMer on Cortex-M4
@@ -1358,7 +1190,7 @@ papers:
   summary: We optimize AIMer-128f on Cortex-M4 and propose first-order masking of its signing. Since squaring is a Frobenius
     map about $\times 16$ cheaper than multiplication, we restructure AIM2's inverse-Merse
   heuristic_score: 5
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: on_proximity_gaps_2026
   title: On Proximity Gaps for Expander Codes
@@ -1374,7 +1206,7 @@ papers:
 
     Informally, they address the following question: if a collec'
   heuristic_score: 5
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: revisiting_the_security_2026
   title: Revisiting the Security of OleF, t-OleF, and OlÆF
@@ -1394,7 +1226,7 @@ papers:
   summary: We revisit the security of OleF, t-OleF, and \olaef\ and identify two independent security flaws. First, we establish
     a mask-compensation relation between continuation and termination processing in Ol
   heuristic_score: 5
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: unconditional_unclonable_encryption_2026
   title: Unconditional Unclonable Encryption
@@ -1408,7 +1240,7 @@ papers:
   summary: We give an unconditional construction of information-theoretically secure one-time private-key unclonable encryption
     for one-bit messages, with efficient encryption and decryption and exponentially sm
   heuristic_score: 5
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: zeroknowledge_iopps_for_2026
   title: Zero-Knowledge IOPPs for Constrained Interleaved Codes
@@ -1426,7 +1258,7 @@ papers:
   summary: Succinct arguments based on interactive oracle proofs (IOPs) have achieved remarkable efficiency improvements and
     are now widely adopted in applications. State-of-the-art IOPs involve protocols for te
   heuristic_score: 5
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: codetta_highcapacity_keyless_2026
   title: 'Codetta: High-Capacity, Keyless, and Undetectable Multi-Agent Collusion'
@@ -1441,7 +1273,7 @@ papers:
   summary: Multi-agent systems powered by large language models (LLMs) achieve strong performance through natural-language
     collaboration. The same communication channel can also enable collusion, such as exfiltr
   heuristic_score: 5
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: praxis_practical_witness_2026
   title: 'Praxis: Practical Witness Encryption for NP'
@@ -1455,7 +1287,7 @@ papers:
   summary: Witness encryption encrypts a message to an NP statement so that whoever holds a witness can decrypt. Over a decade
     after its introduction, known constructions for general NP statements are far from p
   heuristic_score: 5
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: mosaic_a_modular_2026
   title: 'Mosaic: A Modular Framework for Private Fuzzy Heavy Hitters'
@@ -1475,7 +1307,7 @@ papers:
 
     In this problem, a service provider aims to identi'
   heuristic_score: 5
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: classical_oracle_separation_2026
   title: Classical Oracle Separation of QMA from the QCMA Hierarchy and Quantum   Cryptography Even When P = QCMA
@@ -1493,7 +1325,7 @@ papers:
 
     Inspired by the Codeword-Hash Structure problem'
   heuristic_score: 5
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []
 - id: mechcrypto_agentassisted_cryptanalysis_2026
   title: 'MechCrypto: Agent-Assisted Cryptanalysis of the First-Round NGCC Candidates'
@@ -1510,5 +1342,5 @@ papers:
   summary: Evaluating large batches of cryptographic submissions demands sustained scrutiny across mathematical design, security
     proofs, concrete parameters, and implementation code. Although large language mode
   heuristic_score: 5
-  added_date: '2026-12-02'
+  added_date: '2026-12-04'
   authors: []

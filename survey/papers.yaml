@@ -54483,3 +54483,99 @@ papers:
   - LED
   fetched_date: '2026-12-02'
   source: eprint
+- id: speck_signatures_from_2026
+  title: 'SPECK: Signatures from Permutation Equivalence of Codes and Kernels'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/923
+  directions:
+  - permutation_layer
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: The ongoing search for secure post-quantum cryptographic primitives has led to the development of numerous novel
+    digital signature schemes. In this paper we introduce $\mathsf{SPECK}$, a new signature
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - permutation
+  - PRESENT
+  - SPECK
+  - LED
+  fetched_date: '2026-12-04'
+  source: eprint
+- id: simdaware_homomorphic_compression_2026
+  title: SIMD-Aware Homomorphic Compression and Application to Private Database Query
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3131
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: In a Private Database Query (PDQ) protocol, a server maintains a database, and users submit queries to retrieve
+    records that satisfy specific conditions without revealing their interests to the server
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - PRESENT
+  fetched_date: '2026-12-04'
+  source: eprint
+- id: spectral_puncturing_statistical_2026
+  title: 'Spectral Puncturing: Statistical Theory and Key Recovery for Full-Round PRESENT'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3128
+  directions:
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: 'We develop a statistical framework for multidimensional linear key recovery
+
+    with spectral puncturing and instantiate it for PRESENT. Bijective
+
+    pushforwards place core correlations and observable chara'
+  status: pending_review
+  matched_keywords:
+  - permutation
+  - PRESENT
+  fetched_date: '2026-12-04'
+  source: eprint
+- id: rheo_onesided_scalar_2026
+  title: 'Rheo: One-Sided Scalar Clipping for Communication-Efficient Secret-Shared DP-SGD'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3126
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Secret-shared differentially private training lets institutions outsource training to servers: secret sharing
+    keeps the records confidential, and DP-SGD protects the released model. In existing protoc'
+  status: pending_review
+  matched_keywords:
+  - differential
+  - PRESENT
+  fetched_date: '2026-12-04'
+  source: eprint
+- id: witness_encryption_from_2026
+  title: Witness Encryption from Merkle Puzzles
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3124
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Recent advances in cryptanalysis have drawn fresh attention to the assumptions underlying public-key cryptography,
+    and we would like to base cryptography on the weakest assumptions we can. How much of
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-04'
+  source: eprint
