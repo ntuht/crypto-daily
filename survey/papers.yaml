@@ -54579,3 +54579,509 @@ papers:
   - LED
   fetched_date: '2026-12-04'
   source: eprint
+- id: on_the_complexity_2026_2
+  title: On the Complexity of the F4 Algorithm for MQ Systems
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3150
+  directions:
+  - invariant
+  ciphers: []
+  significance: medium
+  summary: F4 complexity estimates are important for the security analysis of multivariate signatures. For m regular homogeneous
+    quadrics in m variables, the dense Macaulay bound is O*(2^(2ωm)). At ω = 2.81, Kou
+  status: pending_review
+  matched_keywords:
+  - invariant
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: differential_fault_attacks_2026
+  title: Differential Fault Attacks on MQOM, Breaking the Heart of Multivariate Evaluation
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/1895
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'MQOM is one of the fourteen remaining candidates in the
+
+    second round of the NIST post-quantum signature standardization process.
+
+    Introduced in 2023, MQOM instantiates the Multi-Party Computation
+
+    in th'
+  status: pending_review
+  matched_keywords:
+  - differential
+  - PRESENT
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: hattrick_efficient_dishonestmajority_2026
+  title: 'HatTrick: Efficient Dishonest-Majority MPC with Half-Authenticated Triples'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3136
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Secure multiparty computation (MPC) with malicious security against a dishonest majority is classically achieved
+    using authenticated multiplication triples (AMTs), which for three or more parties are '
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: nonhomomorphic_key_blinding_2026
+  title: Non-Homomorphic Key Blinding from Symmetric Primitives
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/1193
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Key Blinding Signature Schemes allow to derive so-called blinded keys from
+
+    public keys, which can be used to verify signatures created with the secret key.
+
+    At the same time, neither the blinded keys n'
+  status: pending_review
+  matched_keywords:
+  - AES
+  - LED
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: constantsize_innerproduct_arguments_2026
+  title: Constant-Size Inner-Product Arguments for Group-Scalar Relations and Their Applications
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/1522
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: 'Many cryptographic protocols require succinct proofs of linear relations among public keys or other group elements,
+    even when the prover does not know their discrete logarithms. For example, a prover '
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - LED
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: hiae_a_new_2026
+  title: 'HiAE: A New Performance Record for AES-Based Authenticated Encryption'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/377
+  directions:
+  - aead
+  ciphers: []
+  significance: medium
+  summary: With the growth of data-center traffic and the frequent transfer of petabyte-scale backups, secure data exchange
+    has to become faster still. Rocca was the first AEAD to pass 100 Gbps on x86 processors
+  status: pending_review
+  matched_keywords:
+  - AEAD
+  - authenticated encryption
+  - AES
+  - PRESENT
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: a_quadratic_modeling_2026
+  title: A Quadratic Modeling of Exact Syndrome Decoding from Carry-Save Adders
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3162
+  directions:
+  - algebraic
+  ciphers: []
+  significance: medium
+  summary: Algebraic attacks on the Syndrome Decoding Problem (SDP) model it as a system of polynomial equations and solve
+    it with Gr\"obner basis techniques. The main difficulty is the Hamming-weight constraint
+  status: pending_review
+  matched_keywords:
+  - algebraic attack
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: deniable_sortition_how_2026
+  title: 'Deniable Sortition: How to Sample a Private and Deniable Jury'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3161
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: A sortition is an approach to collective decision-making where a committee is sampled at random from a set of voters
+    (jurors), and the committee is tasked with making a decision. Random sampling is me
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: loki_updatable_anonymous_2026
+  title: 'Loki: Updatable Anonymous Credentials from Dynamic zkSNARKs'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3160
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: 'Anonymous credentials enable privacy-preserving authentication by allowing users to prove possession of valid
+    credentials without revealing their sensitive attributes. This area has attracted growing '
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: spectral_uniformity_of_2026
+  title: Spectral uniformity of the AES superbox
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3159
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: This paper uses iterative methods from numerical linear algebra to compute the top singular values of the difference-distribution
+    matrix of the AES superbox. These singular values are important parame
+  status: pending_review
+  matched_keywords:
+  - AES
+  - LED
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: exact_multiplicative_complexity_2026
+  title: Exact multiplicative complexity of multi-operand addition and bit heaps
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3158
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: The multiplicative complexity of a Boolean function is the minimum number of AND gates in a circuit over $\{\wedge,\oplus,1\}$.
+    It measures the cost of evaluating the function in secure multi-party co
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: vectorial_boolean_functions_2026
+  title: Vectorial Boolean Functions with High Linear and Differential Branch Numbers
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3157
+  directions:
+  - linear
+  - permutation_layer
+  - linear_diffusion
+  - sbox
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'The resistance of S-boxes to differential and linear cryptanalysis is commonly evaluated through differential
+    uniformity and linearity. However, for ciphers with limited diffusion layers, such as bit '
+  status: pending_review
+  matched_keywords:
+  - differential
+  - linear cryptanalysis
+  - S-box
+  - permutation
+  - diffusion
+  - MDS
+  - branch number
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: additive_overlaps_of_2026
+  title: Additive Overlaps of Inverted MDS Code Cosets in a Reused-Key Information-Theoretic Model
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3156
+  directions:
+  - linear_diffusion
+  ciphers: []
+  significance: medium
+  summary: We study a reused-key model in which independent plaintext blocks, uniformly distributed on a coset of a linear
+    $[n,k]$ code over $\mathbb{F}_q$, $q=2^m$, are transformed by a public bijection and mas
+  status: pending_review
+  matched_keywords:
+  - MDS
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: on_zlip_combinatorial_2026
+  title: 'On ZLIP: Combinatorial Structures\\and Reduction to $\Theta(\sqrt{n})$-ZSVP'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3155
+  directions:
+  - invariant
+  ciphers: []
+  significance: medium
+  summary: 'We study the combinatorial structure of automorphism orbits in lattices
+
+    isometric to the standard Euclidean lattice $Z^n$. The search problem
+
+    $ZLIP$ asks for an orthonormal basis from an arbitrary inp'
+  status: pending_review
+  matched_keywords:
+  - invariant
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: so_you_think_2026
+  title: So You Think PC Oracle Attacks Are Already Optimized? -- Reduced Queries and More Practical Template Attacks
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3152
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Plaintext-Checking Oracles represent one of the most prominent attack vectors in side-channel analysis of ML-KEM,
+    the new NIST standard for post-quantum key exchanges.
+
+    Recent work shows that highly no'
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: specialization_of_grbner_2026
+  title: Specialization of Gröbner Bases and a Criterion for Moreno-Socías’ Conjecture
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3151
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: 'In this paper, we consider homogeneous polynomial sequences with prescribed degrees in a fixed polynomial ring
+    over an infinite field of arbitrary characteristic.
+
+    We ask when the leading monomials of '
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: ideal_lattices_ideal_2026
+  title: Ideal Lattices, Ideal Class Groups and Parameter Choices for Ring-LWE
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3149
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'The Ring Learning with Errors (RLWE) problem is widely believed to be computationally hard and underpins many
+    modern lattice-based cryptographic  constructions. Its hardness is supported by a quantum '
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: security_analysis_of_2026_2
+  title: Security Analysis of Badger Under the Verifier-Selectable Assurance
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3147
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Message Authentication Codes (MACs) hold an important position in modern cryptography and information security.
+    This paper focuses on Badger, a universal-hash-based MAC that is specified in the intern
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: are_two_nonlinear_2026
+  title: 'Are Two Nonlinear Components Enough: Frobenius-Exponent Parameterization and the Algebraic Limits of Mersenne-Based
+    OWFs'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3146
+  directions:
+  - sbox
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: In VOLE-in-the-head signatures, the proof size is governed by the constraint degree \(d\) and the witness length
+    \(\ell\) of the underlying one-way function. To maximize efficiency, \(d\) is typically
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - S-box
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: unsupervised_goldenchipfree_hardware_2026
+  title: Unsupervised Golden-Chip-Free Hardware Trojan Detection via Dual-Domain Autoencoder
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3144
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Hardware Trojan detection is an important problem in hardware security, especially for fabricated chips and end
+    products where malicious modifications may be introduced during manufacturing or later s
+  status: pending_review
+  matched_keywords:
+  - AES
+  - LED
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: menthe_fully_homomorphic_2026
+  title: 'MentHE: Fully Homomorphic Encryption with Fast Amortized Bootstrapping'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3143
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Amortized bootstrapping provides an efficient way to refresh many ciphertexts simultaneously in FHEW-style cryptosystems.
+    Recently, Guimarães, Pereira, and van Leeuwen (ASIACRYPT 2023) presented the f
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: counterexamples_to_hardness_2026
+  title: Counterexamples to Hardness Amplification of Inefficiently Verifiable Puzzles and NIZK Soundness
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3142
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: Is solving many problems harder than solving a single one? We consider efficiently generated puzzles with a potentially
+    inefficient verification procedure that checks whether a candidate solution is v
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - LED
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: postai_cryptography_is_2026
+  title: 'Post-AI Cryptography: Is Cryptographic Security Ready for AI-Driven Cryptanalysis?'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3141
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Advances in artificial intelligence affect both the cost of cryptanalytic attacks and the process of discovering
+    them. In 2026, research with frontier language models led to the withdrawal of a lattic
+  status: pending_review
+  matched_keywords:
+  - AES
+  - LED
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: comments_on_dualserver_2026
+  title: Comments on “Dual-Server Public-Key Authenticated Searchable Encryption With Constant Trapdoor Against Inside Keyword
+    Guessing Attacks”
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3140
+  directions:
+  - aead
+  ciphers: []
+  significance: medium
+  summary: Yang \emph{et al.} (IEEE TIFS, 2026) proposed a dual-server public-key authenticated encryption with keyword search
+    (PAEKS) scheme with constant trapdoor, in which a transfer server (TS) re-randomizes
+  status: pending_review
+  matched_keywords:
+  - authenticated encryption
+  - PRESENT
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: improved_column_bounds_2026
+  title: Improved Column Bounds for Solving ℓ∞-SIS
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3139
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: 'We sharpen the column bounds for solving the Short Integer Solution (SIS) problem in deterministic polynomial
+    time. For an arbitrary $n$-row matrix over a prime field $F_q$, we seek a nonzero integer '
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: cure_robust_blind_2026
+  title: 'CURE: Robust Blind Side-Channel Analysis under Noisy Pseudo-Labels'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3135
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Most existing Side-Channel Analysis (SCA)  techniques require knowledge of the corresponding plaintexts or ciphertexts,
+    which may be inaccessible in practical settings such as OCB-mode encryption and '
+  status: pending_review
+  matched_keywords:
+  - AES
+  - Ascon
+  - LED
+  fetched_date: '2026-12-05'
+  source: eprint
+- id: concise_garbled_ram_2026
+  title: Concise Garbled RAM
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3133
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Garbled circuits enable constant-round secure computation for fixed circuits, but many private computations require
+    reading and updating a large state at data-dependent locations. Garbled RAM (GRAM) [
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-05'
+  source: eprint
