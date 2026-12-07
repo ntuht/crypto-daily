@@ -55085,3 +55085,210 @@ papers:
   - LED
   fetched_date: '2026-12-05'
   source: eprint
+- id: tagfriendly_lattice_sampler_2026
+  title: Tag-Friendly Lattice Sampler and Applications
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/083
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: The NIST lattice-based cryptographic standards are set to be widely adopted, offering solutions to the most common
+    cryptographic needs, namely key establishment and authentication (signature). This sh
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-07'
+  source: eprint
+- id: palette_scalable_and_2026
+  title: 'Palette: Scalable and Accurate Private Vector Search'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3178
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Private vector search lets a client find similar items in a server's collection without revealing its query. Existing
+    single-server systems pay for accuracy at scale with large client state, many roun
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-07'
+  source: eprint
+- id: a_new_algebraic_2026
+  title: A New Algebraic Attack on a Family of  RSA-type Systems
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3177
+  directions:
+  - algebraic
+  ciphers: []
+  significance: medium
+  summary: 'The security of various cryptographic schemes often depends on the difficulty of solving certain polynomial equations.  In
+    this paper, we propose an efficient method for solving a family of equations '
+  status: pending_review
+  matched_keywords:
+  - algebraic attack
+  fetched_date: '2026-12-07'
+  source: eprint
+- id: succinct_interactive_commitments_2026
+  title: Succinct Interactive Commitments and Arguments for NP from Exponentially Hard Regular One-Way Functions
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3176
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: We construct succinct public-coin interactive arguments for $\mathsf{NP}$ from exponentially hard regular one-way
+    functions, in which every image point has the same known number of preimages; injectiv
+  status: pending_review
+  matched_keywords:
+  - MITM
+  fetched_date: '2026-12-07'
+  source: eprint
+- id: the_price_of_2026_1
+  title: The Price of Long Linear Tweakeys in (Tweakable) Even-Mansour Ciphers
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3173
+  directions:
+  - tweakable
+  - permutation_layer
+  - boomerang
+  - related_key
+  ciphers: []
+  significance: medium
+  summary: Authenticated-encryption modes can use the public tweak to encode a nonce or block counter, and longer tweaks can
+    help them process data with fewer cipher calls. With linear tweak mixing, distinct twe
+  status: pending_review
+  matched_keywords:
+  - boomerang
+  - related-key
+  - permutation
+  - tweakable
+  fetched_date: '2026-12-07'
+  source: eprint
+- id: stitching_the_tree_2026
+  title: 'Stitching the Tree: Constant-Round Dealer-Free Distributed Point Functions'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3170
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: PCGs, PCFs, secure ML and ORAM applications rely on distributed generation of Distributed Point Function (DPF)
+    key pairs, where two parties are required to generate a key pair themselves on a secret-s
+  status: pending_review
+  matched_keywords:
+  - AES
+  fetched_date: '2026-12-07'
+  source: eprint
+- id: practical_masterkey_recovery_2026
+  title: Practical Master-Key Recovery against Blink64 in the Weak-Key Setting
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3168
+  directions:
+  - lightweight
+  - milp_sat_cp
+  - invariant
+  - low_latency
+  - tweakable
+  - differential
+  ciphers: []
+  significance: medium
+  summary: $\texttt{Blink}$ is a family of tweakable block ciphers optimised for ultra-low latency. It was originally designed
+    to be an instance of the Three-Hash Framework (THF), a beyond-birthday-bound mode of
+  status: pending_review
+  matched_keywords:
+  - differential
+  - invariant
+  - SAT
+  - block cipher
+  - tweakable
+  - low latency
+  - Midori
+  fetched_date: '2026-12-07'
+  source: eprint
+- id: endtoend_hardlabel_cryptanalytic_2026
+  title: End-to-End Hard-Label Cryptanalytic Extraction of GeLU Networks and Others
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3167
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: "Smooth non-linear activations (e.g., GELU) are widely used in modern deep neural networks, including large language\
+    \ models. \nAt CRYPTO 2026, Asselineau {et al.} extended cryptanalytic model extraction"
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-07'
+  source: eprint
+- id: one_for_one_2026
+  title: 'One for One: Single-Trace ML-KEM Key Recovery from a Known Answer Test'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3166
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Profiled side-channel attacks on ML-KEM need a clone device and many profiling traces. Yet security standards require
+    the target device itself to run a Known Answer Test on public inputs. We present O
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-07'
+  source: eprint
+- id: matrange_scrutinizing_the_2026
+  title: 'MatRange: Scrutinizing the Succinctness of Range Proofs via Matrix Commitments'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3165
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: Recent pairing-based range proofs achieve constant proof size and verifier complexity for batched range proofs,
+    but these asymptotic guarantees do not capture their concrete communication and verifica
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - PRESENT
+  fetched_date: '2026-12-07'
+  source: eprint
+- id: decoding_pseudorandom_code_2026
+  title: Decoding Pseudorandom Code Obliviously
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3164
+  directions:
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: 'Pseudorandom codes (PRCs) enable cryptographic watermarking for large language models (LLMs), but decoding, and
+    so watermark detection, is designated-verifier: either the key goes to every verifier, o'
+  status: pending_review
+  matched_keywords:
+  - permutation
+  - LED
+  fetched_date: '2026-12-07'
+  source: eprint
