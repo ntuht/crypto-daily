@@ -11,9 +11,9 @@
   <header>
     <div class="container">
       <h1>🔐 对称密码研究论文库</h1>
-      <div class="subtitle">Symmetric Cipher Research Paper Collection · Last updated: 2026-12-08 10:41</div>
+      <div class="subtitle">Symmetric Cipher Research Paper Collection · Last updated: 2026-12-09 10:54</div>
       <div class="stats-bar">
-        <div class="stat-item"><span class="stat-value">3019</span> 论文</div>
+        <div class="stat-item"><span class="stat-value">3048</span> 论文</div>
         <div class="stat-item"><span class="stat-value">26</span> 方向</div>
         <div class="stat-item"><span class="stat-value">108</span> 高影响</div>
         <div class="stat-item"><span class="stat-value">1973-2026</span> 年份跨度</div>
@@ -35,11 +35,11 @@
 
     <div class="main-layout">
       <div class="sidebar">
-  <div class="dir-item" data-dir="all" onclick="filterDir('all')">全部 <span class="count">3019</span></div>
+  <div class="dir-item" data-dir="all" onclick="filterDir('all')">全部 <span class="count">3048</span></div>
   <h3>📐 算法设计</h3>
-  <div class="dir-item" data-dir="lightweight" onclick="filterDir('lightweight')">轻量级密码综合 <span class="count">275</span></div>
-  <div class="dir-item" data-dir="permutation_layer" onclick="filterDir('permutation_layer')">置换层 <span class="count">209</span></div>
-  <div class="dir-item" data-dir="sbox" onclick="filterDir('sbox')">S-box 设计与评估 <span class="count">106</span></div>
+  <div class="dir-item" data-dir="lightweight" onclick="filterDir('lightweight')">轻量级密码综合 <span class="count">276</span></div>
+  <div class="dir-item" data-dir="permutation_layer" onclick="filterDir('permutation_layer')">置换层 <span class="count">212</span></div>
+  <div class="dir-item" data-dir="sbox" onclick="filterDir('sbox')">S-box 设计与评估 <span class="count">107</span></div>
   <div class="dir-item" data-dir="aead" onclick="filterDir('aead')">认证加密 (AEAD) <span class="count">87</span></div>
   <div class="dir-item" data-dir="linear_diffusion" onclick="filterDir('linear_diffusion')">线性扩散层 <span class="count">63</span></div>
   <div class="dir-item" data-dir="round_function" onclick="filterDir('round_function')">轮函数结构 <span class="count">55</span></div>
@@ -51,11 +51,11 @@
   <div class="dir-item" data-dir="key_schedule" onclick="filterDir('key_schedule')">密钥编排 <span class="count">4</span></div>
   <div class="dir-item" data-dir="high_throughput" onclick="filterDir('high_throughput')">高吞吐密码 <span class="count">2</span></div>
   <h3>🔍 算法分析</h3>
-  <div class="dir-item" data-dir="differential" onclick="filterDir('differential')">差分分析 <span class="count">1654</span></div>
-  <div class="dir-item" data-dir="milp_sat_cp" onclick="filterDir('milp_sat_cp')">MILP/SAT/CP 建模技术 <span class="count">518</span></div>
-  <div class="dir-item" data-dir="meet_in_the_middle" onclick="filterDir('meet_in_the_middle')">中间相遇 <span class="count">346</span></div>
-  <div class="dir-item" data-dir="ml_aided" onclick="filterDir('ml_aided')">ML/LLM 辅助密码分析 <span class="count">104</span></div>
-  <div class="dir-item" data-dir="invariant" onclick="filterDir('invariant')">不变量与子空间 <span class="count">81</span></div>
+  <div class="dir-item" data-dir="differential" onclick="filterDir('differential')">差分分析 <span class="count">1668</span></div>
+  <div class="dir-item" data-dir="milp_sat_cp" onclick="filterDir('milp_sat_cp')">MILP/SAT/CP 建模技术 <span class="count">525</span></div>
+  <div class="dir-item" data-dir="meet_in_the_middle" onclick="filterDir('meet_in_the_middle')">中间相遇 <span class="count">349</span></div>
+  <div class="dir-item" data-dir="ml_aided" onclick="filterDir('ml_aided')">ML/LLM 辅助密码分析 <span class="count">105</span></div>
+  <div class="dir-item" data-dir="invariant" onclick="filterDir('invariant')">不变量与子空间 <span class="count">82</span></div>
   <div class="dir-item" data-dir="linear" onclick="filterDir('linear')">线性分析 <span class="count">51</span></div>
   <div class="dir-item" data-dir="algebraic" onclick="filterDir('algebraic')">代数攻击 <span class="count">49</span></div>
   <div class="dir-item" data-dir="integral_division" onclick="filterDir('integral_division')">积分与 Division Property <span class="count">35</span></div>
@@ -67,7 +67,7 @@
 </div>
 
       <div>
-        <div class="result-count" id="resultCount">显示 3019 篇论文</div>
+        <div class="result-count" id="resultCount">显示 3048 篇论文</div>
         <div class="paper-list" id="paperList">
           
 <div class="paper-card" data-id="geo_dl2026" data-dirs="differential,linear"
@@ -37694,6 +37694,399 @@ At CRYPTO 2026, Asselineau {et al.} extended cryptanalytic model extraction</div
   <div class="paper-authors"></div>
   <div class="paper-summary">Pseudorandom codes (PRCs) enable cryptographic watermarking for large language models (LLMs), but decoding, and so watermark detection, is designated-verifier: either the key goes to every verifier, o</div>
   <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">置换层</span></div>
+</div>
+
+<div class="paper-card" data-id="hotwire_linking_zkvm_2026" data-dirs="meet_in_the_middle"
+     data-year="2026" data-significance="medium"
+     data-search="hotwire: linking zkvm tables without fingerprints   many zero-knowledge virtual machines (zkvms) split execution into one unordered table per instruction type and link those tables with a bus: a fingerprint argument proving that all tables send and rec">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3226" target="_blank">Hotwire: Linking zkVM Tables without Fingerprints</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Many zero-knowledge virtual machines (zkVMs) split execution into one unordered table per instruction type and link those tables with a bus: a fingerprint argument proving that all tables send and rec</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">中间相遇</span></div>
+</div>
+
+<div class="paper-card" data-id="srdhibe_hierarchical_identitybased_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="srd-hibe: hierarchical identity-based encryption from single ntru relations   trapdoor delegation is a fundamental technique for constructing
+lattice-based hierarchical identity-based encryption (hibe). existing lattice basis delegation techniques require the storage and manipu">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3215" target="_blank">SRD-HIBE: Hierarchical Identity-Based Encryption from Single NTRU Relations</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Trapdoor delegation is a fundamental technique for constructing
+lattice-based hierarchical identity-based encryption (HIBE). Existing lattice basis delegation techniques require the storage and manipu</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="the_algebraic_onemore_2026" data-dirs="milp_sat_cp"
+     data-year="2026" data-significance="medium"
+     data-search="the algebraic one-more misis problem and applications to threshold signatures   this paper introduces a new one-more computational problem for lattice-based cryptography, which we refer to as the algebraic one-more misis problem, or aom-misis for short. it is a modification of th">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2025/436" target="_blank">The Algebraic One-More MISIS Problem and Applications to Threshold Signatures</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">This paper introduces a new one-more computational problem for lattice-based cryptography, which we refer to as the Algebraic One-More MISIS problem, or AOM-MISIS for short. It is a modification of th</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">MILP/SAT/CP 建模技术</span></div>
+</div>
+
+<div class="paper-card" data-id="exploring_kanekos_bound_2026" data-dirs="milp_sat_cp,invariant"
+     data-year="2026" data-significance="medium"
+     data-search="exploring kaneko’s bound: on multi-edges, loops and the diameter of the supersingular $\ell$-isogeny graph   we strengthen kaneko&#x27;s bound to prove that, away from the $j$-invariant $0$, edges of multiplicity at least three can occur in the supersingular $\ell$-isogeny graph $\mathcal{g}_\ell(p)$ only if the">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2025/1361" target="_blank">Exploring Kaneko’s bound: On multi-edges, loops and the diameter of the supersingular $\ell$-isogeny graph</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">We strengthen Kaneko&#x27;s bound to prove that, away from the $j$-invariant $0$, edges of multiplicity at least three can occur in the supersingular $\ell$-isogeny graph $\mathcal{G}_\ell(p)$ only if the</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">MILP/SAT/CP 建模技术</span><span class="tag tag-direction">不变量与子空间</span></div>
+</div>
+
+<div class="paper-card" data-id="thats_amore_amortized_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="that’s amore: amortized efficiency for pairing delegation   over two decades since their introduction in 2005, all major verifiable pairing delegation protocols for public inputs have been designed to ensure unconditional security.  however,  we note that a de">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2025/542" target="_blank">That’s AmorE: Amortized Efficiency for Pairing Delegation</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Over two decades since their introduction in 2005, all major verifiable pairing delegation protocols for public inputs have been designed to ensure unconditional security.  However,  we note that a de</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="a_practical_preimage_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="a practical preimage attack on the 31-step md5 compression function   we present a practical preimage attack on the 31-step reduced md5 compression function for any fixed chaining value, including the standard rfc 1321 initialization vector (iv). in the literature, auma">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3229" target="_blank">A Practical Preimage Attack on the 31-Step MD5 Compression Function</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">We present a practical preimage attack on the 31-step reduced MD5 compression function for any fixed chaining value, including the standard RFC 1321 initialization vector (IV). In the literature, Auma</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="on_the_insecurity_2026_1" data-dirs="ml_aided"
+     data-year="2026" data-significance="medium"
+     data-search="on the (in)security of zero-knowledge quantized inference   zero-knowledge proofs of machine learning (zkml) let an ai service provider prove an inference while hiding the model parameters. recent zkml systems prove quantized inference by publishing the quanti">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3228" target="_blank">On the (In)Security of Zero-Knowledge Quantized Inference</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Zero-knowledge proofs of machine learning (ZKML) let an AI service provider prove an inference while hiding the model parameters. Recent ZKML systems prove quantized inference by publishing the quanti</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">ML/LLM 辅助密码分析</span></div>
+</div>
+
+<div class="paper-card" data-id="aesop_postquantum_oblivious_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="aesop: post-quantum oblivious prfs from nist assumptions   an oblivious pseudo-random function (oprf) is an important building block in various applications, notably privacy pass. however, existing actively secure, post-quantum (pq) oprfs all require non-stan">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3223" target="_blank">AESOP: Post-Quantum Oblivious PRFs from NIST Assumptions</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">An oblivious pseudo-random function (OPRF) is an important building block in various applications, notably Privacy Pass. However, existing actively secure, post-quantum (PQ) OPRFs all require non-stan</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="foundations_of_anamorphic_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="foundations of anamorphic functional encryption: framework and constructions   anamorphic encryption has been constructed exclusively on top of public-key encryption (pke) schemes so far to guarantee security even when a dictator has access to the receiver’s secret key. while va">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3221" target="_blank">Foundations of Anamorphic Functional Encryption: Framework and Constructions</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Anamorphic encryption has been constructed exclusively on top of public-key encryption (PKE) schemes so far to guarantee security even when a dictator has access to the receiver’s secret key. While va</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="onevec_compact_zeroknowledge_2026" data-dirs="permutation_layer"
+     data-year="2026" data-significance="medium"
+     data-search="onevec: compact zero-knowledge preimage proofs for sha3-256 and ascon-hash256   we extended to keccak and ascon our observation that one old sponge hash design, gage, can be expressed with one binary state vector and one and layer per transform (and, for keccak and ascon, per rou">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3220" target="_blank">OneVec: Compact Zero-Knowledge Preimage Proofs for SHA3-256 and Ascon-Hash256</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">We extended to Keccak and Ascon our observation that one old sponge hash design, GAGE, can be expressed with one binary state vector and one AND layer per transform (and, for Keccak and Ascon, per rou</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">置换层</span></div>
+</div>
+
+<div class="paper-card" data-id="dont_prove_mldsa_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="don’t prove ml-dsa, rerandomize it: device binding for post-quantum anonymous credentials   anonymous credentials enable privacy-preserving authentication, in which users disclose only the minimal information necessary and presentations are unlinkable. to make credentials non-transferable, d">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3219" target="_blank">Don’t Prove ML-DSA, Rerandomize It: Device Binding for Post-Quantum Anonymous Credentials</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Anonymous credentials enable privacy-preserving authentication, in which users disclose only the minimal information necessary and presentations are unlinkable. To make credentials non-transferable, d</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="batchedibe_standard_model_2026" data-dirs="milp_sat_cp"
+     data-year="2026" data-significance="medium"
+     data-search="batched-ibe: standard model, standard static assumptions and more   batched identity-based encryption [crypto&#x27;25] (batched-ibe) allows the user to compress multiple identities into a succinct digest and then use this digest together with a batch label to request a sec">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3217" target="_blank">Batched-IBE: Standard Model, Standard Static Assumptions and More</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Batched Identity-Based Encryption [CRYPTO&#x27;25] (Batched-IBE) allows the user to compress multiple identities into a succinct digest and then use this digest together with a batch label to request a sec</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">MILP/SAT/CP 建模技术</span></div>
+</div>
+
+<div class="paper-card" data-id="exact_weight_enumerators_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="exact weight enumerators of binary linear codes in polynomial space   we present a deterministic, polynomial-space algorithm that computes the exact weight enumerator of any coset of a binary linear code of length $n$ and dimension $n/2$ in $o^*(2^{0.390n})$ bit operati">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3216" target="_blank">Exact weight enumerators of binary linear codes in polynomial space</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">We present a deterministic, polynomial-space algorithm that computes the exact weight enumerator of any coset of a binary linear code of length $n$ and dimension $n/2$ in $O^*(2^{0.390n})$ bit operati</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="integral_cryptanalysis_of_2026" data-dirs="lightweight"
+     data-year="2026" data-significance="medium"
+     data-search="integral cryptanalysis of aradi   this note describes a key-recovery attack on the block cipher aradi using $2^{128} - 2^{40}$ chosen plaintexts and time equivalent to less than $2^{241}$ encryptions. it requires $2^{141}$ bits of mem">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3214" target="_blank">Integral cryptanalysis of ARADI</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">This note describes a key-recovery attack on the block cipher ARADI using $2^{128} - 2^{40}$ chosen plaintexts and time equivalent to less than $2^{241}$ encryptions. It requires $2^{141}$ bits of mem</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">轻量级密码综合</span></div>
+</div>
+
+<div class="paper-card" data-id="on_the_computational_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="on the computational feasibility of quasi-polynomial quantum algorithms for integral and module lattices: a reproducibility and resource analysis   anthropic published a paper entitled $\textit{galactic quasi-polynomial quantum algorithms for integral and module lattices}$, presenting new theoretical results for structured lattice problems.
+motiv">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3212" target="_blank">On the Computational Feasibility of Quasi-Polynomial Quantum Algorithms for Integral and Module Lattices: A Reproducibility and Resource Analysis</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Anthropic published a paper entitled $\textit{Galactic quasi-polynomial quantum algorithms for integral and module lattices}$, presenting new theoretical results for structured lattice problems.
+Motiv</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="calla_confidential_assets_2026" data-dirs="meet_in_the_middle"
+     data-year="2026" data-significance="medium"
+     data-search="calla: confidential assets from lattice lookup arguments   confidential transactions and confidential assets schemes allow users to hide the amounts and asset types used in transactions while still letting anyone verify that the transfer is valid. many deploy">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3211" target="_blank">CALLA: Confidential Assets from Lattice Lookup Arguments</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Confidential Transactions and Confidential Assets schemes allow users to hide the amounts and asset types used in transactions while still letting anyone verify that the transfer is valid. Many deploy</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">中间相遇</span></div>
+</div>
+
+<div class="paper-card" data-id="correlation_intractability_from_2026" data-dirs="milp_sat_cp"
+     data-year="2026" data-significance="medium"
+     data-search="correlation intractability from satisfiability compression   correlation intractability is a property of a hash function $h$ that makes it hard for an efficient adversary to find an input $x$ satisfying a fixed sparse relation $r(x,h(x))$, even given the descri">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3210" target="_blank">Correlation Intractability from Satisfiability Compression</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Correlation intractability is a property of a hash function $H$ that makes it hard for an efficient adversary to find an input $x$ satisfying a fixed sparse relation $R(x,H(x))$, even given the descri</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">MILP/SAT/CP 建模技术</span></div>
+</div>
+
+<div class="paper-card" data-id="lowmemory_and_faster_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="low-memory and faster snova on arm cortex-m4   snova is a multivariate signature scheme in the third round of the nist process for additional post-quantum signatures, and its public key has only 376 bytes at security level i. but signing and verif">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3207" target="_blank">Low-memory and Faster SNOVA on ARM Cortex-M4</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">SNOVA is a multivariate signature scheme in the third round of the NIST process for additional post-quantum signatures, and its public key has only 376 bytes at security level I. But signing and verif</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="a_unified_framework_2026_2" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="a unified framework for hard-label cryptanalytic extraction of piecewise-linear neural networks   model extraction has emerged as a cryptanalytic challenge to the confidentiality of neural network parameters. most work in the hard-label setting, where each query reveals only the predicted class, h">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3206" target="_blank">A Unified Framework for Hard-Label Cryptanalytic Extraction of Piecewise-Linear Neural Networks</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Model extraction has emerged as a cryptanalytic challenge to the confidentiality of neural network parameters. Most work in the hard-label setting, where each query reveals only the predicted class, h</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="three_repetitions_suffice_2026" data-dirs="milp_sat_cp"
+     data-year="2026" data-significance="medium"
+     data-search="three repetitions suffice: concrete raa bounds for private msm outsourcing   multi-scalar multiplications (msms) are among the most expensive operations in many zero-knowledge proof systems and other cryptographic applications. outsourcing msm computations can therefore substa">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3205" target="_blank">Three Repetitions Suffice: Concrete RAA Bounds for Private MSM Outsourcing</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Multi-scalar multiplications (MSMs) are among the most expensive operations in many zero-knowledge proof systems and other cryptographic applications. Outsourcing MSM computations can therefore substa</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">MILP/SAT/CP 建模技术</span></div>
+</div>
+
+<div class="paper-card" data-id="exploiting_multiple_residue_2026" data-dirs="sbox,permutation_layer"
+     data-year="2026" data-significance="medium"
+     data-search="exploiting multiple residue relations in cico attacks on polocolo   polocolo uses a power-residue s-box to reduce zero-knowledge circuit cost. ha et al. studied the cico-2 problem for its underlying permutation, which asks for an input and its corresponding output bot">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3204" target="_blank">Exploiting Multiple Residue Relations in CICO Attacks on Polocolo</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Polocolo uses a power-residue S-box to reduce zero-knowledge circuit cost. Ha et al. studied the CICO-2 problem for its underlying permutation, which asks for an input and its corresponding output bot</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">S-box 设计与评估</span><span class="tag tag-direction">置换层</span></div>
+</div>
+
+<div class="paper-card" data-id="nacre_nontransferable_anonymous_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="nacre: non-transferable anonymous credentials with optional anonymity revocation from supersingular elliptic-curve isogenies   we present nacre, an anonymous credential system in the line of camenisch and lysyanskaya whose security rests on isogeny-based assumptions, those of sqisign and of the mike key exchange, and on the r">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3203" target="_blank">NACRE: Non-transferable Anonymous Credentials with optional anonymity Revocation from supersingular Elliptic-curve isogenies</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">We present NACRE, an anonymous credential system in the line of Camenisch and Lysyanskaya whose security rests on isogeny-based assumptions, those of SQIsign and of the MIKE key exchange, and on the r</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="a_generalized_lattice_2026" data-dirs="milp_sat_cp"
+     data-year="2026" data-significance="medium"
+     data-search="a generalized lattice attack against some  rsa variants   the rsa cryptosystem, introduced by rivest, shamir, and adleman in 1978, has become one of the most widely used public-key cryptosystems in the world. the security of rsa relies on the difficulty of f">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3201" target="_blank">A Generalized Lattice Attack Against Some  RSA Variants</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">The RSA cryptosystem, introduced by Rivest, Shamir, and Adleman in 1978, has become one of the most widely used public-key cryptosystems in the world. The security of RSA relies on the difficulty of f</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">MILP/SAT/CP 建模技术</span></div>
+</div>
+
+<div class="paper-card" data-id="aggregate_hashbased_signatures_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="aggregate hash-based signatures via deterministic quasi   we present deterministic constructions of quasi, a hash-based,
+post-quantum aggregate signature primitive over
+pre-validated statements. surprisingly, each party can
+authenticate as few as one byte wh">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3199" target="_blank">Aggregate Hash-Based Signatures via Deterministic QUASI</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">We present deterministic constructions of QUASI, a hash-based,
+post-quantum aggregate signature primitive over
+pre-validated statements. Surprisingly, each party can
+authenticate as few as one byte wh</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="just_hit_the_2026" data-dirs="permutation_layer"
+     data-year="2026" data-significance="medium"
+     data-search="just hit the bound: tight b/3 bits of indifferentiability security for the jh mode   the sponge construction is a standard approach for permutation-based hashing. operating on a permutation size of $b=r+c$ bits, it absorbs and squeezes at a rate of $r$ bits, and enjoys $c/2$ bits of i">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3198" target="_blank">Just Hit the Bound: Tight b/3 Bits of Indifferentiability Security for the JH Mode</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">The sponge construction is a standard approach for permutation-based hashing. Operating on a permutation size of $b=r+c$ bits, it absorbs and squeezes at a rate of $r$ bits, and enjoys $c/2$ bits of i</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">置换层</span></div>
+</div>
+
+<div class="paper-card" data-id="hintfree_aggregate_signatures_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="hint-free aggregate signatures via proof composition in the plain model   an aggregate signature scheme allows individual signatures from distinct users (on potentially different messages) to be aggregated into a single, succinct signature.
+ideally, a signature should be ve">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3197" target="_blank">Hint-Free Aggregate Signatures via Proof Composition in the Plain Model</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">An aggregate signature scheme allows individual signatures from distinct users (on potentially different messages) to be aggregated into a single, succinct signature.
+Ideally, a signature should be ve</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="enriching_standardized_lattice_2026" data-dirs="meet_in_the_middle"
+     data-year="2026" data-significance="medium"
+     data-search="enriching standardized lattice signatures, generically   rich authentication primitives, such as ring signatures and anonymous credentials, offer more privacy and functionality than ordinary digital signatures. a very attractive property for such primitives">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3195" target="_blank">Enriching Standardized Lattice Signatures, Generically</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Rich authentication primitives, such as ring signatures and anonymous credentials, offer more privacy and functionality than ordinary digital signatures. A very attractive property for such primitives</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">中间相遇</span></div>
+</div>
+
+<div class="paper-card" data-id="cipher_componentwise_evaluation_2026" data-dirs="milp_sat_cp"
+     data-year="2026" data-significance="medium"
+     data-search="cipher: component-wise evaluation on complex-packed ckks for privacy-preserving logistic regression inference   logistic regression (lr) remains a workhorse model for credit scoring and
+clinical risk prediction, and outsourcing its inference raises an obvious
+privacy problem: the client must reveal its records.">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3193" target="_blank">CIPHER: Component-Wise Evaluation on Complex-Packed CKKS for Privacy-Preserving Logistic Regression Inference</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Logistic regression (LR) remains a workhorse model for credit scoring and
+clinical risk prediction, and outsourcing its inference raises an obvious
+privacy problem: the client must reveal its records.</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">MILP/SAT/CP 建模技术</span></div>
+</div>
+
+<div class="paper-card" data-id="peregrine_practical_mpcfriendly_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="peregrine: practical mpc-friendly post-quantum signatures with falcon verification   falcon offers the smallest signatures among the post-quantum signature schemes selected by nist for standardization. however, it requires floating-point arithmetic for both key generation and signing,">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3192" target="_blank">Peregrine: Practical MPC-Friendly Post-Quantum Signatures with Falcon Verification</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Falcon offers the smallest signatures among the post-quantum signature schemes selected by NIST for standardization. However, it requires floating-point arithmetic for both key generation and signing,</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
 </div>
 
 <div class="paper-card" data-id="chen2025beam" data-dirs="ml_aided,differential,automated_search"
