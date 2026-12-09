@@ -55292,3 +55292,535 @@ papers:
   - LED
   fetched_date: '2026-12-07'
   source: eprint
+- id: hotwire_linking_zkvm_2026
+  title: 'Hotwire: Linking zkVM Tables without Fingerprints'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3226
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: 'Many zero-knowledge virtual machines (zkVMs) split execution into one unordered table per instruction type and
+    link those tables with a bus: a fingerprint argument proving that all tables send and rec'
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: srdhibe_hierarchical_identitybased_2026
+  title: 'SRD-HIBE: Hierarchical Identity-Based Encryption from Single NTRU Relations'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3215
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Trapdoor delegation is a fundamental technique for constructing
+
+    lattice-based hierarchical identity-based encryption (HIBE). Existing lattice basis delegation techniques require the
+    storage and manipu'
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: the_algebraic_onemore_2026
+  title: The Algebraic One-More MISIS Problem and Applications to Threshold Signatures
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/436
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: This paper introduces a new one-more computational problem for lattice-based cryptography, which we refer to as
+    the Algebraic One-More MISIS problem, or AOM-MISIS for short. It is a modification of th
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: exploring_kanekos_bound_2026
+  title: 'Exploring Kaneko’s bound: On multi-edges, loops and the diameter of the supersingular $\ell$-isogeny graph'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/1361
+  directions:
+  - milp_sat_cp
+  - invariant
+  ciphers: []
+  significance: medium
+  summary: 'We strengthen Kaneko''s bound to prove that, away from the $j$-invariant $0$, edges of multiplicity at least three
+    can occur in the supersingular $\ell$-isogeny graph $\mathcal{G}_\ell(p)$ only if the '
+  status: pending_review
+  matched_keywords:
+  - invariant
+  - SAT
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: thats_amore_amortized_2026
+  title: 'That’s AmorE: Amortized Efficiency for Pairing Delegation'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/542
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Over two decades since their introduction in 2005, all major verifiable pairing delegation protocols for public
+    inputs have been designed to ensure unconditional security.  However,  we note that a de
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: a_practical_preimage_2026
+  title: A Practical Preimage Attack on the 31-Step MD5 Compression Function
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3229
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: We present a practical preimage attack on the 31-step reduced MD5 compression function for any fixed chaining value,
+    including the standard RFC 1321 initialization vector (IV). In the literature, Auma
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: on_the_insecurity_2026_1
+  title: On the (In)Security of Zero-Knowledge Quantized Inference
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3228
+  directions:
+  - ml_aided
+  ciphers: []
+  significance: medium
+  summary: Zero-knowledge proofs of machine learning (ZKML) let an AI service provider prove an inference while hiding the
+    model parameters. Recent ZKML systems prove quantized inference by publishing the quanti
+  status: pending_review
+  matched_keywords:
+  - machine learning
+  - LED
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: aesop_postquantum_oblivious_2026
+  title: 'AESOP: Post-Quantum Oblivious PRFs from NIST Assumptions'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3223
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: An oblivious pseudo-random function (OPRF) is an important building block in various applications, notably Privacy
+    Pass. However, existing actively secure, post-quantum (PQ) OPRFs all require non-stan
+  status: pending_review
+  matched_keywords:
+  - AES
+  - PRESENT
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: foundations_of_anamorphic_2026
+  title: 'Foundations of Anamorphic Functional Encryption: Framework and Constructions'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3221
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Anamorphic encryption has been constructed exclusively on top of public-key encryption (PKE) schemes so far to
+    guarantee security even when a dictator has access to the receiver’s secret key. While va
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: onevec_compact_zeroknowledge_2026
+  title: 'OneVec: Compact Zero-Knowledge Preimage Proofs for SHA3-256 and Ascon-Hash256'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3220
+  directions:
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: We extended to Keccak and Ascon our observation that one old sponge hash design, GAGE, can be expressed with one
+    binary state vector and one AND layer per transform (and, for Keccak and Ascon, per rou
+  status: pending_review
+  matched_keywords:
+  - permutation
+  - PRESENT
+  - Ascon
+  - LED
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: dont_prove_mldsa_2026
+  title: 'Don’t Prove ML-DSA, Rerandomize It: Device Binding for Post-Quantum Anonymous Credentials'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3219
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Anonymous credentials enable privacy-preserving authentication, in which users disclose only the minimal information
+    necessary and presentations are unlinkable. To make credentials non-transferable, d
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: batchedibe_standard_model_2026
+  title: 'Batched-IBE: Standard Model, Standard Static Assumptions and More'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3217
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: Batched Identity-Based Encryption [CRYPTO'25] (Batched-IBE) allows the user to compress multiple identities into
+    a succinct digest and then use this digest together with a batch label to request a sec
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - PRESENT
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: exact_weight_enumerators_2026
+  title: Exact weight enumerators of binary linear codes in polynomial space
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3216
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: We present a deterministic, polynomial-space algorithm that computes the exact weight enumerator of any coset of
+    a binary linear code of length $n$ and dimension $n/2$ in $O^*(2^{0.390n})$ bit operati
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: integral_cryptanalysis_of_2026
+  title: Integral cryptanalysis of ARADI
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3214
+  directions:
+  - lightweight
+  ciphers: []
+  significance: medium
+  summary: This note describes a key-recovery attack on the block cipher ARADI using $2^{128} - 2^{40}$ chosen plaintexts
+    and time equivalent to less than $2^{241}$ encryptions. It requires $2^{141}$ bits of mem
+  status: pending_review
+  matched_keywords:
+  - block cipher
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: on_the_computational_2026
+  title: 'On the Computational Feasibility of Quasi-Polynomial Quantum Algorithms for Integral and Module Lattices: A Reproducibility
+    and Resource Analysis'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3212
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Anthropic published a paper entitled $\textit{Galactic quasi-polynomial quantum algorithms for integral and module
+    lattices}$, presenting new theoretical results for structured lattice problems.
+
+    Motiv'
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: calla_confidential_assets_2026
+  title: 'CALLA: Confidential Assets from Lattice Lookup Arguments'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3211
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: Confidential Transactions and Confidential Assets schemes allow users to hide the amounts and asset types used
+    in transactions while still letting anyone verify that the transfer is valid. Many deploy
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - LED
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: correlation_intractability_from_2026
+  title: Correlation Intractability from Satisfiability Compression
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3210
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: Correlation intractability is a property of a hash function $H$ that makes it hard for an efficient adversary to
+    find an input $x$ satisfying a fixed sparse relation $R(x,H(x))$, even given the descri
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - PRESENT
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: lowmemory_and_faster_2026
+  title: Low-memory and Faster SNOVA on ARM Cortex-M4
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3207
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: SNOVA is a multivariate signature scheme in the third round of the NIST process for additional post-quantum signatures,
+    and its public key has only 376 bytes at security level I. But signing and verif
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: a_unified_framework_2026_2
+  title: A Unified Framework for Hard-Label Cryptanalytic Extraction of Piecewise-Linear Neural Networks
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3206
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Model extraction has emerged as a cryptanalytic challenge to the confidentiality of neural network parameters.
+    Most work in the hard-label setting, where each query reveals only the predicted class, h
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: three_repetitions_suffice_2026
+  title: 'Three Repetitions Suffice: Concrete RAA Bounds for Private MSM Outsourcing'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3205
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: Multi-scalar multiplications (MSMs) are among the most expensive operations in many zero-knowledge proof systems
+    and other cryptographic applications. Outsourcing MSM computations can therefore substa
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - LED
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: exploiting_multiple_residue_2026
+  title: Exploiting Multiple Residue Relations in CICO Attacks on Polocolo
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3204
+  directions:
+  - sbox
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: Polocolo uses a power-residue S-box to reduce zero-knowledge circuit cost. Ha et al. studied the CICO-2 problem
+    for its underlying permutation, which asks for an input and its corresponding output bot
+  status: pending_review
+  matched_keywords:
+  - S-box
+  - permutation
+  - LED
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: nacre_nontransferable_anonymous_2026
+  title: 'NACRE: Non-transferable Anonymous Credentials with optional anonymity Revocation from supersingular Elliptic-curve
+    isogenies'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3203
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: We present NACRE, an anonymous credential system in the line of Camenisch and Lysyanskaya whose security rests
+    on isogeny-based assumptions, those of SQIsign and of the MIKE key exchange, and on the r
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: a_generalized_lattice_2026
+  title: A Generalized Lattice Attack Against Some  RSA Variants
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3201
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: The RSA cryptosystem, introduced by Rivest, Shamir, and Adleman in 1978, has become one of the most widely used
+    public-key cryptosystems in the world. The security of RSA relies on the difficulty of f
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: aggregate_hashbased_signatures_2026
+  title: Aggregate Hash-Based Signatures via Deterministic QUASI
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3199
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'We present deterministic constructions of QUASI, a hash-based,
+
+    post-quantum aggregate signature primitive over
+
+    pre-validated statements. Surprisingly, each party can
+
+    authenticate as few as one byte wh'
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: just_hit_the_2026
+  title: 'Just Hit the Bound: Tight b/3 Bits of Indifferentiability Security for the JH Mode'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3198
+  directions:
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: The sponge construction is a standard approach for permutation-based hashing. Operating on a permutation size of
+    $b=r+c$ bits, it absorbs and squeezes at a rate of $r$ bits, and enjoys $c/2$ bits of i
+  status: pending_review
+  matched_keywords:
+  - permutation
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: hintfree_aggregate_signatures_2026
+  title: Hint-Free Aggregate Signatures via Proof Composition in the Plain Model
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3197
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'An aggregate signature scheme allows individual signatures from distinct users (on potentially different messages)
+    to be aggregated into a single, succinct signature.
+
+    Ideally, a signature should be ve'
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: enriching_standardized_lattice_2026
+  title: Enriching Standardized Lattice Signatures, Generically
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3195
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: Rich authentication primitives, such as ring signatures and anonymous credentials, offer more privacy and functionality
+    than ordinary digital signatures. A very attractive property for such primitives
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - LED
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: cipher_componentwise_evaluation_2026
+  title: 'CIPHER: Component-Wise Evaluation on Complex-Packed CKKS for Privacy-Preserving Logistic Regression Inference'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3193
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: 'Logistic regression (LR) remains a workhorse model for credit scoring and
+
+    clinical risk prediction, and outsourcing its inference raises an obvious
+
+    privacy problem: the client must reveal its records.'
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - PRESENT
+  fetched_date: '2026-12-09'
+  source: eprint
+- id: peregrine_practical_mpcfriendly_2026
+  title: 'Peregrine: Practical MPC-Friendly Post-Quantum Signatures with Falcon Verification'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3192
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Falcon offers the smallest signatures among the post-quantum signature schemes selected by NIST for standardization.
+    However, it requires floating-point arithmetic for both key generation and signing,
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-09'
+  source: eprint
