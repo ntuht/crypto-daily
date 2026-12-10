@@ -55824,3 +55824,59 @@ papers:
   - PRESENT
   fetched_date: '2026-12-09'
   source: eprint
+- id: multiparty_distributed_point_2026
+  title: Multi-Party Distributed Point Functions with Polylogarithmic Key Size from Invariants of  Matrices
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/978
+  directions:
+  - milp_sat_cp
+  - invariant
+  ciphers: []
+  significance: medium
+  summary: Distributed point functions (DPFs), introduced in 2014, are a widely used primitive in secure computation for a
+    wide variety of applications. However, until recently, constructions for DPFs with polyl
+  status: pending_review
+  matched_keywords:
+  - invariant
+  - SAT
+  - PRESENT
+  fetched_date: '2026-12-10'
+  source: eprint
+- id: chosenciphertext_security_for_2026_1
+  title: Chosen-Ciphertext Security for Functional Encryption with Multiple Users
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/025
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: Functional Encryption (FE) is a powerful cryptographic primitive that allows for fine-grained computation over
+    encrypted data. Notions of FE in the multi-user setting (Goldwasser et al. at Eurocrypt’1
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - LED
+  fetched_date: '2026-12-10'
+  source: eprint
+- id: masking_out_of_2026
+  title: 'Masking Out of Order: Side-Channel Leaks from Software-Masked Cryptography on Out-of-Order Processors'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/123
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Masking is the primary countermeasure against differential power analysis, with formal guarantees derived under
+    simplified execution models. These models, however, fail to capture the micro-architectu
+  status: pending_review
+  matched_keywords:
+  - differential
+  - PRESENT
+  fetched_date: '2026-12-10'
+  source: eprint
