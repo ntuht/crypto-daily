@@ -55880,3 +55880,317 @@ papers:
   - PRESENT
   fetched_date: '2026-12-10'
   source: eprint
+- id: teebleed_trustboundary_vulnerabilities_2026
+  title: 'TEEBleed: Trust-Boundary Vulnerabilities in TEE-Protected DNN Frameworks'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3245
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: On-device deep neural network (DNN) inference can use a Trusted Execution Environment (TEE) to protect model state
+    from a compromised Rich Execution Environment (REE). Running an entire model in the r
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-11'
+  source: eprint
+- id: mars_lowleakage_multi_2026
+  title: 'MARS: Low-Leakage Multi Adversarial Owner and Reader Replication-free Searchable Encryption from Private Information
+    Retrieval'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/2013
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'In searchable encryption, a data owner outsources data to a server with the goal of allowing efficient search
+    by clients. A multimap associates keywords with a variable number of documents. Multimaps '
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-11'
+  source: eprint
+- id: the_first_practical_2026
+  title: The First Practical Semi-Free-Start Collision for Full RIPEMD-128
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3251
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: RIPEMD-128 is a 128-bit cryptographic hash function introduced by Dobbertin, Bosselaers, and Preneel in 1996 and
+    standardized in ISO/IEC~10118-3. In this paper, we present the first practical semi-fre
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-11'
+  source: eprint
+- id: comments_on_paews_2026
+  title: 'Comments on “PAEWS: Public-Key Authenticated Encryption With Wildcard Search Over Outsourced Encrypted Data”'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3248
+  directions:
+  - aead
+  ciphers: []
+  significance: medium
+  summary: 'Luo et al. (IEEE TIFS, 2025) proposed public-key authenticated
+
+    encryption with wildcard search (PAEWS) and claimed ciphertext
+
+    indistinguishability (CI) and trapdoor indistinguishability (TI) under the'
+  status: pending_review
+  matched_keywords:
+  - authenticated encryption
+  fetched_date: '2026-12-11'
+  source: eprint
+- id: amortizing_sdith_proofs_2026
+  title: 'Amortizing SDitH Proofs: Direct Sums and Joint Signatures'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3247
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: MPC-in-the-Head techniques allow post-quantum signatures to be built from hard problems without requiring a trapdoor.
+    SDitH builds on the Regular Syndrome Decoding (RSD) problem and is the only code-b
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - PRESENT
+  fetched_date: '2026-12-11'
+  source: eprint
+- id: improved_keyrecovery_tool_2026
+  title: Improved Key-Recovery Tool for Optimizing Differential Attacks
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3246
+  directions:
+  - round_function
+  - differential
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: The key-recovery phase of differential attacks is often not performed optimally or efficiently. Several efforts
+    have been made in this direction but remain insufficient, as newly published differentia
+  status: pending_review
+  matched_keywords:
+  - differential
+  - permutation
+  - SPN
+  - PRESENT
+  - RECTANGLE
+  fetched_date: '2026-12-11'
+  source: eprint
+- id: verified_but_vacuous_2026
+  title: 'Verified but Vacuous: Lessons from Formalizing the XOR-then-MAC Combiner with an LLM'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3244
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: Hybrid schemes combine classical and post-quantum primitives to mitigate the risk of both quantum adversaries and
+    other cryptanalytic advances. Hybrid Key Encapsulation Mechanisms (KEMs) aiming for ac
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2026-12-11'
+  source: eprint
+- id: if_lattices_weaken_2026
+  title: 'If Lattices Weaken: A Cryptographic-Engineering View of FHE and Advanced Cryptography'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3242
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Lattice-based cryptography underlies the new post-quantum standards ML-KEM and ML-DSA, but also fully homomorphic
+    encryption (FHE), private information retrieval (PIR), zero-knowledge proofs, secure m
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-11'
+  source: eprint
+- id: eellellpoly_on_ellpolynomials_2026
+  title: 'E$\ell\ell$Poly: On $\ell-$Polynomials for Isogeny-based Cryptography and zk-SNARKs'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3241
+  directions:
+  - invariant
+  ciphers: []
+  significance: medium
+  summary: The advent of quantum computing poses significant challenges to the security of many cryptographic systems. This
+    motivates the development and analysis of mathematical structures suitable for post-qua
+  status: pending_review
+  matched_keywords:
+  - invariant
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-11'
+  source: eprint
+- id: preservation_of_speculative_2026
+  title: Preservation of Speculative Constant-Time across Library Boundaries
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3240
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Cryptographic libraries written in Jasmin are checked to be speculatively constant-time (SCT) and compiled by a
+    verified compiler, yet they run inside unverified programs that share their registers, t
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-11'
+  source: eprint
+- id: spaceefficient_quantum_algorithm_2026
+  title: Space-Efficient Quantum Algorithm for the CSIDH Group Action
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3238
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: We study the quantum circuit resources required to implement the class-group action oracle in Kuperberg's hidden-shift
+    attack on CSIDH. Following Bonnetain and Schrottenloher, we account for reversibl
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-11'
+  source: eprint
+- id: argonaut_largebatch_amortized_2026
+  title: 'Argonaut: Large-Batch Amortized Circuit Bootstrapping via NTRU'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3237
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: Fully homomorphic encryption (FHE) enables computation directly on encrypted data, with TFHE particularly suited
+    to logic-intensive workloads through versatile bootstrapping capabilities. However, boo
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-11'
+  source: eprint
+- id: ringbound_linkable_ring_2026
+  title: Ring-Bound Linkable Ring Signatures with Constant Online Cost
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3236
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Linkable ring signatures hide the signer while allowing a verifier to detect signatures made with the same private
+    key. When many signatures share one set of members, reprocessing the ring for each si
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-11'
+  source: eprint
+- id: matnova_asymptotically_efficient_2026
+  title: 'MatNova: Asymptotically Efficient Matrix Triple PCGs with GPU Acceleration'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3233
+  directions:
+  - ml_aided
+  ciphers: []
+  significance: medium
+  summary: Efficient secure two-party computation (2PC) relies on correlated randomness. Pseudorandom correlation generators
+    (PCGs) provide an efficient way to generate it from short correlated seeds that partie
+  status: pending_review
+  matched_keywords:
+  - machine learning
+  - PRESENT
+  fetched_date: '2026-12-11'
+  source: eprint
+- id: ldlwe_an_lwebased_2026
+  title: 'LDLWE: An LWE-Based PKE/KEM Using Low-Density Lattice Codes'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3232
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Low-Density Lattice Codes (LDLCs) offer sparse
+
+    lattice representations and efficient iterative decoding, making
+
+    them attractive for lattice-based cryptography. However, previous
+
+    LDLC-based cryptosyste'
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-11'
+  source: eprint
+- id: more_efficient_secure_2026
+  title: More Efficient Secure Multiparty Computation from Suboptimal Corruption Threshold
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3231
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Secure multiparty computation (MPC) protocols are typically designed to tolerate the maximum number of corruptions
+    possible under a given set of network and setup assumptions. In many practical deploy
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-11'
+  source: eprint
+- id: blockchain_security_before_2026
+  title: Blockchain Security before Full Post-Quantum Migration under Weakened ECDLP Assumptions
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3230
+  directions:
+  - milp_sat_cp
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: Many blockchains rely on elliptic-curve signatures, polynomial commitments and pairingbased proof systems. Motivated
+    by reports of possible improvements in classical discretelogarithm attacks, we anal
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - SAT
+  fetched_date: '2026-12-11'
+  source: eprint
