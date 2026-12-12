@@ -56194,3 +56194,296 @@ papers:
   - SAT
   fetched_date: '2026-12-11'
   source: eprint
+- id: endtoend_cryptanalytic_extraction_2026
+  title: End-to-End Cryptanalytic Extraction of Privacy-Preserving Neural Networks
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3275
+  directions:
+  - ml_aided
+  ciphers: []
+  significance: medium
+  summary: The widespread adoption of Machine Learning as a Service (MLaaS) has motivated the use of Multi-Party Computation
+    (MPC) for privacy-preserving inference. Although MPC protects client inputs and propri
+  status: pending_review
+  matched_keywords:
+  - machine learning
+  - PRESENT
+  fetched_date: '2026-12-12'
+  source: eprint
+- id: weak_oblivious_hierarchical_2026
+  title: 'Weak Oblivious Hierarchical Identity-Based Encryption: Certified Sanitization, Blind Delegation, and Full-Path Masking'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3273
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Identity-based encryption (IBE) inherently gives a root authority enough secret information to derive user keys
+    and decrypt traffic. Oblivious IBE weakens this escrow capability by forcing the authori
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-12'
+  source: eprint
+- id: argand_graph_compilation_2026
+  title: 'Argand: Graph Compilation and Level-Aware Key-Switching for Complex-Packed CKKS Nonlinear Evaluation'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3271
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: The CKKS homomorphic encryption scheme natively operates on vectors of complex numbers. Encoding two independent
+    real streams into the real and imaginary parts of each slot ($Z = a + ib$, known as com
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-12'
+  source: eprint
+- id: hiding_the_edges_2026
+  title: 'Hiding the Edges: Homomorphically Encrypted Graph Routing for Private Pathfinding'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3270
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Data is traditionally encrypted in transit but must be decrypted by outsourced servers to perform computations.
+    This hinders data confidentiality as outsourced servers can store and use this data for '
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-12'
+  source: eprint
+- id: quantum_cryptography_without_2026
+  title: Quantum Cryptography without Entanglement
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3268
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: One-way functions (OWFs) constitute the minimal assumption in classical cryptography, whereas this is not necessarily
+    the case in quantum cryptography. Pseudorandom unitaries (PRUs) and pseudorandom f
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-12'
+  source: eprint
+- id: vayu_efficient_privacypreserving_2026
+  title: 'Vayu: Efficient Privacy-Preserving Text Generation with KV Cache'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3266
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Fully homomorphic encryption enables large language model (LLM) inference over encrypted inputs, but efficient
+    autoregressive token generation remains a major challenge. We present Vayu, a system for '
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-12'
+  source: eprint
+- id: where_the_cycles_2026
+  title: 'Where the Cycles Go: SLH-DSA Verification on the ESP32-C3 and the Cost of the Hash Driver'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3265
+  directions:
+  - tweakable
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: 'Hardware SHA-256 engines are common on microcontrollers, and the SHA2 instantiation of SLH-DSA (FIPS 205) is built
+    from SHA-256, so one would expect them to make signature verification fast. A recent '
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - tweakable
+  fetched_date: '2026-12-12'
+  source: eprint
+- id: fastbool_efficient_booleanity_2026
+  title: 'FastBool: Efficient Booleanity Checking via Structured Modular Projections'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3264
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: 'Many succinct arguments must prove that a committed vector $s$ over a prime field consists of bits. The standard
+    check is a zero-check: for a random point $r$, a sumcheck proves $\sum_a \mathrm{eq}(r,'
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-12'
+  source: eprint
+- id: revisiting_integral_distinguishers_2026
+  title: Revisiting Integral Distinguishers using Subspace Trails and Generalized Derivatives
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3263
+  directions:
+  - permutation_layer
+  - lightweight
+  - integral_division
+  - invariant
+  ciphers: []
+  significance: medium
+  summary: "A framework for mounting integral attacks against block ciphers is discussed, using the propagation of subspaces\
+    \ and generalized derivatives. \nThe proposed distinguisher exhibits a lower bound on the "
+  status: pending_review
+  matched_keywords:
+  - integral attack
+  - subspace trail
+  - block cipher
+  - permutation
+  - AES
+  fetched_date: '2026-12-12'
+  source: eprint
+- id: beyond_two_timestamps_2026
+  title: 'Beyond Two Timestamps: A Source-Code Study of Compellable Metadata in Signal'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3262
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Asked on national television in December 2026 what user data Signal could hand over to the government, its president
+    replied: "We cannot turn over data. We don''t have it." Even Signal''s own legal tran'
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-12'
+  source: eprint
+- id: witness_semantic_security_2026
+  title: Witness Semantic Security and the Size of Exceptional Challenge Sets
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3261
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: 'A verifier asks for a proof that a Boolean formula is satisfiable and then tries to guess the
+
+    first bit of the prover’s assignment. Could a predictor given only the public data guess just as
+
+    well? Wit'
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - LED
+  fetched_date: '2026-12-12'
+  source: eprint
+- id: cryptanalytic_extraction_of_2026_4
+  title: Cryptanalytic Extraction of Mixture-of-Experts Neural Networks
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3260
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Existing cryptanalytic extraction targets monolithic neural networks with fixed computation paths, whereas Mixture-of-Experts
+    (MoE) architectures route each input dynamically across specialized expert
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-12'
+  source: eprint
+- id: survival_of_the_2026
+  title: 'Survival of the Compressible: Breaking the Compression Barrier in Hertzbleed Analysis of Standardized ML-KEM'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3259
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: As the most time-consuming operation in lattice-based KEMs, the Number Theoretic Transform (NTT) presents a natural
+    attack surface for frequency side-channel analysis. At CHES 2024, Yu et al. showed t
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-12'
+  source: eprint
+- id: breaking_lbsp_a_2026
+  title: Breaking LBSP, a Lattice-Based Batch-Verifiable Signature Scheme for VANETs
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3257
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: LBSP is a lattice-based certificateless authentication scheme proposed for vehicular networks. It supports individual
+    signature verification, randomized batch verification, and localization of invalid
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - LED
+  fetched_date: '2026-12-12'
+  source: eprint
+- id: openac_generalized_predicates_2026
+  title: 'OpenAC+: Generalized Predicates, Issuer Hiding and Revocation for Transparent Anonymous Credentials'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3256
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Anonymous credentials let a holder prove claims about certified attributes without revealing their values. OpenAC
+    supports such presentations for device-bound credentials signed with ECDSA. The holder
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-12'
+  source: eprint
+- id: pairingbased_locally_verifiable_2026
+  title: Pairing-Based Locally Verifiable Aggregate Signatures without Random Oracles
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3255
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Aggregate signatures proposed by Boneh et al. (Eurocrypt 2003) allow $N$ signatures on $N$ messages to be compressed
+    into a short aggregate signature. This reduces the space complexity of storing the '
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-12'
+  source: eprint
