@@ -57387,3 +57387,133 @@ papers:
   - PRESENT
   fetched_date: '2026-12-13'
   source: eprint
+- id: pop_goes_the_2026
+  title: 'PoP! Goes the VOLE: Shorter Proofs of Possession for KEM Certificates'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/2375
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Post-quantum protocols such as KEMTLS (Schwabe, Stebila, and Wiggers, CCS ’20) proposed to authenticate with key
+    encapsulation mechanisms (KEMs) by replacing TLS handshake signing operations. Issuing '
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-14'
+  source: eprint
+- id: fastpok4d_efficient_and_2026
+  title: 'FastPOKÉ-4D: Efficient and Secure Public-Key Encryption via Four-Dimensional Isogenies'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3344
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'POKÉ, introduced by Basso and Maino at Eurocrypt 2025, is one of the fastest isogeny-based public-key encryption
+    protocols based on a SIDH-like structure and higher-dimensional representations. Basso '
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-14'
+  source: eprint
+- id: efficient_sisinfty_algorithms_2026
+  title: Efficient SIS$^\infty$ Algorithms with Fewer Columns
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3348
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: We study $\ell_\infty$ short integer solution (SIS) problem $\mathrm{SIS}^\infty_{n,m,q,\beta}$.  Recently, there
+    has been a sequence of progress on efficient SIS$^\infty$ algorithms in quantum (Chen-
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-14'
+  source: eprint
+- id: proswiftsnni_memoryaware_scheduling_2026
+  title: 'ProSwiftSNNI: Memory-Aware Scheduling for Distributed Secure Neural Network Inference under Network Constraints'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3347
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Secure Neural Network Inference (SNNI) allows a Client and a Server to run a neural network on the Client's private
+    input without revealing the Client's private input to the Server or the model weight
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-14'
+  source: eprint
+- id: quadratic_statistical_randomized_2026
+  title: Quadratic Statistical Randomized Encoding for All Functions
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3345
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: In their seminal FOCS'00 paper, Ishai and Kushilevitz showed that every function admits a degree-3 randomized encoding
+    with perfect correctness and privacy, whereas degree 2 is not universal with perf
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2026-12-14'
+  source: eprint
+- id: anamorphic_cryptographic_functionalities_2026
+  title: 'Anamorphic Cryptographic Functionalities: One Execution, Two Functionalities'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3343
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: Anamorphic encryption lets a ciphertext carry a second message even when an observer knows the ordinary plaintext
+    and decryption key. We extend this idea from hiding messages to realizing cryptographi
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - LED
+  fetched_date: '2026-12-14'
+  source: eprint
+- id: relatedkey_boomerang_attacks_2026
+  title: Related-Key Boomerang Attacks on Full HIGHT
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3341
+  directions:
+  - related_key
+  - lightweight
+  - boomerang
+  - round_function
+  ciphers: []
+  significance: medium
+  summary: HIGHT is a lightweight block cipher standardized in ISO/IEC 18033-3 and TTAS.KO-12.0040/R1 and deployed in KCMVP-validated
+    modules. It has a 64-bit block and a 128-bit key. The best previous full-roun
+  status: pending_review
+  matched_keywords:
+  - boomerang
+  - related-key
+  - block cipher
+  - Feistel
+  - lightweight
+  - RECTANGLE
+  - LED
+  fetched_date: '2026-12-14'
+  source: eprint
