@@ -57517,3 +57517,74 @@ papers:
   - LED
   fetched_date: '2026-12-14'
   source: eprint
+- id: private_accounts_without_2026
+  title: Private Accounts Without $O(N)$ Work Through a Hybrid State Model
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/2709
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: Privacy-preserving smart contracts face a scalability problem. In account-balance-vector designs, hiding which
+    accounts changed requires that every transaction perform an indistinguishable update over
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - PRESENT
+  fetched_date: '2026-12-17'
+  source: eprint
+- id: a_closer_look_2026
+  title: A Closer Look at Falcon
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2024/1769
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: Falcon is a winner of NIST's six-year post-quantum cryptography standardisation competition. Based on the celebrated
+    full-domain-hash framework of Gentry, Peikert and Vaikuntanathan (GPV) (STOC'08), F
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2026-12-17'
+  source: eprint
+- id: chosenciphertext_secure_flexible_2026
+  title: Chosen-Ciphertext Secure Flexible Broadcast Encryption
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3350
+  directions:
+  - software_friendly
+  ciphers: []
+  significance: medium
+  summary: Flexible broadcast encryption (FBE) lets users generate their own key pairs and post them in a public-key directory,
+    and lets anyone encrypt to an arbitrary set of public keys with a short ciphertext.
+  status: pending_review
+  matched_keywords:
+  - ARX
+  - LED
+  fetched_date: '2026-12-17'
+  source: eprint
+- id: authena_verifiable_identity_2026
+  title: 'AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3349
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: AI agents increasingly act on users’ behalf. They access accounts, make purchases, and spawn sub agents. Yet deployed
+    systems commonly hand agents the user’s full credentials. That leaves no way to te
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-17'
+  source: eprint
