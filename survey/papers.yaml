@@ -57588,3 +57588,110 @@ papers:
   - LED
   fetched_date: '2026-12-17'
   source: eprint
+- id: fujisakiokamoto_transformation_under_2026
+  title: 'Fujisaki-Okamoto Transformation under Average-Case Decryption Error: Tighter and More General Proofs with Applications
+    to PQC'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/1641
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: The decryption error is an important parameter that requires estimation when applying the Fujisaki-Okamoto (FO)
+    transformation. In general, compared with the worst-case decryption error $\delta_{wc}$,
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-19'
+  source: eprint
+- id: timememory_tradeoffs_for_2026
+  title: Time–Memory Tradeoffs for Message Modification in Step-Reduced SHA-512
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3005
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: SHA-512 is a primary member of the NIST SHA-2 hash family (FIPS PUB 180-4), and cryptanalysis of its step-reduced
+    variants is essential for tracking its security margin. Recent collision attacks on 35
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2026-12-19'
+  source: eprint
+- id: curve_trees_practical_2026
+  title: 'Curve Trees: Practical and Transparent Zero-Knowledge Accumulators'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2022/756
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: In this work we improve upon the state of the art for practical zero-knowledge for set membership, a building block
+    at the core of several privacy-aware applications, such as anonymous payments, crede
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - LED
+  fetched_date: '2026-12-19'
+  source: eprint
+- id: arithmetisation_of_computation_2026
+  title: Arithmetisation of computation via polynomial semantics for first-order logic
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2024/954
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: We propose a compositional shallow translation from an impredicative first-order logic with equality, into polynomials;
+    that is, we give a direct, compositional, arithmetic notion of first-order logic
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2026-12-19'
+  source: eprint
+- id: keyedverification_anonymous_credentials_2026
+  title: Keyed-Verification Anonymous Credentials with Highly Efficient Partial Disclosure
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/041
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: An anonymous credential (AC) system with partial disclosure allows users to prove possession of a credential issued
+    by an issuer while selectively disclosing a subset of their attributes to a verifier
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-19'
+  source: eprint
+- id: a_keyrecovery_attack_2026_2
+  title: A Key-Recovery Attack on HGIDH via the Public Adjoint Kernel
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3354
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Hyperelliptic Gluing Isogeny Diffie–Hellman (HGIDH) is a key-exchange scheme based on a polarized (N,N)-isogeny
+    from a product of elliptic curves to the Jacobian of a genus-2 curve. We present a class
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-19'
+  source: eprint
