@@ -57695,3 +57695,73 @@ papers:
   - PRESENT
   fetched_date: '2026-12-19'
   source: eprint
+- id: zeus_demystifying_fee_2026
+  title: 'Zeus: Demystifying Fee Security in Multi-Hop Payment'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/1070
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: In payment channel networks (PCNs), intermediate relays facilitate multi-hop payments (MHPs) in exchange for relay
+    fees. However, these relays are vulnerable to fee-stealing and griefing attacks, wher
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - PRESENT
+  fetched_date: '2026-12-20'
+  source: eprint
+- id: cosmix_efficient_controlled_2026
+  title: 'COSMIX: Efficient Controlled OverSight for Blockchain Mixers'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3358
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Blockchain mixers are foundational infrastructure for private payments, yet their unlinkability also shelters illicit
+    fund flows. To reconcile user privacy with regulatory accountability, AuditPay (CC
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-20'
+  source: eprint
+- id: 3tdss_enabling_latticebased_2026
+  title: '3T-DSS: Enabling Lattice-Based Homomorphic Signatures for Arithmetic Circuits with Standard Security and High Efficiency'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3357
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Homomorphic signatures (HS) enable verifiable computation over signed datasets. Existing lattice-based constructions
+    mainly support two classes of functions: Boolean circuits and the more expressive a'
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-20'
+  source: eprint
+- id: quantum_publickey_encryption_2026
+  title: Quantum Public-Key Encryption and Oblivious State Preparation from One-Way Group Actions
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3356
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: We construct IND-CPA-secure quantum public-key encryption (QPKE) with classical public keys and quantum ciphertexts
+    from one-way group actions (OWGAs). Hhan, Morimae, and Yamakawa [EUROCRYPT 2023] con
+  status: pending_review
+  matched_keywords:
+  - MITM
+  fetched_date: '2026-12-20'
+  source: eprint
