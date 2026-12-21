@@ -57765,3 +57765,295 @@ papers:
   - MITM
   fetched_date: '2026-12-20'
   source: eprint
+- id: a_fast_efficient_2026
+  title: A Fast, Efficient, Platform-Adaptive, and AIS-20/31 Compliant PLL-Based True Random Number Generator on an SoC FPGA
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/883
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Phase-locked loops (PLLs) embedded within field-program-mable gate arrays (FPGAs) or system-on-chip FPGAs (SoCs)
+    present a promising methodology for the generation of random numbers. Their widespread '
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-21'
+  source: eprint
+- id: qrmvl_boundedstate_hashbased_2026
+  title: 'QRMVL: Bounded-State Hash-Based Signatures for Bitcoin with a Stateless Fallback'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3380
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Hash-based signatures rest on fewer assumptions than any other post-quantum signature family, which makes them
+    a natural replacement for Bitcoin's Schnorr signatures, but the standardized stateless sc
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-21'
+  source: eprint
+- id: improving_confidential_transfers_2026
+  title: 'Improving Confidential Transfers for Multi-Purpose Tokens on the XRP Ledger: Unified and Compact Proofs and Key
+    Rotation'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3397
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: Confidential Multi-Purpose Tokens (Confidential MPTs) extend the XRP Ledger's XLS-33 Multi-Purpose Token standard
+    with EC-ElGamal-encrypted balances and zero-knowledge proofs that preserve public supp
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-21'
+  source: eprint
+- id: elliptic_curves_in_2026
+  title: Elliptic curves in level-4 Mumford form and isogeny formulas
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3393
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'We give explicit formulas for $4$-isogenies between elliptic curves in level-$4$ theta coordinates (Mumford form).
+    We represent a $4$-isogeny as the composition of  coordinate-wise fourth powering, a '
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-21'
+  source: eprint
+- id: auditorus_verifiable_functional_2026
+  title: 'Auditorus: Verifiable Functional Bootstrapping in Less Than a Second'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3392
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: Fully homomorphic encryption (FHE) lets a server compute on encrypted data. To verify the result, the client can
+    ask for a succinct non-interactive argument of knowledge (SNARK). For lattice-based FHE
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-21'
+  source: eprint
+- id: resolving_the_subspace_2026
+  title: Resolving the Subspace Flatness Conjecture
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3391
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Lattices play a fundamental role in modern cryptography. Let $K\subset\mathbb{R}^n$ be a full-dimensional convex
+    body and let $\Lambda$ be a full-rank lattice. The Kannan--Lovasz [KL88] parameter $R(\
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-21'
+  source: eprint
+- id: efficient_ellipticcurve_cryptography_2026
+  title: Efficient Elliptic-Curve Cryptography in R1CS over Almost Arbitrary Curves
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3390
+  directions:
+  - ml_aided
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: General-purpose zero-knowledge proofs (GPZKPs), such as zkSNARKs, are increasingly deployed in privacy-preserving
+    applications, including electronic voting, cryptocurrencies, and privacy-preserving ma
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - machine learning
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-21'
+  source: eprint
+- id: sas_swift_and_2026
+  title: 'SAS: Swift and Secure First-Order Masked Dot Product for Deep Neural Networks'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3389
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: Recent work has studied the application of masking, a formally proven countermeasure, to protect deep neural networks
+    (DNNs) from side-channel weight extraction. However, state-of-the-art software mas
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2026-12-21'
+  source: eprint
+- id: which_required_checks_2026
+  title: Which Required Checks Can ACVP Detect? Mutation Analysis of the ML-KEM and ML-DSA Validation Vectors
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3388
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: 'FIPS 203 and FIPS 204, the U.S. federal standards for ML-KEM and ML-DSA, require an implementation to check the
+    keys, ciphertexts and signatures it receives: for example, that every coefficient of an '
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - PRESENT
+  fetched_date: '2026-12-21'
+  source: eprint
+- id: rich_preprocessing_for_2026
+  title: 'Rich Preprocessing for MPC-in-the-Head: Practical Mixed-Domain Proofs with Applications to Post-Quantum Bitcoin
+    Custody'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3387
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: MPC-in-the-head (MPCitH), introduced by Ishai, Kushilevitz, Ostrovsky and Sahai (STOC '07), is a central paradigm
+    for efficient zero-knowledge proofs. Katz, Kolesnikov, and Wang (CCS '18) extended the
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-21'
+  source: eprint
+- id: subkilobyte_x448_implementations_2026
+  title: Sub-Kilobyte X448 Implementations for ARM Cortex-M33
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3386
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: X448, the elliptic-curve Diffie–Hellman function specified in RFC 7748, offers a 224-bit security level and TLS
+    1.3 support, yet optimised implementations for low-cost microcontrollers remain rare com
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-21'
+  source: eprint
+- id: measuring_the_cost_2026
+  title: 'Measuring the Cost of Quantum-Resistant Key Establishment: ML-KEM-512 Compared with RSA-2048 and X25519'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3384
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Standardized as FIPS 203, ML-KEM is NIST's replacement for RSA and elliptic-curve key establishment, which a large
+    quantum computer running Shor's algorithm would break. Engineers planning a migration
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-21'
+  source: eprint
+- id: fuzzy_psi_from_2026
+  title: Fuzzy PSI from Symmetric Primitives with Exact Logarithmic Dependence on Distance Threshold
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3382
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: Fuzzy private set intersection (FPSI) is a protocol that enables a sender with a set of $d$-dimensional vectors
+    $Q$ and a receiver with a set of $d$-dimensional vectors $W$ to learn items $\vecq \in Q
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - PRESENT
+  fetched_date: '2026-12-21'
+  source: eprint
+- id: zkafig_zeroknowledge_content_2026
+  title: 'zkAFig: Zero-Knowledge Content Compliance for End-to-End Encrypted Images'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3381
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: A recipient may want to block an entire category of images, including photographs that have never appeared on a
+    blocklist. Matching an attachment against known images cannot express this preference. I
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - AES
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-21'
+  source: eprint
+- id: listen_latticebased_silent_2026
+  title: 'LiSTEn: Lattice-Based Silent Threshold Encryption from Programmable Secret Sharing'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3379
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Silent threshold encryption (STE) allows each user to generate a key pair independently, while an encryptor later
+    selects a committee of size $N$ and a threshold $t$ without a trusted dealer or intera
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-21'
+  source: eprint
+- id: aespresso_shorter_voleithbased_2026
+  title: 'AESpresso: Shorter VOLEitH-based Signatures from AES'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3378
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: FAEST, a candidate in NIST's additional post-quantum signature process, is a family of VOLE-in-the-head (VOLEitH)
+    schemes whose security reduces to that of AES, yet its signatures remain relatively la
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - AES
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-21'
+  source: eprint
