@@ -58057,3 +58057,695 @@ papers:
   - LED
   fetched_date: '2026-12-21'
   source: eprint
+- id: improved_differential_attacks_2026
+  title: Improved Differential Attacks on FLY and PIPO
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/837
+  directions:
+  - lightweight
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Lightweight block ciphers such as PIPO and FLY are designed to operate efficiently and securely in constrained
+    environments. While the differential attack on PIPO-64-128 has already been studied by th
+  status: pending_review
+  matched_keywords:
+  - differential
+  - block cipher
+  - lightweight
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: bulletproofs_for_r1cs_2026
+  title: 'Bulletproofs for R1CS: Bridging the Completeness-Soundness Gap and a ZK Extension'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/327
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: Bulletproofs, introduced by Bünz, Bootle, Boneh, Poelstra, Wuille and Maxwell (IEEE S&P, 2018), is a highly efficient
+    non-interactive argument system that does not require a trusted setup. Recently, B
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: cryptoctbench_can_llms_2026
+  title: 'CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3486
+  directions:
+  - aead
+  - lightweight
+  ciphers: []
+  significance: medium
+  summary: 'Large language models now generate cryptographic code, and NIST has standardized the post-quantum ML-KEM as FIPS
+    203 and the lightweight Ascon as SP 800-232, replacing the round-three Kyber and Ascon '
+  status: pending_review
+  matched_keywords:
+  - AEAD
+  - lightweight
+  - Ascon
+  - LED
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: one_shuffler_for_2026
+  title: 'One Shuffler for the Price of Two: Practical PIR in the Shuffle Model of DP'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3485
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Private information retrieval (PIR) is a cryptographic protocol enabling a wide range of privacy-preserving applications.
+    However, even after decades of extensive study, it remains inefficient for pra
+  status: pending_review
+  matched_keywords:
+  - differential
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: oblivious_transfer_via_2026
+  title: Oblivious Transfer via Interventional Four-Card Cyclic Shuffles
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3483
+  directions:
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: We present a two-player protocol to derive oblivious transfer from cyclic permutations on four unique cards that
+    have been deliberately placed. As in den Boer's five card method, the collection is cut
+  status: pending_review
+  matched_keywords:
+  - permutation
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: cobalionrs_codebased_linkablyoptional_2026
+  title: 'CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3482
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Linkable ring signatures (LRS) let a member of a group sign anonymously on the coalition's behalf, while allowing
+    any verifier to detect when two signatures were signed by the same individual.  We pre
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: pluggable_anonymous_credentials_2026
+  title: Pluggable Anonymous Credentials
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3479
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Anonymous credentials (and other privacy-enhanced authentication methods like group signatures) allow users to
+    create assertions about their attributes and authorizations.  As full anonymity is usuall
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: fulldensity_simd_for_2026
+  title: Full-Density SIMD for Homomorphic Secret Sharing
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3478
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: In lattice-based homomorphic secret sharing, packing by the Chinese remainder theorem (CRT) fills all $N$ slots
+    of a degree-$N$ ring, but coefficients can grow with multiplicative degree. Interval and
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: binary_jolt_fast_2026
+  title: 'Binary Jolt: Fast Post-Quantum Proofs for RISC-V over Binary Fields'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3477
+  directions:
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: Zero-knowledge virtual machines (zkVMs) such as Jolt (EUROCRYPT 2024) prove the execution of RISC-V programs over
+    a large prime field, where integer arithmetic is natural but standard hash functions s
+  status: pending_review
+  matched_keywords:
+  - permutation
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: integral_limits_and_2026
+  title: Integral Limits and Fixed-Key Differential Effects in uBlock
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3476
+  directions:
+  - zero_correlation
+  - milp_sat_cp
+  - differential
+  - related_key
+  ciphers: []
+  significance: medium
+  summary: We analyze the uBlock block-cipher family using several cryptanalytic methods, with emphasis on integral limits
+    and fixed-key differential behavior. For the 256-bit block variant, we close the 11- and
+  status: pending_review
+  matched_keywords:
+  - differential
+  - zero-correlation
+  - related-key
+  - SAT
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: an_automated_workflow_2026
+  title: An Automated Workflow for Boomerang Search, Exact Compatibility Checks, and Probability Measurement
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3475
+  directions:
+  - round_function
+  - software_friendly
+  - boomerang
+  ciphers: []
+  significance: medium
+  summary: In this work, we study when a candidate from automated boomerang search yields a useful distinguisher. Weights
+    returned from such searches can be obtained by multiplying probabilities across different
+  status: pending_review
+  matched_keywords:
+  - boomerang
+  - ARX
+  - Feistel
+  - SIMON
+  - SPECK
+  - LED
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: hybrid_postquantum_and_2026
+  title: Hybrid Post-Quantum and Lightweight Cryptographic Framework for Next-Generation IoT Networks
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3473
+  directions:
+  - lightweight
+  ciphers: []
+  significance: medium
+  summary: 'Connected devices in smart factories, hospitals, and power grids rely on classical public-key cryptography to
+    protect data in transit. Once large-scale quantum computers
+
+    arrive, Shor’s algorithm can b'
+  status: pending_review
+  matched_keywords:
+  - lightweight
+  - PRESENT
+  - Ascon
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: subn_log_n_2026
+  title: 'Sub-$N \log N$ Oblivious Sorting and Permutation: Breaking the Balls-and-Bins Lower Bound'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3472
+  directions:
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: 'We study stable oblivious sorting and oblivious permutation of $N$ records with $O(1)$ private words, where each
+    record has an $O(\log N)$-bit key and a full $w$-bit payload.
+
+
+    In the standard \emph{ba'
+  status: pending_review
+  matched_keywords:
+  - permutation
+  - PRESENT
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: elligator_prime_in_2026
+  title: 'Elligator Prime in Genus Two: Injective Encodings to Hyperelliptic Curves and Their Jacobians'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3471
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: Injective encodings map field elements to points of a curve so that every point in the image has exactly one preimage,
+    and the preimage can be recovered efficiently. For elliptic curves, the recent El
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: cadence_efficient_proofs_2026
+  title: 'Cadence: Efficient Proofs for Approximate Homomorphic Encryption Schemes'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3470
+  directions:
+  - lightweight
+  ciphers: []
+  significance: medium
+  summary: Homomorphic encryption (HE) lets a server compute on encrypted data, but it does not guarantee that an untrusted
+    server performed the prescribed computation correctly. In this work, we study how to ef
+  status: pending_review
+  matched_keywords:
+  - lightweight
+  - PRESENT
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: compact_adaptivelysecure_tworound_2026
+  title: Compact Adaptively-Secure Two-Round Lattice-based Threshold Signatures
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3469
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Lattice-based threshold signatures have recently become an active area of research due to the transition to post-quantum
+    secure primitives and the vast applications of threshold signatures. An importa
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: afterthefact_nonframeability_and_2026
+  title: After-the-Fact Non-Frameability and Global Non-Claimability for Group Signatures
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3468
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: 'Group signatures allow members to sign anonymously while retaining the ability to identify the signer in a dispute.
+    Exposure of a member''s secret key raises two questions: (1) Can someone use the key '
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: llms_are_zeroshot_2026
+  title: LLMs are Zero-Shot Cryptographic Protocol Verifiers
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3467
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: We show that Large Language Models (LLMs) can be used to verify properties of cryptographic protocols in Lean 4
+    without human intervention. Our experimental tool, Taminator, operates on protocol and p
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: zcz_and_the_2026
+  title: 'ZCZ and the Birthday Bound: Why Message Length Matters'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3466
+  directions:
+  - permutation_layer
+  - tweakable
+  - lightweight
+  ciphers: []
+  significance: medium
+  summary: ZCZ (ASIACRYPT~2018) is a variable-input-length cipher built from an $n$-bit tweakable block cipher. We revisit
+    its claimed $n$-bit strong pseudorandom permutation (SPRP) security in the tweakable ran
+  status: pending_review
+  matched_keywords:
+  - block cipher
+  - permutation
+  - tweakable
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: on_the_hash_2026
+  title: On the Hash Functions to Use in ZK-friendly Protocols Defined over Small Primes
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3464
+  directions:
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: Arithmetization-oriented (AO) hash functions are built to be cheap to evaluate inside proof systems, and their
+    security rests on a body of cryptanalysis that is both recent and unevenly distributed. Y
+  status: pending_review
+  matched_keywords:
+  - permutation
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: constructing_extractable_polynomial_2026
+  title: Constructing Extractable Polynomial Commitments with Sublinear Opening Time
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3463
+  directions:
+  - meet_in_the_middle
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: We study the fascinating notion of polynomial commitments with sublinear opening time.  Polynomial commitments
+    (PC) are an object central to the construction of succinct proof systems and other crypto
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - SAT
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: kloosterman_sum_sieving_2026
+  title: Kloosterman Sum Sieving for Weak Curves in Isogeny Classes over Fields of Characteristics 2 and 3
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3462
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: An elliptic curve may resist direct Weil descent while its isogeny class contains representatives admitting favourable
+    descent. Hankerson, Karabina and Menezes estimated that excluding weak representa
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - PRESENT
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: a_universal_distributed_2026
+  title: A Universal Distributed Setup
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3461
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: We present a protocol involving a large, dynamic universe of participants, where each of them publishes once and
+    for all a single message on a public bulletin board (e.g. a blockchain). At any point i
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: a_tale_of_2026
+  title: A Tale of Two Worlds of Universal Composability
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3460
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: 'Universal composability is a central tool for the formal analysis of complex cryptographic protocols. Many models
+    for universal composability exist, mostly forming two distinct worlds: UC-style models'
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: detailed_analysis_of_2026
+  title: Detailed Analysis of the Properties of Polocolo and Full-Round Distinguishers
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3458
+  directions:
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: 'Polocolo is a family of hash functions proposed at EUROCRYPT''2025. It is designed to be efficient for Zero-Knowledge
+    Proofs and uses at its core $m$-power residues and the multiplicative inverse map. '
+  status: pending_review
+  matched_keywords:
+  - permutation
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: reusableinput_tworound_mpc_2026
+  title: Reusable-Input Two-Round MPC with Input-Succinct Communication from LWE
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3457
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: We study reusable simultaneous-message and succinct secure computation (reusable SMS) in the multiparty setting,
+    where one server holds a long input and each of $n$ clients holds a short input. The pa
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: improved_statistically_private_2026
+  title: Improved Statistically Private Re-Randomization over Cyclotomic Rings with an Application to ZK-SNARGs
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3456
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Re-randomization removes from an evaluated lattice ciphertext the trace of the computation that produces it. The
+    designated-verifier zk-SNARG LUNA achieves it without noise flooding. Instead, the prov
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: squid_efficient_verifiable_2026
+  title: 'SQUID: Efficient Verifiable FHE Beyond RNS'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3455
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: Fully homomorphic encryption (FHE) lets a client outsource computations on its private data, but provides no guarantee
+    that the server performs the requested computation honestly. While verifiable FHE
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: marten_leaner_zeroknowledge_2026
+  title: 'Marten: Leaner Zero-Knowledge Functional Elementary Databases'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3453
+  directions:
+  - meet_in_the_middle
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: Zero-knowledge elementary databases (ZK-EDBs), introduced by Micali et al. (FOCS 2003), support lookup queries
+    on a committed key-value database while revealing nothing beyond the query results, not e
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - SAT
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: automatic_tool_simultaneously_2026
+  title: Automatic Tool Simultaneously Considering All Steps of Differential Attacks
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3451
+  directions:
+  - meet_in_the_middle
+  - milp_sat_cp
+  - differential
+  - related_key
+  ciphers: []
+  significance: medium
+  summary: 'In a differential attack, the distinguisher and the key-recovery procedure are usually designed one after the
+    other: a differential is found first, extended by a few rounds with probability one, and a'
+  status: pending_review
+  matched_keywords:
+  - differential
+  - meet-in-the-middle
+  - related-key
+  - mixed-integer
+  - GIFT
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: how_fast_can_2026
+  title: How Fast Can You Do the NTT of ML-DSA on ARM Cortex-M4?
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3450
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: The Module-Lattice-Based Digital Signature Algorithm (ML-DSA), standardized as FIPS 204, performs its polynomial
+    arithmetic with number-theoretic transforms (NTTs) modulo the 23-bit prime $q = 8380417
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: tiercel_threeparty_threshold_2026
+  title: 'Tiercel: Three-Party Threshold Falcon with Distributed Key Generation and Key Derivation'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3449
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Peregrine (Garg, Kondi and Wang, 2026) is a signature scheme whose signatures are verified by the unmodified Falcon
+    verifier and whose key generation and signing use integers and fixed-point numbers o
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: meboot_modulusefficient_ckks_2026
+  title: 'MEBOOT: Modulus-Efficient CKKS Bootstrapping via Small-Gadget Secret Encapsulation'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3448
+  directions:
+  - invariant
+  ciphers: []
+  significance: medium
+  summary: 'CKKS supports high-throughput encrypted computation on real data,
+
+    but bootstrapping requires a large modulus budget and dominates latency. To keep Coefficients-to-Slots (C2S) and modular-reduction
+    (Ev'
+  status: pending_review
+  matched_keywords:
+  - invariant
+  - PRESENT
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: galactic_algorithms_are_2026
+  title: Galactic Algorithms Are Formalized Rube Goldberg Machines
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3447
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: In late 2026, frontier AI reasoning systems paired with formal proof checkers (Lean 4) broke decades-old theoretical
+    speed barriers in matrix multiplication, integer factoring, quantum lattice reducti
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: improved_permutable_pseudorandom_2026
+  title: 'Improved Permutable Pseudorandom Permutations: Polynomial Security Loss and Better Decomposability'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3445
+  directions:
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: Permutable pseudorandom permutations (PPRPs), introduced by [Shmueli-Zhandry, Crypto ’25], allow one to derive
+    a permuted key that hides whether the original PRP has been composed with a specified per
+  status: pending_review
+  matched_keywords:
+  - permutation
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: combating_nft_copymints_2026
+  title: 'Combating NFT Copymints in Blockchain Networks: An Image Hashing Approach'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3444
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Non-fungible tokens (NFTs) are digital assets representing ownership or proof of authenticity of unique items.
+    Duplicate NFTs are a major threat to the NFT ecosystem as often the value of NFTs is base
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-22'
+  source: eprint
+- id: improved_preimage_attacks_2026
+  title: Improved Preimage Attacks on Full 64-Step MD5 in Cache-Resident Memory
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3443
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'We present a constructive preimage attack on full 64-step RFC 1321 MD5 that improves on both the classic benchmark
+    of Sasaki and Aoki (EUROCRYPT 2009: 2¹¹⁶.⁹ pseudo-preimage, 2¹²³.⁴ full preimage) and'
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-22'
+  source: eprint
