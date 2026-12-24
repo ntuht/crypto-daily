@@ -59693,3 +59693,91 @@ papers:
   - PRESENT
   fetched_date: '2026-12-23'
   source: eprint
+- id: crossing_with_confidence_2026
+  title: 'Crossing with Confidence: Formal Analysis and Model Checking of Blockchain Bridges'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/292
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Blockchain bridges move billions of dollars of value between ledgers, yet their security is typically argued informally.
+    We give the first formal treatment of bridge security in a property-based, code
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-24'
+  source: eprint
+- id: clementine_a_collateralefficient_2026
+  title: 'Clementine: A Collateral-Efficient Bitcoin Bridge with a Variable-Difficulty Light Client'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/776
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: BitVM recently made trust-minimized Bitcoin bridges possible, allowing Bitcoin users to benefit from the expressiveness
+    and scalability of other systems. Why, then, are such bridges still not more wid
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-24'
+  source: eprint
+- id: the_postquantum_security_2026
+  title: The Post-Quantum Security of Bitcoin's Taproot as a Commitment Scheme
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/1307
+  directions:
+  - meet_in_the_middle
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: As of November 2021, Bitcoin supports “Taproot” spending policies whose on-chain format is a single elliptic curve
+    point. A transaction spending the funds associated with a Taproot policy can be autho
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - SAT
+  fetched_date: '2026-12-24'
+  source: eprint
+- id: racss_a_rankcve_2026
+  title: 'RaCSS: A Rank-CVE Signature Scheme'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3556
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: The rank metric represents a promising foundation for post-quantum cryptography, presenting smaller public keys
+    than the Hamming metric at comparable signature sizes. We revisit the rank-metric analog
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-24'
+  source: eprint
+- id: publickey_cryptography_in_2026
+  title: Public-Key Cryptography in $\mathsf{AC}^0$ against $\mathsf{AC}^0$ from Circuit Lower Bounds
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3554
+  directions:
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: Can public-key encryption be computed by constant-depth circuits, the class $\mathsf{AC}^0$, and still be secure
+    against every constant-depth adversary, with no computational assumption at all? Degwek
+  status: pending_review
+  matched_keywords:
+  - permutation
+  fetched_date: '2026-12-24'
+  source: eprint
