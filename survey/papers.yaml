@@ -59781,3 +59781,638 @@ papers:
   - permutation
   fetched_date: '2026-12-24'
   source: eprint
+- id: fixeddepth_lucas_primality_2026
+  title: Fixed-Depth Lucas Primality Testing with Near-MR Soundness
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3590
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Secure prime generation underlies RSA and appears in cryptographic
+
+    protocols such as zero-knowledge proofs and verifiable delay
+
+    functions. It
+
+    traditionally relies on the Miller--Rabin (MR) test, whose'
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: meetinthemiddle_preimage_and_2026
+  title: Meet-in-the-Middle Preimage and Key-Recovery Attacks on AES
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3425
+  directions:
+  - sbox
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: We present classical meet-in-the-middle (MITM) attacks on AES hashing in Davies-Meyer (DM), Matyas-Meyer-Oseas
+    (MMO), and Miyaguchi-Preneel (MP) modes, together with single-key key-recovery attacks on
+  status: pending_review
+  matched_keywords:
+  - meet-in-the-middle
+  - MITM
+  - S-box
+  - AES
+  - PRESENT
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: birds_of_a_2026
+  title: Birds of a Feather Fold Together
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3585
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: Post-quantum polynomial commitments currently trade gigabytes of Reed-Solomon codeword memory in hash-based schemes
+    against slow recursive verification, structured non-standard assumptions, offline fo
+  status: pending_review
+  matched_keywords:
+  - MITM
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: ring_hashing_with_2026
+  title: Ring Hashing with Memoryless Side Information and the Privacy of Aggregate Openings
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3579
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: Opening additively homomorphic commitments in aggregate reveals the sum of the random masks together with the message
+    total. We study the randomness available to hide individual messages after this di
+  status: pending_review
+  matched_keywords:
+  - MITM
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: practical_semifreestart_collisions_2026
+  title: Practical Semi-Free-Start Collisions on Step-Reduced SHA-2 (Preliminary Version)
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3586
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: SHA-256 and SHA-512 are NIST-standardized cryptographic hash functions built upon 64-step and 80-step Davies--Meyer
+    compression functions, respectively. In this preliminary report, we present practica
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: proving_integral_divisibility_2026
+  title: Proving Integral Divisibility from Cipher Structure
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3558
+  directions:
+  - sbox
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: In integral cryptanalysis, a zero-sum property means that the number of times a chosen Boolean function of the
+    output bits equals $1$ over an input structure is divisible by $2$. We use cipher structu
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - S-box
+  - AES
+  - SKINNY
+  - Ascon
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: limits_on_the_2026
+  title: Limits on the Power of Indistinguishability Obfuscation and Functional Encryption
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2015/341
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Recent breakthroughs in cryptography have positioned indistinguishability obfuscation as a ``central hub'' for
+    almost all known cryptographic tasks, and as an extremely powerful building block for new
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: onewayness_of_the_2026
+  title: One-Wayness of the Sponge in the Quantum Advice Model
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3559
+  directions:
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: 'The sponge construction underlies SHA-3 and SHAKE. Its long-term reuse allows adversaries to preprocess the public
+    permutation before a target is known. We study the one-wayness of the sponge when an '
+  status: pending_review
+  matched_keywords:
+  - permutation
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: extract_discriminative_features_2026
+  title: 'Extract Discriminative Features: Profiled Side-Channel Analysis for Cryptosystems Based on Supervised Contrastive
+    Learning'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2025/1697
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Deep learning-based profiled side-channel analysis (SCA) has attracted considerable attention in recent years.
+    Deep metric learning offers an effective way to improve key recovery performance in profi
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: on_pseudorandom_correlation_2026
+  title: On Pseudorandom Correlation Functions for Vector-OLE from Random Oracles
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3597
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: We study the existence of pseudorandom correlation functions for the vector oblivious linear evaluation correlation
+    (VOLE-PCF) in the random oracle model. Following the work of (Boyle et al., FOCS 202
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: performance_analysis_of_2026_1
+  title: Performance Analysis of Additional Signatures for Post-Quantum Cryptography
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3596
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: The diversification of post-quantum digital signatures makes implementation-level performance evidence important
+    for cryptographic migration. This paper analyses a benchmark of liboqs 0.18.0-dev condu
+  status: pending_review
+  matched_keywords:
+  - AES
+  - LED
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: new_collision_attacks_2026
+  title: New Collision Attacks on SHA-512
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3595
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: SHA-512 is the 64-bit member of the NIST SHA-2 hash family (FIPS PUB 180-4). Evaluating collision resistance on
+    step-reduced SHA-512 is essential for understanding its remaining security margin. Previ
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - PRESENT
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: extended_resilience_and_2026
+  title: Extended Resilience and Walsh-Support Constructions of Boolean Functions
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3594
+  directions:
+  - invariant
+  ciphers: []
+  significance: medium
+  summary: This article investigates how local modifications of Boolean functions affect their Walsh support and their resilience.
+    We first analyze how small perturbations in the truth table of well-known functi
+  status: pending_review
+  matched_keywords:
+  - invariant
+  - LED
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: publickey_pcfs_for_2026
+  title: Public-Key PCFs for All-But-One OT Correlations, and Applications
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3593
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: We introduce a new pseudorandom correlation function (PCF) for the all-but-one oblivious transfer correlation,
+    where one party gets $n$ random values $(v_i)_{i\leq n}$ and the other receives $(j, (v_i
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: efficient_oneway_private_2026
+  title: Efficient One-Way Private Set Union Secure Against Malicious Senders from Symmetric-Key Techniques
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3592
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Private set union (PSU) enables two parties to compute the union of their private sets without revealing the intersection.
+
+    Securing PSU against a malicious sender in the standard one-way setting remai'
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: binius641_zero_knowledge_2026
+  title: 'Binius64+1: Zero Knowledge and Straight-Line Extraction in the QROM, with Smaller Proofs'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3591
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Binius64 is a transparent succinct argument over binary fields. Recent proposals for post-quantum authentication
+    of wallets use it as a NIZK, and their security proofs need statistical zero knowledge '
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: iris_asymmetric_twoparty_2026
+  title: 'Iris: Asymmetric Two-Party ML-DSA Protocol'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3589
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: "The Module-Lattice-based Digital Signature Algorithm (ML-DSA) has been standardized by NIST in the FIPS 204 standard.\
+    \ \nThreshold ML-DSA protocols allow a set of parties to jointly sign a message witho"
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: implications_of_anthropics_2026
+  title: Implications of Anthropic's Quantum Advances to Noncyclotomic Binomial Field Lattices
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3587
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: We compare Anthropic's quantum lattice techniques for power-of-two cyclotomic Ring-LWE and for a previously proposed
+    twist Order-LWE construction in the same-degree noncyclotomic binomial field ${\mat
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: rpda_local_parameter_2026
+  title: 'RPDA: Local Parameter Reorganization and Output Recovery for Evaluating Representation Fingerprints'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3583
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Model provenance auditing uses fingerprints to identify models derived from a source. Fingerprints based on intermediate
+    activations must remain useful after the model changes. Evaluating this robustn
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: omelette_hashbased_aggregate_2026
+  title: 'Omelette: Hash-Based Aggregate Signatures without Polynomial Commitments'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3581
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: Hash-based signatures rely only on the security of a hash function, which makes them a conservative choice for
+    post-quantum security. They are also large, and they have no algebraic structure. Aggrega
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - PRESENT
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: composable_and_quantumsecure_2026
+  title: Composable and Quantum-Secure Verifiable Random Functions
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3580
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Verifiable random functions (VRFs) provide publicly verifiable pseudorandom outputs and are a central tool in applications
+    such as proof-of-stake leader election. However, widely deployed VRFs such as
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: fulldomain_trapdoor_oneway_2026
+  title: Full-Domain Trapdoor One-Way Permutations from Indistinguishability Obfuscation and One-Way Functions Assuming Only
+    Polynomial Security
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3577
+  directions:
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: 'Shmueli and Zhandry (CRYPTO 2025) constructed full-domain trapdoor one-way permutations from subexponentially
+    secure indistinguishability obfuscation and one-way functions. They left open whether the '
+  status: pending_review
+  matched_keywords:
+  - permutation
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: waltz_threeround_maliciously_2026
+  title: 'Waltz: Three-Round Maliciously Secure Two-Party ML-DSA with the Exact FIPS 204 Law'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3576
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: Two-party ML-DSA (FIPS 204) signing for phone-server wallets and split HSMs must resist a malicious peer without
+    a trusted helper, while keeping the standard verifier and honest signature distribution
+  status: pending_review
+  matched_keywords:
+  - MITM
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: truepix_fast_and_2026
+  title: 'TruePix: Fast and Memory-Efficient Zero-Knowledge Authentication for Images and Videos'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3575
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: The rapid advancement of AI-generated content and deepfake technologies has severely eroded trust in the authenticity
+    of digital images and videos. Zero-knowledge proofs (ZKPs) offer a promising crypt
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: attaching_edges_in_2026
+  title: Attaching Edges In The Supersingular Isogeny Spine
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3574
+  directions:
+  - invariant
+  ciphers: []
+  significance: medium
+  summary: The spine of the supersingular $\ell$-isogeny graph in characteristic $p$ is the subgraph on the $j$-invariants
+    in $\mathbb{F}_p$. Besides the edges coming from $\mathbb{F}_p$-rational isogenies it co
+  status: pending_review
+  matched_keywords:
+  - invariant
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: threewise_mixing_of_2026
+  title: Three-Wise Mixing of AES in Ten Rounds and Pairwise Mixing in Nine
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3572
+  directions:
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: For a fixed tuple of distinct plaintexts, we compare the joint distribution of AES ciphertexts with that induced
+    by a uniformly random permutation. All encryptions use the same sequence of independent
+  status: pending_review
+  matched_keywords:
+  - permutation
+  - AES
+  - LED
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: gust_rateshifting_polynomial_2026
+  title: 'Gust: Rate-Shifting Polynomial Commitments from General Linear Codes'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3570
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: 'Hash-based multilinear polynomial commitments provide transparent
+
+    setup and plausibly post-quantum security. STIR (CRYPTO 2024) and
+
+    WHIR (EUROCRYPT 2025) demonstrate that decreasing
+
+    the code rate duri'
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: rep8_streamlined_representation_2026
+  title: 'Rep8: Streamlined representation of Curve25519''s large prime-order subgroup'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3569
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Groups of order hℓ, where h ∈ {4,8} and ℓ is a large prime, naturally appear in elliptic-curve cryptography using
+    Montgomery curves or (twisted) Edwards curves. For example, the rational points on the
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: enumeration_and_classification_2026
+  title: Enumeration and Classification of Primitive Shortening Patterns in s-XOR Circuits
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3568
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: In a sequential XOR circuit, swapping adjacent commuting gates can bring separated gates together and expose a
+    shorter implementation. In this paper, we study the primitive shortening patterns underly
+  status: pending_review
+  matched_keywords:
+  - AES
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: gamma_encrypted_amm_2026
+  title: 'Gamma: Encrypted AMM with Concentrated Liquidity'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3567
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: We present Gamma, the first privacy-preserving automated market maker (AMM) achieving a strong form of privacy
+    called single-trade privacy---where a trader does not have to rely on other traders for p
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: smap_content_moderation_2026
+  title: 'SMAP: Content Moderation for E2EE Messaging with Transparency and Robustness'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3566
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: End-to-end encrypted (E2EE) messaging requires moderation to prevent the spread of harmful messages. Such moderation
+    must protect users from censorship by the service provider, preserve E2EE confident
+  status: pending_review
+  matched_keywords:
+  - SAT
+  - LED
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: airlock_maliciously_secure_2026
+  title: 'Airlock: Maliciously Secure Two-Party Decapsulation for Unmodified ML-KEM'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3563
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Long-lived ML-KEM keys protect stored data, key hierarchies and long-term recipients, so they call for dual control:
+    two parties that must both cooperate to decapsulate. NIST''s call for threshold sche'
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: zkdarkroom_verifiable_raw_2026
+  title: 'zkDarkroom: Verifiable RAW Development, Multi-Hop Redaction, and Lossy Delivery for Photojournalism'
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3561
+  directions:
+  - meet_in_the_middle
+  ciphers: []
+  significance: medium
+  summary: 'Documentary photojournalism moves images through four stages: 14-bit Bayer RAW capture, nonlinear development,
+    multi-party redaction, and lossy baseline JPEG delivery to browsers. Current signing stan'
+  status: pending_review
+  matched_keywords:
+  - MITM
+  - PRESENT
+  - LED
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: faster_inversion_of_2026
+  title: Faster Inversion of Integer and Polynomial Matrices
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3560
+  directions:
+  - permutation_layer
+  ciphers: []
+  significance: medium
+  summary: We deterministically compute the inverse and signed determinant of a nonsingular integer matrix $A$ of order $n$
+    in $\widetilde{O}(n^3\log(n\lVert A \rVert_{\max}))$ bit operations, where $\lVert A \r
+  status: pending_review
+  matched_keywords:
+  - permutation
+  fetched_date: '2026-12-26'
+  source: eprint
+- id: fully_homomorphic_encryption_2026_3
+  title: Fully Homomorphic Encryption from Product Reed–Muller LPN
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/3557
+  directions:
+  - algebraic
+  ciphers: []
+  significance: medium
+  summary: In this paper, we formalize a structured-noise binary learning assumption on public coefficient tables called Product
+    Reed--Muller LPN (PRM-LPN). We show that in restricted views, namely bounded evalu
+  status: pending_review
+  matched_keywords:
+  - algebraic attack
+  - LED
+  fetched_date: '2026-12-26'
+  source: eprint
