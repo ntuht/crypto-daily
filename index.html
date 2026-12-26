@@ -11,9 +11,9 @@
   <header>
     <div class="container">
       <h1>🔐 对称密码研究论文库</h1>
-      <div class="subtitle">Symmetric Cipher Research Paper Collection · Last updated: 2026-12-25 05:36</div>
+      <div class="subtitle">Symmetric Cipher Research Paper Collection · Last updated: 2026-12-26 05:31</div>
       <div class="stats-bar">
-        <div class="stat-item"><span class="stat-value">3261</span> 论文</div>
+        <div class="stat-item"><span class="stat-value">3296</span> 论文</div>
         <div class="stat-item"><span class="stat-value">26</span> 方向</div>
         <div class="stat-item"><span class="stat-value">108</span> 高影响</div>
         <div class="stat-item"><span class="stat-value">1973-2026</span> 年份跨度</div>
@@ -35,11 +35,11 @@
 
     <div class="main-layout">
       <div class="sidebar">
-  <div class="dir-item" data-dir="all" onclick="filterDir('all')">全部 <span class="count">3261</span></div>
+  <div class="dir-item" data-dir="all" onclick="filterDir('all')">全部 <span class="count">3296</span></div>
   <h3>📐 算法设计</h3>
   <div class="dir-item" data-dir="lightweight" onclick="filterDir('lightweight')">轻量级密码综合 <span class="count">292</span></div>
-  <div class="dir-item" data-dir="permutation_layer" onclick="filterDir('permutation_layer')">置换层 <span class="count">230</span></div>
-  <div class="dir-item" data-dir="sbox" onclick="filterDir('sbox')">S-box 设计与评估 <span class="count">113</span></div>
+  <div class="dir-item" data-dir="permutation_layer" onclick="filterDir('permutation_layer')">置换层 <span class="count">234</span></div>
+  <div class="dir-item" data-dir="sbox" onclick="filterDir('sbox')">S-box 设计与评估 <span class="count">115</span></div>
   <div class="dir-item" data-dir="aead" onclick="filterDir('aead')">认证加密 (AEAD) <span class="count">90</span></div>
   <div class="dir-item" data-dir="linear_diffusion" onclick="filterDir('linear_diffusion')">线性扩散层 <span class="count">65</span></div>
   <div class="dir-item" data-dir="round_function" onclick="filterDir('round_function')">轮函数结构 <span class="count">61</span></div>
@@ -51,13 +51,13 @@
   <div class="dir-item" data-dir="key_schedule" onclick="filterDir('key_schedule')">密钥编排 <span class="count">4</span></div>
   <div class="dir-item" data-dir="high_throughput" onclick="filterDir('high_throughput')">高吞吐密码 <span class="count">2</span></div>
   <h3>🔍 算法分析</h3>
-  <div class="dir-item" data-dir="differential" onclick="filterDir('differential')">差分分析 <span class="count">1772</span></div>
-  <div class="dir-item" data-dir="milp_sat_cp" onclick="filterDir('milp_sat_cp')">MILP/SAT/CP 建模技术 <span class="count">565</span></div>
-  <div class="dir-item" data-dir="meet_in_the_middle" onclick="filterDir('meet_in_the_middle')">中间相遇 <span class="count">390</span></div>
+  <div class="dir-item" data-dir="differential" onclick="filterDir('differential')">差分分析 <span class="count">1788</span></div>
+  <div class="dir-item" data-dir="milp_sat_cp" onclick="filterDir('milp_sat_cp')">MILP/SAT/CP 建模技术 <span class="count">570</span></div>
+  <div class="dir-item" data-dir="meet_in_the_middle" onclick="filterDir('meet_in_the_middle')">中间相遇 <span class="count">397</span></div>
   <div class="dir-item" data-dir="ml_aided" onclick="filterDir('ml_aided')">ML/LLM 辅助密码分析 <span class="count">110</span></div>
-  <div class="dir-item" data-dir="invariant" onclick="filterDir('invariant')">不变量与子空间 <span class="count">90</span></div>
+  <div class="dir-item" data-dir="invariant" onclick="filterDir('invariant')">不变量与子空间 <span class="count">92</span></div>
   <div class="dir-item" data-dir="linear" onclick="filterDir('linear')">线性分析 <span class="count">52</span></div>
-  <div class="dir-item" data-dir="algebraic" onclick="filterDir('algebraic')">代数攻击 <span class="count">49</span></div>
+  <div class="dir-item" data-dir="algebraic" onclick="filterDir('algebraic')">代数攻击 <span class="count">50</span></div>
   <div class="dir-item" data-dir="integral_division" onclick="filterDir('integral_division')">积分与 Division Property <span class="count">36</span></div>
   <div class="dir-item" data-dir="boomerang" onclick="filterDir('boomerang')">回旋镖与 Rectangle <span class="count">31</span></div>
   <div class="dir-item" data-dir="related_key" onclick="filterDir('related_key')">相关密钥攻击 <span class="count">26</span></div>
@@ -67,7 +67,7 @@
 </div>
 
       <div>
-        <div class="result-count" id="resultCount">显示 3261 篇论文</div>
+        <div class="result-count" id="resultCount">显示 3296 篇论文</div>
         <div class="paper-list" id="paperList">
           
 <div class="paper-card" data-id="geo_dl2026" data-dirs="differential,linear"
@@ -40928,6 +40928,477 @@ prime-field arithmetic on a core with few registe</div>
   <div class="paper-authors"></div>
   <div class="paper-summary">Can public-key encryption be computed by constant-depth circuits, the class $\mathsf{AC}^0$, and still be secure against every constant-depth adversary, with no computational assumption at all? Degwek</div>
   <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">置换层</span></div>
+</div>
+
+<div class="paper-card" data-id="fixeddepth_lucas_primality_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="fixed-depth lucas primality testing with near-mr soundness   secure prime generation underlies rsa and appears in cryptographic
+protocols such as zero-knowledge proofs and verifiable delay
+functions. it
+traditionally relies on the miller--rabin (mr) test, whose">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3590" target="_blank">Fixed-Depth Lucas Primality Testing with Near-MR Soundness</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Secure prime generation underlies RSA and appears in cryptographic
+protocols such as zero-knowledge proofs and verifiable delay
+functions. It
+traditionally relies on the Miller--Rabin (MR) test, whose</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="meetinthemiddle_preimage_and_2026" data-dirs="sbox,meet_in_the_middle"
+     data-year="2026" data-significance="medium"
+     data-search="meet-in-the-middle preimage and key-recovery attacks on aes   we present classical meet-in-the-middle (mitm) attacks on aes hashing in davies-meyer (dm), matyas-meyer-oseas (mmo), and miyaguchi-preneel (mp) modes, together with single-key key-recovery attacks on">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3425" target="_blank">Meet-in-the-Middle Preimage and Key-Recovery Attacks on AES</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">We present classical meet-in-the-middle (MITM) attacks on AES hashing in Davies-Meyer (DM), Matyas-Meyer-Oseas (MMO), and Miyaguchi-Preneel (MP) modes, together with single-key key-recovery attacks on</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">S-box 设计与评估</span><span class="tag tag-direction">中间相遇</span></div>
+</div>
+
+<div class="paper-card" data-id="birds_of_a_2026" data-dirs="meet_in_the_middle"
+     data-year="2026" data-significance="medium"
+     data-search="birds of a feather fold together   post-quantum polynomial commitments currently trade gigabytes of reed-solomon codeword memory in hash-based schemes against slow recursive verification, structured non-standard assumptions, offline fo">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3585" target="_blank">Birds of a Feather Fold Together</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Post-quantum polynomial commitments currently trade gigabytes of Reed-Solomon codeword memory in hash-based schemes against slow recursive verification, structured non-standard assumptions, offline fo</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">中间相遇</span></div>
+</div>
+
+<div class="paper-card" data-id="ring_hashing_with_2026" data-dirs="meet_in_the_middle"
+     data-year="2026" data-significance="medium"
+     data-search="ring hashing with memoryless side information and the privacy of aggregate openings   opening additively homomorphic commitments in aggregate reveals the sum of the random masks together with the message total. we study the randomness available to hide individual messages after this di">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3579" target="_blank">Ring Hashing with Memoryless Side Information and the Privacy of Aggregate Openings</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Opening additively homomorphic commitments in aggregate reveals the sum of the random masks together with the message total. We study the randomness available to hide individual messages after this di</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">中间相遇</span></div>
+</div>
+
+<div class="paper-card" data-id="practical_semifreestart_collisions_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="practical semi-free-start collisions on step-reduced sha-2 (preliminary version)   sha-256 and sha-512 are nist-standardized cryptographic hash functions built upon 64-step and 80-step davies--meyer compression functions, respectively. in this preliminary report, we present practica">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3586" target="_blank">Practical Semi-Free-Start Collisions on Step-Reduced SHA-2 (Preliminary Version)</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">SHA-256 and SHA-512 are NIST-standardized cryptographic hash functions built upon 64-step and 80-step Davies--Meyer compression functions, respectively. In this preliminary report, we present practica</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="proving_integral_divisibility_2026" data-dirs="sbox,milp_sat_cp"
+     data-year="2026" data-significance="medium"
+     data-search="proving integral divisibility from cipher structure   in integral cryptanalysis, a zero-sum property means that the number of times a chosen boolean function of the output bits equals $1$ over an input structure is divisible by $2$. we use cipher structu">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3558" target="_blank">Proving Integral Divisibility from Cipher Structure</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">In integral cryptanalysis, a zero-sum property means that the number of times a chosen Boolean function of the output bits equals $1$ over an input structure is divisible by $2$. We use cipher structu</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">S-box 设计与评估</span><span class="tag tag-direction">MILP/SAT/CP 建模技术</span></div>
+</div>
+
+<div class="paper-card" data-id="limits_on_the_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="limits on the power of indistinguishability obfuscation and functional encryption   recent breakthroughs in cryptography have positioned indistinguishability obfuscation as a ``central hub&#x27;&#x27; for almost all known cryptographic tasks, and as an extremely powerful building block for new">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2015/341" target="_blank">Limits on the Power of Indistinguishability Obfuscation and Functional Encryption</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Recent breakthroughs in cryptography have positioned indistinguishability obfuscation as a ``central hub&#x27;&#x27; for almost all known cryptographic tasks, and as an extremely powerful building block for new</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="onewayness_of_the_2026" data-dirs="permutation_layer"
+     data-year="2026" data-significance="medium"
+     data-search="one-wayness of the sponge in the quantum advice model   the sponge construction underlies sha-3 and shake. its long-term reuse allows adversaries to preprocess the public permutation before a target is known. we study the one-wayness of the sponge when an">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3559" target="_blank">One-Wayness of the Sponge in the Quantum Advice Model</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">The sponge construction underlies SHA-3 and SHAKE. Its long-term reuse allows adversaries to preprocess the public permutation before a target is known. We study the one-wayness of the sponge when an</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">置换层</span></div>
+</div>
+
+<div class="paper-card" data-id="extract_discriminative_features_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="extract discriminative features: profiled side-channel analysis for cryptosystems based on supervised contrastive learning   deep learning-based profiled side-channel analysis (sca) has attracted considerable attention in recent years. deep metric learning offers an effective way to improve key recovery performance in profi">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2025/1697" target="_blank">Extract Discriminative Features: Profiled Side-Channel Analysis for Cryptosystems Based on Supervised Contrastive Learning</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Deep learning-based profiled side-channel analysis (SCA) has attracted considerable attention in recent years. Deep metric learning offers an effective way to improve key recovery performance in profi</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="on_pseudorandom_correlation_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="on pseudorandom correlation functions for vector-ole from random oracles   we study the existence of pseudorandom correlation functions for the vector oblivious linear evaluation correlation (vole-pcf) in the random oracle model. following the work of (boyle et al., focs 202">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3597" target="_blank">On Pseudorandom Correlation Functions for Vector-OLE from Random Oracles</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">We study the existence of pseudorandom correlation functions for the vector oblivious linear evaluation correlation (VOLE-PCF) in the random oracle model. Following the work of (Boyle et al., FOCS 202</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="performance_analysis_of_2026_1" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="performance analysis of additional signatures for post-quantum cryptography   the diversification of post-quantum digital signatures makes implementation-level performance evidence important for cryptographic migration. this paper analyses a benchmark of liboqs 0.18.0-dev condu">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3596" target="_blank">Performance Analysis of Additional Signatures for Post-Quantum Cryptography</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">The diversification of post-quantum digital signatures makes implementation-level performance evidence important for cryptographic migration. This paper analyses a benchmark of liboqs 0.18.0-dev condu</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="new_collision_attacks_2026" data-dirs="milp_sat_cp"
+     data-year="2026" data-significance="medium"
+     data-search="new collision attacks on sha-512   sha-512 is the 64-bit member of the nist sha-2 hash family (fips pub 180-4). evaluating collision resistance on step-reduced sha-512 is essential for understanding its remaining security margin. previ">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3595" target="_blank">New Collision Attacks on SHA-512</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">SHA-512 is the 64-bit member of the NIST SHA-2 hash family (FIPS PUB 180-4). Evaluating collision resistance on step-reduced SHA-512 is essential for understanding its remaining security margin. Previ</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">MILP/SAT/CP 建模技术</span></div>
+</div>
+
+<div class="paper-card" data-id="extended_resilience_and_2026" data-dirs="invariant"
+     data-year="2026" data-significance="medium"
+     data-search="extended resilience and walsh-support constructions of boolean functions   this article investigates how local modifications of boolean functions affect their walsh support and their resilience. we first analyze how small perturbations in the truth table of well-known functi">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3594" target="_blank">Extended Resilience and Walsh-Support Constructions of Boolean Functions</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">This article investigates how local modifications of Boolean functions affect their Walsh support and their resilience. We first analyze how small perturbations in the truth table of well-known functi</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">不变量与子空间</span></div>
+</div>
+
+<div class="paper-card" data-id="publickey_pcfs_for_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="public-key pcfs for all-but-one ot correlations, and applications   we introduce a new pseudorandom correlation function (pcf) for the all-but-one oblivious transfer correlation, where one party gets $n$ random values $(v_i)_{i\leq n}$ and the other receives $(j, (v_i">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3593" target="_blank">Public-Key PCFs for All-But-One OT Correlations, and Applications</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">We introduce a new pseudorandom correlation function (PCF) for the all-but-one oblivious transfer correlation, where one party gets $n$ random values $(v_i)_{i\leq n}$ and the other receives $(j, (v_i</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="efficient_oneway_private_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="efficient one-way private set union secure against malicious senders from symmetric-key techniques   private set union (psu) enables two parties to compute the union of their private sets without revealing the intersection.
+securing psu against a malicious sender in the standard one-way setting remai">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3592" target="_blank">Efficient One-Way Private Set Union Secure Against Malicious Senders from Symmetric-Key Techniques</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Private set union (PSU) enables two parties to compute the union of their private sets without revealing the intersection.
+Securing PSU against a malicious sender in the standard one-way setting remai</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="binius641_zero_knowledge_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="binius64+1: zero knowledge and straight-line extraction in the qrom, with smaller proofs   binius64 is a transparent succinct argument over binary fields. recent proposals for post-quantum authentication of wallets use it as a nizk, and their security proofs need statistical zero knowledge">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3591" target="_blank">Binius64+1: Zero Knowledge and Straight-Line Extraction in the QROM, with Smaller Proofs</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Binius64 is a transparent succinct argument over binary fields. Recent proposals for post-quantum authentication of wallets use it as a NIZK, and their security proofs need statistical zero knowledge</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="iris_asymmetric_twoparty_2026" data-dirs="milp_sat_cp"
+     data-year="2026" data-significance="medium"
+     data-search="iris: asymmetric two-party ml-dsa protocol   the module-lattice-based digital signature algorithm (ml-dsa) has been standardized by nist in the fips 204 standard. 
+threshold ml-dsa protocols allow a set of parties to jointly sign a message witho">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3589" target="_blank">Iris: Asymmetric Two-Party ML-DSA Protocol</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">The Module-Lattice-based Digital Signature Algorithm (ML-DSA) has been standardized by NIST in the FIPS 204 standard. 
+Threshold ML-DSA protocols allow a set of parties to jointly sign a message witho</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">MILP/SAT/CP 建模技术</span></div>
+</div>
+
+<div class="paper-card" data-id="implications_of_anthropics_2026" data-dirs="milp_sat_cp"
+     data-year="2026" data-significance="medium"
+     data-search="implications of anthropic&#x27;s quantum advances to noncyclotomic binomial field lattices   we compare anthropic&#x27;s quantum lattice techniques for power-of-two cyclotomic ring-lwe and for a previously proposed twist order-lwe construction in the same-degree noncyclotomic binomial field ${\mat">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3587" target="_blank">Implications of Anthropic&#x27;s Quantum Advances to Noncyclotomic Binomial Field Lattices</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">We compare Anthropic&#x27;s quantum lattice techniques for power-of-two cyclotomic Ring-LWE and for a previously proposed twist Order-LWE construction in the same-degree noncyclotomic binomial field ${\mat</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">MILP/SAT/CP 建模技术</span></div>
+</div>
+
+<div class="paper-card" data-id="rpda_local_parameter_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="rpda: local parameter reorganization and output recovery for evaluating representation fingerprints   model provenance auditing uses fingerprints to identify models derived from a source. fingerprints based on intermediate activations must remain useful after the model changes. evaluating this robustn">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3583" target="_blank">RPDA: Local Parameter Reorganization and Output Recovery for Evaluating Representation Fingerprints</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Model provenance auditing uses fingerprints to identify models derived from a source. Fingerprints based on intermediate activations must remain useful after the model changes. Evaluating this robustn</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="omelette_hashbased_aggregate_2026" data-dirs="meet_in_the_middle"
+     data-year="2026" data-significance="medium"
+     data-search="omelette: hash-based aggregate signatures without polynomial commitments   hash-based signatures rely only on the security of a hash function, which makes them a conservative choice for post-quantum security. they are also large, and they have no algebraic structure. aggrega">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3581" target="_blank">Omelette: Hash-Based Aggregate Signatures without Polynomial Commitments</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Hash-based signatures rely only on the security of a hash function, which makes them a conservative choice for post-quantum security. They are also large, and they have no algebraic structure. Aggrega</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">中间相遇</span></div>
+</div>
+
+<div class="paper-card" data-id="composable_and_quantumsecure_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="composable and quantum-secure verifiable random functions   verifiable random functions (vrfs) provide publicly verifiable pseudorandom outputs and are a central tool in applications such as proof-of-stake leader election. however, widely deployed vrfs such as">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3580" target="_blank">Composable and Quantum-Secure Verifiable Random Functions</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Verifiable random functions (VRFs) provide publicly verifiable pseudorandom outputs and are a central tool in applications such as proof-of-stake leader election. However, widely deployed VRFs such as</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="fulldomain_trapdoor_oneway_2026" data-dirs="permutation_layer"
+     data-year="2026" data-significance="medium"
+     data-search="full-domain trapdoor one-way permutations from indistinguishability obfuscation and one-way functions assuming only polynomial security   shmueli and zhandry (crypto 2025) constructed full-domain trapdoor one-way permutations from subexponentially secure indistinguishability obfuscation and one-way functions. they left open whether the">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3577" target="_blank">Full-Domain Trapdoor One-Way Permutations from Indistinguishability Obfuscation and One-Way Functions Assuming Only Polynomial Security</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Shmueli and Zhandry (CRYPTO 2025) constructed full-domain trapdoor one-way permutations from subexponentially secure indistinguishability obfuscation and one-way functions. They left open whether the</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">置换层</span></div>
+</div>
+
+<div class="paper-card" data-id="waltz_threeround_maliciously_2026" data-dirs="meet_in_the_middle"
+     data-year="2026" data-significance="medium"
+     data-search="waltz: three-round maliciously secure two-party ml-dsa with the exact fips 204 law   two-party ml-dsa (fips 204) signing for phone-server wallets and split hsms must resist a malicious peer without a trusted helper, while keeping the standard verifier and honest signature distribution">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3576" target="_blank">Waltz: Three-Round Maliciously Secure Two-Party ML-DSA with the Exact FIPS 204 Law</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Two-party ML-DSA (FIPS 204) signing for phone-server wallets and split HSMs must resist a malicious peer without a trusted helper, while keeping the standard verifier and honest signature distribution</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">中间相遇</span></div>
+</div>
+
+<div class="paper-card" data-id="truepix_fast_and_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="truepix: fast and memory-efficient zero-knowledge authentication for images and videos   the rapid advancement of ai-generated content and deepfake technologies has severely eroded trust in the authenticity of digital images and videos. zero-knowledge proofs (zkps) offer a promising crypt">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3575" target="_blank">TruePix: Fast and Memory-Efficient Zero-Knowledge Authentication for Images and Videos</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">The rapid advancement of AI-generated content and deepfake technologies has severely eroded trust in the authenticity of digital images and videos. Zero-knowledge proofs (ZKPs) offer a promising crypt</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="attaching_edges_in_2026" data-dirs="invariant"
+     data-year="2026" data-significance="medium"
+     data-search="attaching edges in the supersingular isogeny spine   the spine of the supersingular $\ell$-isogeny graph in characteristic $p$ is the subgraph on the $j$-invariants in $\mathbb{f}_p$. besides the edges coming from $\mathbb{f}_p$-rational isogenies it co">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3574" target="_blank">Attaching Edges In The Supersingular Isogeny Spine</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">The spine of the supersingular $\ell$-isogeny graph in characteristic $p$ is the subgraph on the $j$-invariants in $\mathbb{F}_p$. Besides the edges coming from $\mathbb{F}_p$-rational isogenies it co</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">不变量与子空间</span></div>
+</div>
+
+<div class="paper-card" data-id="threewise_mixing_of_2026" data-dirs="permutation_layer"
+     data-year="2026" data-significance="medium"
+     data-search="three-wise mixing of aes in ten rounds and pairwise mixing in nine   for a fixed tuple of distinct plaintexts, we compare the joint distribution of aes ciphertexts with that induced by a uniformly random permutation. all encryptions use the same sequence of independent">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3572" target="_blank">Three-Wise Mixing of AES in Ten Rounds and Pairwise Mixing in Nine</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">For a fixed tuple of distinct plaintexts, we compare the joint distribution of AES ciphertexts with that induced by a uniformly random permutation. All encryptions use the same sequence of independent</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">置换层</span></div>
+</div>
+
+<div class="paper-card" data-id="gust_rateshifting_polynomial_2026" data-dirs="meet_in_the_middle"
+     data-year="2026" data-significance="medium"
+     data-search="gust: rate-shifting polynomial commitments from general linear codes   hash-based multilinear polynomial commitments provide transparent
+setup and plausibly post-quantum security. stir (crypto 2024) and
+whir (eurocrypt 2025) demonstrate that decreasing
+the code rate duri">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3570" target="_blank">Gust: Rate-Shifting Polynomial Commitments from General Linear Codes</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Hash-based multilinear polynomial commitments provide transparent
+setup and plausibly post-quantum security. STIR (CRYPTO 2024) and
+WHIR (EUROCRYPT 2025) demonstrate that decreasing
+the code rate duri</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">中间相遇</span></div>
+</div>
+
+<div class="paper-card" data-id="rep8_streamlined_representation_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="rep8: streamlined representation of curve25519&#x27;s large prime-order subgroup   groups of order hℓ, where h ∈ {4,8} and ℓ is a large prime, naturally appear in elliptic-curve cryptography using montgomery curves or (twisted) edwards curves. for example, the rational points on the">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3569" target="_blank">Rep8: Streamlined representation of Curve25519&#x27;s large prime-order subgroup</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Groups of order hℓ, where h ∈ {4,8} and ℓ is a large prime, naturally appear in elliptic-curve cryptography using Montgomery curves or (twisted) Edwards curves. For example, the rational points on the</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="enumeration_and_classification_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="enumeration and classification of primitive shortening patterns in s-xor circuits   in a sequential xor circuit, swapping adjacent commuting gates can bring separated gates together and expose a shorter implementation. in this paper, we study the primitive shortening patterns underly">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3568" target="_blank">Enumeration and Classification of Primitive Shortening Patterns in s-XOR Circuits</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">In a sequential XOR circuit, swapping adjacent commuting gates can bring separated gates together and expose a shorter implementation. In this paper, we study the primitive shortening patterns underly</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="gamma_encrypted_amm_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="gamma: encrypted amm with concentrated liquidity   we present gamma, the first privacy-preserving automated market maker (amm) achieving a strong form of privacy called single-trade privacy---where a trader does not have to rely on other traders for p">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3567" target="_blank">Gamma: Encrypted AMM with Concentrated Liquidity</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">We present Gamma, the first privacy-preserving automated market maker (AMM) achieving a strong form of privacy called single-trade privacy---where a trader does not have to rely on other traders for p</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="smap_content_moderation_2026" data-dirs="milp_sat_cp"
+     data-year="2026" data-significance="medium"
+     data-search="smap: content moderation for e2ee messaging with transparency and robustness   end-to-end encrypted (e2ee) messaging requires moderation to prevent the spread of harmful messages. such moderation must protect users from censorship by the service provider, preserve e2ee confident">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3566" target="_blank">SMAP: Content Moderation for E2EE Messaging with Transparency and Robustness</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">End-to-end encrypted (E2EE) messaging requires moderation to prevent the spread of harmful messages. Such moderation must protect users from censorship by the service provider, preserve E2EE confident</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">MILP/SAT/CP 建模技术</span></div>
+</div>
+
+<div class="paper-card" data-id="airlock_maliciously_secure_2026" data-dirs="differential"
+     data-year="2026" data-significance="medium"
+     data-search="airlock: maliciously secure two-party decapsulation for unmodified ml-kem   long-lived ml-kem keys protect stored data, key hierarchies and long-term recipients, so they call for dual control: two parties that must both cooperate to decapsulate. nist&#x27;s call for threshold sche">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3563" target="_blank">Airlock: Maliciously Secure Two-Party Decapsulation for Unmodified ML-KEM</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Long-lived ML-KEM keys protect stored data, key hierarchies and long-term recipients, so they call for dual control: two parties that must both cooperate to decapsulate. NIST&#x27;s call for threshold sche</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">差分分析</span></div>
+</div>
+
+<div class="paper-card" data-id="zkdarkroom_verifiable_raw_2026" data-dirs="meet_in_the_middle"
+     data-year="2026" data-significance="medium"
+     data-search="zkdarkroom: verifiable raw development, multi-hop redaction, and lossy delivery for photojournalism   documentary photojournalism moves images through four stages: 14-bit bayer raw capture, nonlinear development, multi-party redaction, and lossy baseline jpeg delivery to browsers. current signing stan">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3561" target="_blank">zkDarkroom: Verifiable RAW Development, Multi-Hop Redaction, and Lossy Delivery for Photojournalism</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">Documentary photojournalism moves images through four stages: 14-bit Bayer RAW capture, nonlinear development, multi-party redaction, and lossy baseline JPEG delivery to browsers. Current signing stan</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">中间相遇</span></div>
+</div>
+
+<div class="paper-card" data-id="faster_inversion_of_2026" data-dirs="permutation_layer"
+     data-year="2026" data-significance="medium"
+     data-search="faster inversion of integer and polynomial matrices   we deterministically compute the inverse and signed determinant of a nonsingular integer matrix $a$ of order $n$ in $\widetilde{o}(n^3\log(n\lvert a \rvert_{\max}))$ bit operations, where $\lvert a \r">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3560" target="_blank">Faster Inversion of Integer and Polynomial Matrices</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">We deterministically compute the inverse and signed determinant of a nonsingular integer matrix $A$ of order $n$ in $\widetilde{O}(n^3\log(n\lVert A \rVert_{\max}))$ bit operations, where $\lVert A \r</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">置换层</span></div>
+</div>
+
+<div class="paper-card" data-id="fully_homomorphic_encryption_2026_3" data-dirs="algebraic"
+     data-year="2026" data-significance="medium"
+     data-search="fully homomorphic encryption from product reed–muller lpn   in this paper, we formalize a structured-noise binary learning assumption on public coefficient tables called product reed--muller lpn (prm-lpn). we show that in restricted views, namely bounded evalu">
+  <div class="paper-title"><a href="https://eprint.iacr.org/2026/3557" target="_blank">Fully Homomorphic Encryption from Product Reed–Muller LPN</a></div>
+  <div class="paper-meta">
+    <span>📅 2026</span>
+    <span>📖 ePrint</span>
+  </div>
+  <div class="paper-authors"></div>
+  <div class="paper-summary">In this paper, we formalize a structured-noise binary learning assumption on public coefficient tables called Product Reed--Muller LPN (PRM-LPN). We show that in restricted views, namely bounded evalu</div>
+  <div class="paper-tags"><span class="tag tag-significance-medium">medium</span><span class="tag tag-direction">代数攻击</span></div>
 </div>
 
 <div class="paper-card" data-id="chen2025beam" data-dirs="ml_aided,differential,automated_search"
