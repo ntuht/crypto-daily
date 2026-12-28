@@ -61018,3 +61018,22 @@ papers:
   - LED
   fetched_date: '2026-12-27'
   source: eprint
+- id: malicious_private_set_2026
+  title: Malicious Private Set Union with Two-Sided Output
+  authors: []
+  venue: ePrint
+  year: 2026
+  url: https://eprint.iacr.org/2026/204
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Private Set Union (PSU) allows two parties to compute the union of their private sets without revealing any additional
+    information---in particular, it hides their common elements (the intersection).
+
+    A'
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  fetched_date: '2026-12-28'
+  source: eprint
