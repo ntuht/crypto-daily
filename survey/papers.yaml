@@ -62014,3 +62014,65 @@ papers:
   - ARX
   fetched_date: '2026-12-31'
   source: eprint
+- id: discretegaussian_leftover_hash_2027
+  title: Discrete-Gaussian Leftover Hash Lemma and its Applications, Revisited
+  authors: []
+  venue: ePrint
+  year: 2027
+  url: https://eprint.iacr.org/2026/3722
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: Leftover Hash Lemma (LHL) has been widely used in cryptography as a tool for randomness extraction, worst-case
+    to average-case reductions, and trapdoor constructions. Despite being powerful in general
+  status: pending_review
+  matched_keywords:
+  - PRESENT
+  - LED
+  fetched_date: '2027-01-01'
+  source: eprint
+- id: qlahoti_faster_idealtoisogeny_2027
+  title: 'Qlahoti: Faster Ideal-to-Isogeny Translation via Hurwitz GCDs'
+  authors: []
+  venue: ePrint
+  year: 2027
+  url: https://eprint.iacr.org/2026/3721
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'Ideal-to-isogeny translation is a fundamental building block of isogeny-based protocols. The current state-of-the-art
+    approach
+
+    is the Qlapoti framework, which finds two quaternion elements in a given '
+  status: pending_review
+  matched_keywords:
+  - LED
+  fetched_date: '2027-01-01'
+  source: eprint
+- id: unifying_and_improving_2027
+  title: Unifying and Improving Round-Based Geometric Differential-Linear Cryptanalysis
+  authors: []
+  venue: ePrint
+  year: 2027
+  url: https://eprint.iacr.org/2026/3720
+  directions:
+  - sbox
+  - linear
+  - differential
+  ciphers: []
+  significance: medium
+  summary: He et al. (ASIACRYPT 2026) unified standard, rotational, and internal differential-linear cryptanalysis via the
+    difference transition function under differential independence, and noted that extending
+  status: pending_review
+  matched_keywords:
+  - differential
+  - linear cryptanalysis
+  - S-box
+  - GIFT
+  - Ascon
+  - RECTANGLE
+  - LED
+  fetched_date: '2027-01-01'
+  source: eprint
