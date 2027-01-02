@@ -1,6 +1,6 @@
 # 对称密码研究论文概览
 
-📊 **总计**: 3382 篇论文 | 26 个方向 | 79 个密码算法 | 108 篇高影响力论文
+📊 **总计**: 3386 篇论文 | 26 个方向 | 79 个密码算法 | 108 篇高影响力论文
 
 ## 年份分布
 
@@ -41,12 +41,13 @@
 - **2024**: ████████████████████████████████ (32)
 - **2025**: █████████████████████ (21)
 - **2026**: ██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████ (3170)
-- **2027**: ███ (3)
+- **2027**: ███████ (7)
 
 ## 算法设计
 
-### 轻量级密码综合 (295 篇)
+### 轻量级密码综合 (296 篇)
 
+- 🟡 **2027** — Big Brother Is Watching You: A Closer Look At Backdoor Construction
 - 🟡 **2026** — HCTR$^{++}$ : A Beyond Birthday Bound Secure HCTR2 Variant
 - 🟡 **2026** — Oracle-Based Multistep Strategy for Solving Polynomial Systems Over Finite Fields and Algebraic Cryptanalysis of the Aradi Cipher
 - 🟡 **2026** — Improved Integral Attack on ChiLow-32 Exploiting the Inverse of the ChiChi Function
@@ -594,9 +595,10 @@
 - 🟡 **2015** — RECTANGLE: A Bit-slice Lightweight Block Cipher Suitable for Multiple Platforms [RECTANGLE]
 - 🔴 **2007** — PRESENT: An Ultra-Lightweight Block Cipher [PRESENT]
 
-### S-box 设计与评估 (124 篇)
+### S-box 设计与评估 (125 篇)
 
 - 🟡 **2027** — Unifying and Improving Round-Based Geometric Differential-Linear Cryptanalysis
+- 🟡 **2027** — DORCIS: Depth Optimized Quantum Implementation of Substitution Boxes
 - 🟡 **2026** — How Small Can S-boxes Be?
 - 🟡 **2026** — Efficient and Composable Masked AES S-Box Designs Using Optimized Inverters
 - 🟡 **2026** — A Framework for Generating S-Box Circuits with Boyar-Peralta Algorithm-Based Heuristics, and Its Applications to AES, SNOW3G, and Saturnin
@@ -886,8 +888,9 @@
 - 🔴 **2002** — The Wide Trail Design Strategy [AES, Rijndael]
 - 🔴 **2002** — The Design of Rijndael: AES — The Advanced Encryption Standard [AES, Rijndael]
 
-### 轮函数结构 (62 篇)
+### 轮函数结构 (63 篇)
 
+- 🟡 **2027** — Big Brother Is Watching You: A Closer Look At Backdoor Construction
 - 🟡 **2026** — Improved Search of Boomerang Distinguishers for Generalized Feistel and Application to WARP
 - 🟡 **2026** — Improving Neural-Inspired Integral Distinguishers via a Linear-Algebraic Approach
 - 🟡 **2026** — Improved Related-Key Differential Neural Distinguishers for SPN Block Ciphers
@@ -1168,11 +1171,12 @@
 
 ## 算法分析
 
-### 差分分析 (1839 篇)
+### 差分分析 (1840 篇)
 
 - 🟡 **2027** — Discrete-Gaussian Leftover Hash Lemma and its Applications, Revisited
 - 🟡 **2027** — Qlahoti: Faster Ideal-to-Isogeny Translation via Hurwitz GCDs
 - 🟡 **2027** — Unifying and Improving Round-Based Geometric Differential-Linear Cryptanalysis
+- 🟡 **2027** — The Problem of Half Round Key XOR
 - 🔴 **2026** — Round-Based Approximation of (Higher-Order) Differential-Linear Correlation - A Geometric Approach
 - 🟡 **2026** — A Built-in Crypto Expert for Artificial Intelligence: How Far is the Horizon?
 - 🟡 **2026** — New Techniques for Analyzing Differentials with Application to AES
@@ -3010,8 +3014,9 @@
 - 🔴 **1991** — Differential Cryptanalysis of DES-like Cryptosystems [DES]
 - 🔴 **1991** — Markov Ciphers and Differential Cryptanalysis
 
-### MILP/SAT/CP 建模技术 (589 篇)
+### MILP/SAT/CP 建模技术 (590 篇)
 
+- 🟡 **2027** — Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption
 - 🟡 **2026** — Signal Lost (Integrity): The Signal App is More than the Sum of its Protocols
 - 🟡 **2026** — DAC-PRE: Practical Anonymous Data Access Scheme Control with Proxy Re-encryption for Implantable Medical Devices
 - 🟡 **2026** — Duty-Free Bits: Projectivizing Garbling Schemes

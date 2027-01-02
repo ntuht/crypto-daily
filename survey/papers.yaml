@@ -62076,3 +62076,77 @@ papers:
   - LED
   fetched_date: '2027-01-01'
   source: eprint
+- id: succinct_and_adaptive_2027
+  title: Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption
+  authors: []
+  venue: ePrint
+  year: 2027
+  url: https://eprint.iacr.org/2026/3555
+  directions:
+  - milp_sat_cp
+  ciphers: []
+  significance: medium
+  summary: 'Attribute-based encryption (ABE) is one of the central notions that emerged in cryptography in the last 20 years.
+
+    A central challenge in attribute-based encryption (ABE) for circuits is achieving succ'
+  status: pending_review
+  matched_keywords:
+  - SAT
+  fetched_date: '2027-01-02'
+  source: eprint
+- id: the_problem_of_2027
+  title: The Problem of Half Round Key XOR
+  authors: []
+  venue: ePrint
+  year: 2027
+  url: https://eprint.iacr.org/2023/730
+  directions:
+  - differential
+  ciphers: []
+  significance: medium
+  summary: 'In the design of GIFT, half round key XOR is used. This leads to the undesired consequence that the security against
+    the differential/linear attacks are overestimated. This comes from the observation '
+  status: pending_review
+  matched_keywords:
+  - differential
+  - GIFT
+  fetched_date: '2027-01-02'
+  source: eprint
+- id: dorcis_depth_optimized_2027
+  title: 'DORCIS: Depth Optimized Quantum Implementation of Substitution Boxes'
+  authors: []
+  venue: ePrint
+  year: 2027
+  url: https://eprint.iacr.org/2023/286
+  directions:
+  - sbox
+  ciphers: []
+  significance: medium
+  summary: In this paper, we present the ``DORCIS'' tool, which finds depth-optimized quantum circuit implementations for
+    arbitrary 3- and 4-bit S-boxes. It follows up from the previous LIGHTER-R tool (which onl
+  status: pending_review
+  matched_keywords:
+  - S-box
+  - substitution box
+  - PRESENT
+  fetched_date: '2027-01-02'
+  source: eprint
+- id: big_brother_is_2027
+  title: 'Big Brother Is Watching You: A Closer Look At Backdoor Construction'
+  authors: []
+  venue: ePrint
+  year: 2027
+  url: https://eprint.iacr.org/2022/953
+  directions:
+  - lightweight
+  - round_function
+  ciphers: []
+  significance: medium
+  summary: With the advent of Malicious (Peyrin and Wang, Crypto'20), the question of a cipher with an intentional weakness
+    which is only known to its designer has gained its momentum. In their work, the authors
+  status: pending_review
+  matched_keywords:
+  - block cipher
+  - Feistel
+  fetched_date: '2027-01-02'
+  source: eprint
